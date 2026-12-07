@@ -120,12 +120,12 @@ class PastExamRepository {
           cond = cond & categoryCond;
         }
 
-        final categoryCond = _examCategoryCondition(filter.examCategory);
-    if (categoryCond != null) {
-      query.where(categoryCond);
-    }
+        //     final categoryCond = _examCategoryCondition(filter.examCategory);
+        // if (categoryCond != null) {
+        //   query.where(categoryCond);
+        // }
 
-    if (filter.selectedSessions.isNotEmpty) {
+        if (filter.selectedSessions.isNotEmpty) {
           Expression<bool> sessionCond = const Constant(false);
           for (final session in filter.selectedSessions) {
             final matchesSession = tbl.examYear.equals(session.year) &
