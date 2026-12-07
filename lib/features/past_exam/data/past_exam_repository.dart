@@ -90,6 +90,19 @@ class PastExamRepository {
     });
   }
 
+  Expression<bool>? _examCategoryCondition(ExamCategory category) {
+    final lowerName = _db.sources.name.lower();
+    final isNatOrMock = lowerName.like('%nat%') | lowerName.like('%mock%');
+    switch (category) {
+      case ExamCategory.all:
+        return null;
+      case ExamCategory.natTest:
+        return isNatOrMock;
+      case ExamCategory.jlpt:
+        return isNatOrMock.not();
+    }
+  }
+
   /// Watches past exams for [level] filtered by [filter].
   Stream<List<Source>> watchFilteredPastExams(
     String level,
@@ -102,7 +115,17 @@ class PastExamRepository {
         Expression<bool> cond = tbl.type.equalsValue(SourceType.pastExam) &
             (tbl.jlptLevel.equals(level) | tbl.jlptLevel.isNull());
 
-        if (filter.selectedSessions.isNotEmpty) {
+        final categoryCond = _examCategoryCondition(filter.examCategory);
+        if (categoryCond != null) {
+          cond = cond & categoryCond;
+        }
+
+        final categoryCond = _examCategoryCondition(filter.examCategory);
+    if (categoryCond != null) {
+      query.where(categoryCond);
+    }
+
+    if (filter.selectedSessions.isNotEmpty) {
           Expression<bool> sessionCond = const Constant(false);
           for (final session in filter.selectedSessions) {
             final matchesSession = tbl.examYear.equals(session.year) &
@@ -160,6 +183,11 @@ class PastExamRepository {
             (_db.sources.jlptLevel.equals(level) |
                 _db.sources.jlptLevel.isNull()),
       );
+
+    final categoryCond = _examCategoryCondition(filter.examCategory);
+    if (categoryCond != null) {
+      query.where(categoryCond);
+    }
 
     if (filter.selectedSessions.isNotEmpty) {
       Expression<bool> sessionCond = const Constant(false);
@@ -221,6 +249,7 @@ class PastExamRepository {
     int? sourceId,
     List<int> sourceIds = const [],
     String? level,
+    ExamCategory examCategory = ExamCategory.all,
     Set<ExamSession>? sessions,
     Subject? subject,
     Set<MondaiType> mondaiTypes = const {},
@@ -255,6 +284,11 @@ class PastExamRepository {
             (_db.sources.jlptLevel.equals(level) |
                 _db.sources.jlptLevel.isNull()),
       );
+    }
+
+    final categoryCond = _examCategoryCondition(examCategory);
+    if (categoryCond != null) {
+      query.where(categoryCond);
     }
 
     if (sessions != null && sessions.isNotEmpty) {

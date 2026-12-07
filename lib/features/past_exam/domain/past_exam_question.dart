@@ -85,6 +85,7 @@ class PastExamPracticeArgs {
     this.sourceId,
     this.sourceIds = const [],
     this.level,
+    this.examCategory = ExamCategory.all,
     this.sessions = const {},
     this.subject,
     this.mondaiTypes = const {},
@@ -96,6 +97,7 @@ class PastExamPracticeArgs {
   final int? sourceId;
   final List<int> sourceIds;
   final String? level;
+  final ExamCategory examCategory;
   final Set<ExamSession> sessions;
   final Subject? subject;
   final Set<MondaiType> mondaiTypes;
@@ -109,6 +111,7 @@ class PastExamPracticeArgs {
       other is PastExamPracticeArgs &&
           sourceId == other.sourceId &&
           level == other.level &&
+          examCategory == other.examCategory &&
           subject == other.subject &&
           title == other.title &&
           questionFrom == other.questionFrom &&
@@ -121,6 +124,7 @@ class PastExamPracticeArgs {
   int get hashCode => Object.hash(
         sourceId,
         level,
+        examCategory,
         subject,
         title,
         questionFrom,

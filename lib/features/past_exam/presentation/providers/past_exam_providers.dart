@@ -83,6 +83,7 @@ final pastExamPracticeQuestionsProvider =
       sourceId: args.sourceId,
       sourceIds: args.sourceIds,
       level: args.level,
+      examCategory: args.examCategory,
       sessions: args.sessions.isNotEmpty ? args.sessions : null,
       subject: args.subject,
       questionFrom: args.questionFrom,

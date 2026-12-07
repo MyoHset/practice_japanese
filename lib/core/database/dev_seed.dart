@@ -8,7 +8,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const String _kDevSeedVersionKey = 'dev_seed_completed_version';
-const int _kCurrentDevSeedVersion = 105;
+const int _kCurrentDevSeedVersion = 107;
 
 /// Seeds the database with realistic development data per spec B1.
 /// Runs only when the database is empty or new exam datasets were added.
@@ -38,6 +38,8 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
   await _ensurePastExam202412(db, DateTime.now());
   await _ensurePastExam202507(db, DateTime.now());
   await _ensurePastExam202512(db, DateTime.now());
+  await _ensureNatTest3QMock01(db, DateTime.now());
+  await _ensureNatTest3QMock02(db, DateTime.now());
   await _ensurePastExam202512N4(db, DateTime.now());
   await _ensurePastExam202507N4(db, DateTime.now());
   await _ensurePastExam202412N4(db, DateTime.now());
@@ -91,6 +93,8 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
     await _ensurePastExam202412(db, DateTime.now(), force: true);
     await _ensurePastExam202507(db, DateTime.now(), force: true);
     await _ensurePastExam202512(db, DateTime.now(), force: true);
+    await _ensureNatTest3QMock01(db, DateTime.now(), force: true);
+    await _ensureNatTest3QMock02(db, DateTime.now(), force: true);
     await _ensurePastExam201507(db, DateTime.now(), force: true);
     await _ensurePastExam201812(db, DateTime.now(), force: true);
     await _ensurePastExam202512N4(db, DateTime.now(), force: true);
@@ -1957,7 +1961,8 @@ Future<void> _ensurePastExam201707(AppDatabase db, DateTime now,
       final readingQ = await (db.questions.select()
             ..where((q) =>
                 q.sourceId.equals(existingSource.id) &
-                q.questionText.contains('このノート、意外に面白いのである')))
+                q.questionText.contains('このノート、意外に面白いのである'))
+            ..limit(1))
           .getSingleOrNull();
       if (sampleQ?.explanation != null &&
           sampleQ!.explanation!.contains('ရွေးချယ်စရာများ ရှင်းလင်းချက်') &&
@@ -2002,7 +2007,8 @@ Future<void> _ensurePastExam201712(AppDatabase db, DateTime now,
       final readingQ = await (db.questions.select()
             ..where((q) =>
                 q.sourceId.equals(existingSource.id) &
-                q.questionText.contains('どうして姉は子どもにひらがなの名前をつけたのか')))
+                q.questionText.contains('どうして姉は子どもにひらがなの名前をつけたのか'))
+            ..limit(1))
           .getSingleOrNull();
       if (sampleQ?.explanation != null &&
           sampleQ!.explanation!.contains('ရွေးချယ်စရာများ ရှင်းလင်းချက်') &&
@@ -2418,7 +2424,8 @@ Future<void> _ensurePastExam202412(AppDatabase db, DateTime now,
     // Check if the seeded questions have the new rich explanations
     final sampleQ = await (db.questions.select()
           ..where((q) =>
-              q.sourceId.equals(existingSource.id) & q.questionNo.equals(1)))
+              q.sourceId.equals(existingSource.id) & q.questionNo.equals(1))
+          ..limit(1))
         .getSingleOrNull();
     final hasNewExpl = sampleQ != null &&
         sampleQ.explanation != null &&
@@ -2629,13 +2636,20 @@ Future<void> _seedPastExamFromJson(
   final examMonth = data['month'] as int? ?? 7;
   final sections = data['sections'] as List<dynamic>;
 
+  final isCustomMock = assetPath.contains('nat_test') ||
+      examName.toLowerCase().contains('nat') ||
+      examName.toLowerCase().contains('mock');
+
   final source = await (db.sources.select()
         ..where(
-          (s) =>
-              s.type.equalsValue(SourceType.pastExam) &
-              s.jlptLevel.equals(examLevel) &
-              s.examYear.equals(examYear) &
-              s.examMonth.equals(examMonth),
+          (s) => isCustomMock
+              ? (s.type.equalsValue(SourceType.pastExam) &
+                  s.jlptLevel.equals(examLevel) &
+                  s.name.equals(examName))
+              : (s.type.equalsValue(SourceType.pastExam) &
+                  s.jlptLevel.equals(examLevel) &
+                  s.examYear.equals(examYear) &
+                  s.examMonth.equals(examMonth)),
         ))
       .getSingleOrNull();
 
@@ -2846,6 +2860,67 @@ Future<void> _ensurePastExam202512(AppDatabase db, DateTime now,
     now,
     'assets/data/jlpt_n3_2025_12.json',
     sortOrder: 15,
+  );
+}
+
+/// Ensures the NAT-TEST 3Q Mock Question 1 data is loaded into the DB.
+Future<void> _ensureNatTest3QMock01(AppDatabase db, DateTime now,
+    {bool force = false}) async {
+  final existingSource = await (db.sources.select()
+        ..where(
+          (s) =>
+              s.type.equalsValue(SourceType.pastExam) &
+              s.jlptLevel.equals('N3') &
+              s.name.equals('Nat test 3 q Mock question 1'),
+        ))
+      .getSingleOrNull();
+
+  if (existingSource != null && !force) {
+    final count = await (db.questions.select()
+          ..where((q) => q.sourceId.equals(existingSource.id)))
+        .get()
+        .then((l) => l.length);
+    if (count >= 80) {
+      return; // Already fully seeded
+    }
+  }
+
+  await _seedPastExamFromJson(
+    db,
+    now,
+    'assets/data/nat_test_3q_mock_01.json',
+    sortOrder: 50,
+  );
+}
+
+/// Ensures the NAT-TEST 3Q Mock Question 2 data is loaded into the DB.
+Future<void> _ensureNatTest3QMock02(AppDatabase db, DateTime now,
+    {bool force = false}) async {
+  final existingSource = await (db.sources.select()
+        ..where(
+          (s) =>
+              s.type.equalsValue(SourceType.pastExam) &
+              s.jlptLevel.equals('N3') &
+              s.name.equals('Nat test 3 q Mock question 2'),
+        )
+        ..limit(1))
+      .getSingleOrNull();
+
+  if (existingSource != null && !force) {
+    final count = await (db.questions.select()
+          ..where((q) => q.sourceId.equals(existingSource.id)))
+        .get()
+        .then((l) => l.length);
+    if (count >= 80) {
+      return; // Already fully seeded
+    }
+  }
+
+  await _seedPastExamFromJson(
+    db,
+    now,
+    'assets/data/nat_test_3q_mock_02.json',
+    sortOrder: 51,
   );
 }
 

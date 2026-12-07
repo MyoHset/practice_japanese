@@ -1,5 +1,11 @@
 import 'package:practice_janpanese/core/database/app_database.dart';
 
+enum ExamCategory {
+  all,
+  jlpt,
+  natTest,
+}
+
 class ExamSession {
   const ExamSession(this.year, this.month);
   final int year;
@@ -20,11 +26,15 @@ class ExamSession {
 /// Immutable filter state for Past Exam List screen.
 class PastExamFilter {
   const PastExamFilter({
+    this.examCategory = ExamCategory.all,
     this.selectedSessions = const {},
     this.selectedMondaiTypes = const {},
     this.questionFrom,
     this.questionTo,
   });
+
+  /// Selected exam category (All / JLPT / NAT-TEST & Mock).
+  final ExamCategory examCategory;
 
   /// Selected exam sessions. Empty = all sessions.
   final Set<ExamSession> selectedSessions;
@@ -39,17 +49,20 @@ class PastExamFilter {
   final int? questionTo;
 
   bool get hasAnyFilter =>
+      examCategory != ExamCategory.all ||
       selectedSessions.isNotEmpty ||
       selectedMondaiTypes.isNotEmpty ||
       questionFrom != null ||
       questionTo != null;
 
   int get totalActiveFilters =>
+      (examCategory != ExamCategory.all ? 1 : 0) +
       selectedSessions.length +
       selectedMondaiTypes.length +
       (questionFrom != null || questionTo != null ? 1 : 0);
 
   PastExamFilter copyWith({
+    ExamCategory? examCategory,
     Set<ExamSession>? selectedSessions,
     Set<MondaiType>? selectedMondaiTypes,
     int? questionFrom,
@@ -57,6 +70,7 @@ class PastExamFilter {
     bool clearFromTo = false,
   }) {
     return PastExamFilter(
+      examCategory: examCategory ?? this.examCategory,
       selectedSessions: selectedSessions ?? this.selectedSessions,
       selectedMondaiTypes: selectedMondaiTypes ?? this.selectedMondaiTypes,
       questionFrom: clearFromTo ? null : (questionFrom ?? this.questionFrom),
@@ -70,6 +84,7 @@ class PastExamFilter {
   bool operator ==(Object other) =>
       identical(this, other) ||
       other is PastExamFilter &&
+          examCategory == other.examCategory &&
           _setEquals(selectedSessions, other.selectedSessions) &&
           _setEquals(selectedMondaiTypes, other.selectedMondaiTypes) &&
           questionFrom == other.questionFrom &&
@@ -77,6 +92,7 @@ class PastExamFilter {
 
   @override
   int get hashCode => Object.hash(
+        examCategory,
         selectedSessions.toString(),
         selectedMondaiTypes.toString(),
         questionFrom,

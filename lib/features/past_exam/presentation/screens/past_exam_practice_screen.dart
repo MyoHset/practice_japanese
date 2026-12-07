@@ -504,6 +504,7 @@ class _PastExamPracticeScreenState
       final filter = ref.watch(pastExamFilterProvider);
       args = PastExamPracticeArgs(
         level: level,
+        examCategory: filter.examCategory,
         sessions: filter.selectedSessions,
         questionFrom: filter.questionFrom,
         questionTo: filter.questionTo,

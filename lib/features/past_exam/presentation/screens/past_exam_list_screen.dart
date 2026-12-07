@@ -227,6 +227,19 @@ class PastExamListScreen extends ConsumerWidget {
       spacing: AppSpacing.xs,
       runSpacing: AppSpacing.xs,
       children: [
+        if (filter.examCategory != ExamCategory.all)
+          _SmallFilterChip(
+            label: filter.examCategory == ExamCategory.natTest
+                ? 'NAT-TEST / Mock'
+                : 'JLPT (真題)',
+            color: AppColors.secondary,
+            onRemove: () {
+              final cur = ref.read(pastExamFilterProvider);
+              ref.read(pastExamFilterProvider.notifier).state = cur.copyWith(
+                examCategory: ExamCategory.all,
+              );
+            },
+          ),
         ...filter.selectedSessions.map(
           (y) => _SmallFilterChip(
             label: '$y ခုနှစ်',
@@ -602,6 +615,54 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
                 vertical: AppSpacing.md,
               ),
               children: [
+                // ── 0. Exam Type filter (JLPT vs NAT-TEST / Mock) ────────
+                _buildSectionHeader(
+                  context,
+                  icon: Icons.school_rounded,
+                  label: 'စာမေးပွဲ အမျိုးအစား (Exam Type)',
+                  count: _draft.examCategory == ExamCategory.all ? 0 : 1,
+                ),
+                const SizedBox(height: AppSpacing.xs),
+                Wrap(
+                  spacing: AppSpacing.sm,
+                  runSpacing: AppSpacing.sm,
+                  children: [
+                    _buildToggleChip(
+                      label: 'အားလုံး (All)',
+                      selected: _draft.examCategory == ExamCategory.all,
+                      color: AppColors.primary,
+                      onTap: () => setState(
+                        () => _draft = _draft.copyWith(
+                          examCategory: ExamCategory.all,
+                        ),
+                      ),
+                    ),
+                    _buildToggleChip(
+                      label: 'JLPT (真題)',
+                      selected: _draft.examCategory == ExamCategory.jlpt,
+                      color: AppColors.primary,
+                      onTap: () => setState(
+                        () => _draft = _draft.copyWith(
+                          examCategory: ExamCategory.jlpt,
+                        ),
+                      ),
+                    ),
+                    _buildToggleChip(
+                      label: 'NAT-TEST / Mock',
+                      selected: _draft.examCategory == ExamCategory.natTest,
+                      color: AppColors.secondary,
+                      onTap: () => setState(
+                        () => _draft = _draft.copyWith(
+                          examCategory: ExamCategory.natTest,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: AppSpacing.lg),
+                const Divider(height: 1),
+                const SizedBox(height: AppSpacing.md),
+
                 // ── 1. Year filter ───────────────────────────────────────
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -1204,13 +1265,27 @@ class _PastExamCardState extends ConsumerState<_PastExamCard> {
         Row(
           children: [
             LevelChip(level: widget.source.jlptLevel ?? AppStrings.allLevels),
+            if (widget.source.name.toLowerCase().contains('nat') ||
+                widget.source.name.toLowerCase().contains('mock')) ...[
+              const SizedBox(width: AppSpacing.xs),
+              const AppPill(
+                label: 'NAT-TEST / Mock',
+                color: AppColors.secondary,
+              ),
+            ],
             const SizedBox(width: AppSpacing.sm),
             if (widget.source.examYear != null)
-              Text(
-                '${widget.source.examYear} ခုနှစ် ${widget.source.examMonth} လပိုင်း စာမေးပွဲ',
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: AppColors.textSoft,
-                    ),
+              Flexible(
+                child: Text(
+                  (widget.source.name.toLowerCase().contains('nat') ||
+                          widget.source.name.toLowerCase().contains('mock'))
+                      ? 'Mock Test (${widget.source.examYear}/${widget.source.examMonth})'
+                      : '${widget.source.examYear} ခုနှစ် ${widget.source.examMonth} လပိုင်း စာမေးပွဲ',
+                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                        color: AppColors.textSoft,
+                      ),
+                  overflow: TextOverflow.ellipsis,
+                ),
               ),
           ],
         ),
