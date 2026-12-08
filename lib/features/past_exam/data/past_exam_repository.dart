@@ -30,16 +30,22 @@ class PastExamRepository {
     return query.watch();
   }
 
-  /// Watches distinct exam years available for [level].
-  Stream<List<ExamSession>> watchAvailableSessions(String level) {
+  /// Watches distinct exam years available for [level] and [examCategory].
+  Stream<List<ExamSession>> watchAvailableSessions(
+    String level, {
+    ExamCategory examCategory = ExamCategory.all,
+  }) {
+    var whereCond = _db.sources.type.equalsValue(SourceType.pastExam) &
+        (_db.sources.jlptLevel.equals(level) | _db.sources.jlptLevel.isNull()) &
+        _db.sources.examYear.isNotNull();
+    final categoryCond = _examCategoryCondition(examCategory);
+    if (categoryCond != null) {
+      whereCond = whereCond & categoryCond;
+    }
+
     final q = _db.selectOnly(_db.sources, distinct: true)
       ..addColumns([_db.sources.examYear, _db.sources.examMonth])
-      ..where(
-        _db.sources.type.equalsValue(SourceType.pastExam) &
-            (_db.sources.jlptLevel.equals(level) |
-                _db.sources.jlptLevel.isNull()) &
-            _db.sources.examYear.isNotNull(),
-      )
+      ..where(whereCond)
       ..orderBy([
         OrderingTerm(
           expression: _db.sources.examYear,
@@ -63,6 +69,25 @@ class PastExamRepository {
         return sessions.toList();
       },
     );
+  }
+
+  /// Watches NAT-TEST / Mock exam sources available for [level].
+  Stream<List<Source>> watchNatTestSources(String level) {
+    final lowerName = _db.sources.name.lower();
+    final isNatOrMock = lowerName.like('%nat%') | lowerName.like('%mock%');
+    final query = _db.select(_db.sources)
+      ..where(
+        (tbl) =>
+            tbl.type.equalsValue(SourceType.pastExam) &
+            (tbl.jlptLevel.equals(level) | tbl.jlptLevel.isNull()) &
+            isNatOrMock,
+      )
+      ..orderBy([
+        (tbl) =>
+            OrderingTerm(expression: tbl.sortOrder, mode: OrderingMode.asc),
+        (tbl) => OrderingTerm(expression: tbl.id, mode: OrderingMode.asc),
+      ]);
+    return query.watch();
   }
 
   /// Watches distinct mondai types available for [level].
@@ -120,10 +145,9 @@ class PastExamRepository {
           cond = cond & categoryCond;
         }
 
-        //     final categoryCond = _examCategoryCondition(filter.examCategory);
-        // if (categoryCond != null) {
-        //   query.where(categoryCond);
-        // }
+        if (filter.selectedSourceIds.isNotEmpty) {
+          cond = cond & tbl.id.isIn(filter.selectedSourceIds);
+        }
 
         if (filter.selectedSessions.isNotEmpty) {
           Expression<bool> sessionCond = const Constant(false);
@@ -187,6 +211,10 @@ class PastExamRepository {
     final categoryCond = _examCategoryCondition(filter.examCategory);
     if (categoryCond != null) {
       query.where(categoryCond);
+    }
+
+    if (filter.selectedSourceIds.isNotEmpty) {
+      query.where(_db.sources.id.isIn(filter.selectedSourceIds));
     }
 
     if (filter.selectedSessions.isNotEmpty) {

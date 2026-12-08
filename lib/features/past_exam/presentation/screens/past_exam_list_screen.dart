@@ -223,6 +223,9 @@ class PastExamListScreen extends ConsumerWidget {
     PastExamFilter filter,
     WidgetRef ref,
   ) {
+    final natSources = ref.watch(natTestSourcesProvider).valueOrNull ?? const [];
+    final sourceNameById = {for (final s in natSources) s.id: s.name};
+
     return Wrap(
       spacing: AppSpacing.xs,
       runSpacing: AppSpacing.xs,
@@ -237,9 +240,22 @@ class PastExamListScreen extends ConsumerWidget {
               final cur = ref.read(pastExamFilterProvider);
               ref.read(pastExamFilterProvider.notifier).state = cur.copyWith(
                 examCategory: ExamCategory.all,
+                selectedSourceIds: const {},
               );
             },
           ),
+        ...filter.selectedSourceIds.map(
+          (id) => _SmallFilterChip(
+            label: sourceNameById[id] ?? 'Mock #$id',
+            color: AppColors.secondary,
+            onRemove: () {
+              final cur = ref.read(pastExamFilterProvider);
+              ref.read(pastExamFilterProvider.notifier).state = cur.copyWith(
+                selectedSourceIds: {...cur.selectedSourceIds}..remove(id),
+              );
+            },
+          ),
+        ),
         ...filter.selectedSessions.map(
           (y) => _SmallFilterChip(
             label: '$y ခုနှစ်',
@@ -477,6 +493,45 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
     });
   }
 
+  void _toggleSourceId(int sourceId) {
+    setState(() {
+      final set = {..._draft.selectedSourceIds};
+      if (set.contains(sourceId)) {
+        set.remove(sourceId);
+      } else {
+        set.add(sourceId);
+      }
+      _draft = _draft.copyWith(selectedSourceIds: set);
+    });
+  }
+
+  void _toggleAllSourceIds(List<Source> sources) {
+    setState(() {
+      final ids = sources.map((s) => s.id).toList();
+      final allSelected = ids.every(_draft.selectedSourceIds.contains);
+      if (allSelected) {
+        _draft = _draft.copyWith(
+          selectedSourceIds: {..._draft.selectedSourceIds}..removeAll(ids),
+        );
+      } else {
+        _draft = _draft.copyWith(
+          selectedSourceIds: {..._draft.selectedSourceIds}..addAll(ids),
+        );
+      }
+    });
+  }
+
+  void _selectCategory(ExamCategory category) {
+    if (_draft.examCategory == category) return;
+    setState(() {
+      _draft = _draft.copyWith(
+        examCategory: category,
+        selectedSessions: const {},
+        selectedSourceIds: const {},
+      );
+    });
+  }
+
   void _toggleMondaiType(MondaiType type) {
     setState(() {
       final set = {..._draft.selectedMondaiTypes};
@@ -525,7 +580,10 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
 
   @override
   Widget build(BuildContext context) {
-    final sessionsAsync = ref.watch(pastExamAvailableYearsProvider);
+    final sessionsAsync = ref.watch(
+      pastExamSessionsByCategoryProvider(_draft.examCategory),
+    );
+    final natTestSourcesAsync = ref.watch(natTestSourcesProvider);
     final mondaiAsync = ref.watch(pastExamAvailableMondaiTypesProvider);
 
     return Container(
@@ -631,31 +689,19 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
                       label: 'အားလုံး (All)',
                       selected: _draft.examCategory == ExamCategory.all,
                       color: AppColors.primary,
-                      onTap: () => setState(
-                        () => _draft = _draft.copyWith(
-                          examCategory: ExamCategory.all,
-                        ),
-                      ),
+                      onTap: () => _selectCategory(ExamCategory.all),
                     ),
                     _buildToggleChip(
                       label: 'JLPT (真題)',
                       selected: _draft.examCategory == ExamCategory.jlpt,
                       color: AppColors.primary,
-                      onTap: () => setState(
-                        () => _draft = _draft.copyWith(
-                          examCategory: ExamCategory.jlpt,
-                        ),
-                      ),
+                      onTap: () => _selectCategory(ExamCategory.jlpt),
                     ),
                     _buildToggleChip(
                       label: 'NAT-TEST / Mock',
                       selected: _draft.examCategory == ExamCategory.natTest,
                       color: AppColors.secondary,
-                      onTap: () => setState(
-                        () => _draft = _draft.copyWith(
-                          examCategory: ExamCategory.natTest,
-                        ),
-                      ),
+                      onTap: () => _selectCategory(ExamCategory.natTest),
                     ),
                   ],
                 ),
@@ -663,83 +709,162 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
                 const Divider(height: 1),
                 const SizedBox(height: AppSpacing.md),
 
-                // ── 1. Year filter ───────────────────────────────────────
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    _buildSectionHeader(
-                      context,
-                      icon: Icons.calendar_month_rounded,
-                      label: 'စာမေးပွဲ နှစ် (Exam Year)',
-                      count: _draft.selectedSessions.length,
-                    ),
-                    sessionsAsync.when(
-                      data: (sessions) {
-                        if (sessions.isEmpty) return const SizedBox.shrink();
-                        final allSelected =
-                            sessions.every(_draft.selectedSessions.contains);
-                        final selectedCount = sessions
-                            .where(_draft.selectedSessions.contains)
-                            .length;
-                        return InkWell(
-                          onTap: () => _toggleAllSessions(sessions),
-                          borderRadius: BorderRadius.circular(AppRadius.sm),
-                          child: Padding(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 6,
-                              vertical: 4,
+                // ── 1. NAT-TEST Mocks OR Exam Year filter ────────────────
+                if (_draft.examCategory == ExamCategory.natTest) ...[
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      _buildSectionHeader(
+                        context,
+                        icon: Icons.assignment_rounded,
+                        label: 'NAT-TEST / Mock စာမေးပွဲများ',
+                        count: _draft.selectedSourceIds.length,
+                      ),
+                      natTestSourcesAsync.when(
+                        data: (sources) {
+                          if (sources.isEmpty) return const SizedBox.shrink();
+                          final allSelected = sources
+                              .every((s) => _draft.selectedSourceIds.contains(s.id));
+                          final selectedCount = sources
+                              .where((s) => _draft.selectedSourceIds.contains(s.id))
+                              .length;
+                          return InkWell(
+                            onTap: () => _toggleAllSourceIds(sources),
+                            borderRadius: BorderRadius.circular(AppRadius.sm),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 6,
+                                vertical: 4,
+                              ),
+                              child: Icon(
+                                allSelected
+                                    ? Icons.check_box_rounded
+                                    : (selectedCount > 0
+                                        ? Icons.indeterminate_check_box_rounded
+                                        : Icons.check_box_outline_blank_rounded),
+                                size: 20,
+                                color: selectedCount > 0
+                                    ? AppColors.secondary
+                                    : AppColors.textSoft,
+                              ),
                             ),
-                            child: Icon(
-                              allSelected
-                                  ? Icons.check_box_rounded
-                                  : (selectedCount > 0
-                                      ? Icons.indeterminate_check_box_rounded
-                                      : Icons.check_box_outline_blank_rounded),
-                              size: 20,
-                              color: selectedCount > 0
-                                  ? AppColors.primary
-                                  : AppColors.textSoft,
-                            ),
-                          ),
-                        );
-                      },
-                      loading: () => const SizedBox.shrink(),
-                      error: (_, __) => const SizedBox.shrink(),
-                    ),
-                  ],
-                ),
-                const SizedBox(height: AppSpacing.xs),
-                sessionsAsync.when(
-                  data: (sessions) => sessions.isEmpty
-                      ? const Padding(
-                          padding: EdgeInsets.all(AppSpacing.md),
-                          child: Text(
-                            'နှစ်အချက်အလက် မရှိသေးပါ',
-                            style: TextStyle(color: AppColors.textSoft),
-                          ),
-                        )
-                      : Wrap(
-                          spacing: AppSpacing.sm,
-                          runSpacing: AppSpacing.sm,
-                          children: sessions.map((session) {
-                            final selected =
-                                _draft.selectedSessions.contains(session);
-                            return _buildToggleChip(
-                              label: session.toString(),
-                              selected: selected,
-                              color: AppColors.primary,
-                              onTap: () => _toggleSession(session),
-                            );
-                          }).toList(),
-                        ),
-                  loading: () => const Center(
-                    child: Padding(
-                      padding: EdgeInsets.all(AppSpacing.md),
-                      child: CircularProgressIndicator(),
-                    ),
+                          );
+                        },
+                        loading: () => const SizedBox.shrink(),
+                        error: (_, __) => const SizedBox.shrink(),
+                      ),
+                    ],
                   ),
-                  error: (_, __) => const SizedBox.shrink(),
-                ),
+                  const SizedBox(height: AppSpacing.xs),
+                  natTestSourcesAsync.when(
+                    data: (sources) => sources.isEmpty
+                        ? const Padding(
+                            padding: EdgeInsets.all(AppSpacing.md),
+                            child: Text(
+                              'NAT-TEST / Mock စာမေးပွဲ မရှိသေးပါ',
+                              style: TextStyle(color: AppColors.textSoft),
+                            ),
+                          )
+                        : Wrap(
+                            spacing: AppSpacing.sm,
+                            runSpacing: AppSpacing.sm,
+                            children: sources.map((src) {
+                              final selected =
+                                  _draft.selectedSourceIds.contains(src.id);
+                              return _buildToggleChip(
+                                label: src.name,
+                                selected: selected,
+                                color: AppColors.secondary,
+                                onTap: () => _toggleSourceId(src.id),
+                              );
+                            }).toList(),
+                          ),
+                    loading: () => const Center(
+                      child: Padding(
+                        padding: EdgeInsets.all(AppSpacing.md),
+                        child: CircularProgressIndicator(),
+                      ),
+                    ),
+                    error: (_, __) => const SizedBox.shrink(),
+                  ),
+                ] else ...[
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      _buildSectionHeader(
+                        context,
+                        icon: Icons.calendar_month_rounded,
+                        label: 'စာမေးပွဲ နှစ် (Exam Year)',
+                        count: _draft.selectedSessions.length,
+                      ),
+                      sessionsAsync.when(
+                        data: (sessions) {
+                          if (sessions.isEmpty) return const SizedBox.shrink();
+                          final allSelected =
+                              sessions.every(_draft.selectedSessions.contains);
+                          final selectedCount = sessions
+                              .where(_draft.selectedSessions.contains)
+                              .length;
+                          return InkWell(
+                            onTap: () => _toggleAllSessions(sessions),
+                            borderRadius: BorderRadius.circular(AppRadius.sm),
+                            child: Padding(
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 6,
+                                vertical: 4,
+                              ),
+                              child: Icon(
+                                allSelected
+                                    ? Icons.check_box_rounded
+                                    : (selectedCount > 0
+                                        ? Icons.indeterminate_check_box_rounded
+                                        : Icons.check_box_outline_blank_rounded),
+                                size: 20,
+                                color: selectedCount > 0
+                                    ? AppColors.primary
+                                    : AppColors.textSoft,
+                              ),
+                            ),
+                          );
+                        },
+                        loading: () => const SizedBox.shrink(),
+                        error: (_, __) => const SizedBox.shrink(),
+                      ),
+                    ],
+                  ),
+                  const SizedBox(height: AppSpacing.xs),
+                  sessionsAsync.when(
+                    data: (sessions) => sessions.isEmpty
+                        ? const Padding(
+                            padding: EdgeInsets.all(AppSpacing.md),
+                            child: Text(
+                              'နှစ်အချက်အလက် မရှိသေးပါ',
+                              style: TextStyle(color: AppColors.textSoft),
+                            ),
+                          )
+                        : Wrap(
+                            spacing: AppSpacing.sm,
+                            runSpacing: AppSpacing.sm,
+                            children: sessions.map((session) {
+                              final selected =
+                                  _draft.selectedSessions.contains(session);
+                              return _buildToggleChip(
+                                label: session.toString(),
+                                selected: selected,
+                                color: AppColors.primary,
+                                onTap: () => _toggleSession(session),
+                              );
+                            }).toList(),
+                          ),
+                    loading: () => const Center(
+                      child: Padding(
+                        padding: EdgeInsets.all(AppSpacing.md),
+                        child: CircularProgressIndicator(),
+                      ),
+                    ),
+                    error: (_, __) => const SizedBox.shrink(),
+                  ),
+                ],
                 const SizedBox(height: AppSpacing.lg),
                 const Divider(height: 1),
                 const SizedBox(height: AppSpacing.md),
@@ -1033,7 +1158,7 @@ class _FilterPanelState extends ConsumerState<_FilterPanel> {
                           Expanded(
                             child: OutlinedButton(
                               onPressed: _apply,
-                              child: const Text('Cancel'),
+                              child: const Text('Apply (စစ်ထုတ်မည်)'),
                             ),
                           ),
                           const SizedBox(width: AppSpacing.sm),

@@ -13,6 +13,7 @@ import 'package:practice_janpanese/core/widgets/app_progress_bar.dart';
 import 'package:practice_janpanese/core/widgets/async_value_view.dart';
 import 'package:practice_janpanese/features/level/presentation/providers/selected_level_provider.dart';
 import 'package:practice_janpanese/core/extensions/build_context_x.dart';
+import 'package:practice_janpanese/features/past_exam/domain/past_exam_filter.dart';
 import 'package:practice_janpanese/features/past_exam/domain/past_exam_question.dart';
 import 'package:practice_janpanese/features/past_exam/presentation/providers/past_exam_providers.dart';
 
@@ -504,6 +505,7 @@ class _PastExamPracticeScreenState
       final filter = ref.watch(pastExamFilterProvider);
       args = PastExamPracticeArgs(
         level: level,
+        sourceIds: filter.selectedSourceIds.toList(),
         examCategory: filter.examCategory,
         sessions: filter.selectedSessions,
         questionFrom: filter.questionFrom,
@@ -516,12 +518,16 @@ class _PastExamPracticeScreenState
       } else if (filter.selectedMondaiTypes.length > 1) {
         title =
             'ရွေးချယ်ထားသော မေးခွန်းများ (${filter.selectedMondaiTypes.length} မျိုး)';
+      } else if (filter.examCategory == ExamCategory.natTest) {
+        title = '$level NAT-TEST / Mock မေးခွန်းများ';
       } else {
         title = '$level စာမေးပွဲ မေးခွန်းအားလုံး';
       }
       subtitle = filter.selectedSessions.isNotEmpty
           ? '${filter.selectedSessions.join(", ")} ခုနှစ်'
-          : '$level Past Exams';
+          : (filter.examCategory == ExamCategory.natTest
+              ? '$level NAT-TEST / Mock'
+              : '$level Past Exams');
     } else if (widget.mondaiType != null) {
       args = PastExamPracticeArgs(
         sourceId: widget.sourceId,

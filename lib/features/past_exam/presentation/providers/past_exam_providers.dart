@@ -24,11 +24,26 @@ final currentLevelPastExamsProvider = StreamProvider<List<Source>>((ref) {
 final pastExamFilterProvider =
     StateProvider<PastExamFilter>((ref) => const PastExamFilter());
 
-/// Provides available exam sessions for the current level.
+/// Provides available exam sessions for the current level and category.
 final pastExamAvailableYearsProvider = StreamProvider<List<ExamSession>>((ref) {
   final level = ref.watch(selectedLevelProvider);
   final repo = ref.watch(pastExamRepositoryProvider);
   return repo.watchAvailableSessions(level);
+});
+
+/// Provides available exam sessions for a specific [ExamCategory].
+final pastExamSessionsByCategoryProvider =
+    StreamProvider.family<List<ExamSession>, ExamCategory>((ref, category) {
+  final level = ref.watch(selectedLevelProvider);
+  final repo = ref.watch(pastExamRepositoryProvider);
+  return repo.watchAvailableSessions(level, examCategory: category);
+});
+
+/// Provides available NAT-TEST / Mock exam sources for the current level.
+final natTestSourcesProvider = StreamProvider<List<Source>>((ref) {
+  final level = ref.watch(selectedLevelProvider);
+  final repo = ref.watch(pastExamRepositoryProvider);
+  return repo.watchNatTestSources(level);
 });
 
 /// Provides available mondai types for the current level.

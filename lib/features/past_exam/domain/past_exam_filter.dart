@@ -27,6 +27,7 @@ class ExamSession {
 class PastExamFilter {
   const PastExamFilter({
     this.examCategory = ExamCategory.all,
+    this.selectedSourceIds = const {},
     this.selectedSessions = const {},
     this.selectedMondaiTypes = const {},
     this.questionFrom,
@@ -35,6 +36,9 @@ class PastExamFilter {
 
   /// Selected exam category (All / JLPT / NAT-TEST & Mock).
   final ExamCategory examCategory;
+
+  /// Selected specific exam source IDs (e.g. Mock 1, Mock 2). Empty = all.
+  final Set<int> selectedSourceIds;
 
   /// Selected exam sessions. Empty = all sessions.
   final Set<ExamSession> selectedSessions;
@@ -50,6 +54,7 @@ class PastExamFilter {
 
   bool get hasAnyFilter =>
       examCategory != ExamCategory.all ||
+      selectedSourceIds.isNotEmpty ||
       selectedSessions.isNotEmpty ||
       selectedMondaiTypes.isNotEmpty ||
       questionFrom != null ||
@@ -57,12 +62,14 @@ class PastExamFilter {
 
   int get totalActiveFilters =>
       (examCategory != ExamCategory.all ? 1 : 0) +
+      selectedSourceIds.length +
       selectedSessions.length +
       selectedMondaiTypes.length +
       (questionFrom != null || questionTo != null ? 1 : 0);
 
   PastExamFilter copyWith({
     ExamCategory? examCategory,
+    Set<int>? selectedSourceIds,
     Set<ExamSession>? selectedSessions,
     Set<MondaiType>? selectedMondaiTypes,
     int? questionFrom,
@@ -71,6 +78,7 @@ class PastExamFilter {
   }) {
     return PastExamFilter(
       examCategory: examCategory ?? this.examCategory,
+      selectedSourceIds: selectedSourceIds ?? this.selectedSourceIds,
       selectedSessions: selectedSessions ?? this.selectedSessions,
       selectedMondaiTypes: selectedMondaiTypes ?? this.selectedMondaiTypes,
       questionFrom: clearFromTo ? null : (questionFrom ?? this.questionFrom),
@@ -85,6 +93,7 @@ class PastExamFilter {
       identical(this, other) ||
       other is PastExamFilter &&
           examCategory == other.examCategory &&
+          _setEquals(selectedSourceIds, other.selectedSourceIds) &&
           _setEquals(selectedSessions, other.selectedSessions) &&
           _setEquals(selectedMondaiTypes, other.selectedMondaiTypes) &&
           questionFrom == other.questionFrom &&
@@ -93,6 +102,7 @@ class PastExamFilter {
   @override
   int get hashCode => Object.hash(
         examCategory,
+        selectedSourceIds.toString(),
         selectedSessions.toString(),
         selectedMondaiTypes.toString(),
         questionFrom,
