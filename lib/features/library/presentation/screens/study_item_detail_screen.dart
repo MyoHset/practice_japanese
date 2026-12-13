@@ -7,6 +7,7 @@ import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
+import 'package:practice_janpanese/features/library/domain/kanji_compound_item.dart';
 import 'package:practice_janpanese/features/library/domain/study_item.dart';
 import 'package:practice_janpanese/features/library/presentation/providers/library_providers.dart';
 
@@ -17,12 +18,14 @@ class StudyItemDetailScreen extends ConsumerStatefulWidget {
     required this.items,
     required this.initialIndex,
     required this.kind,
+    this.sourceId,
     this.title,
   });
 
   final List<StudyItem> items;
   final int initialIndex;
   final ContentKind kind;
+  final int? sourceId;
   final String? title;
 
   @override
@@ -536,9 +539,137 @@ class _StudyItemDetailScreenState extends ConsumerState<StudyItemDetailScreen> {
                 ),
               ),
             ],
+
+            // Compound Vocabulary List for Kanji
+            if (widget.kind == ContentKind.kanji)
+              _buildKanjiCompoundsSection(context, item.id),
           ],
         ),
       ),
+    );
+  }
+
+  Widget _buildKanjiCompoundsSection(BuildContext context, int kanjiId) {
+    final compoundsAsync = ref.watch(
+      kanjiCompoundsProvider((kanjiId: kanjiId, sourceId: widget.sourceId)),
+    );
+
+    return compoundsAsync.when(
+      loading: () => const Padding(
+        padding: EdgeInsets.only(top: AppSpacing.md),
+        child: LinearProgressIndicator(minHeight: 2),
+      ),
+      error: (_, __) => const SizedBox.shrink(),
+      data: (List<KanjiCompoundItem> compounds) {
+        if (compounds.isEmpty) return const SizedBox.shrink();
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            const SizedBox(height: AppSpacing.md),
+            Text(
+              'တွဲလုံး Vocab များ (${compounds.length})',
+              style: const TextStyle(
+                fontSize: 12,
+                fontWeight: FontWeight.w700,
+                color: AppColors.textSoft,
+              ),
+            ),
+            const SizedBox(height: 6),
+            Container(
+              width: double.infinity,
+              decoration: BoxDecoration(
+                color: AppColors.background,
+                borderRadius: BorderRadius.circular(AppRadius.md),
+                border: Border.all(color: AppColors.divider),
+              ),
+              child: ListView.separated(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                itemCount: compounds.length,
+                separatorBuilder: (_, __) => const Divider(
+                  height: 1,
+                  color: AppColors.divider,
+                ),
+                itemBuilder: (context, idx) {
+                  final vocab = compounds[idx];
+                  return Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: AppSpacing.md,
+                      vertical: AppSpacing.sm + 2,
+                    ),
+                    child: Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Container(
+                          width: 22,
+                          height: 22,
+                          alignment: Alignment.center,
+                          decoration: BoxDecoration(
+                            color: AppColors.primarySoft,
+                            borderRadius: BorderRadius.circular(6),
+                          ),
+                          child: Text(
+                            '${idx + 1}',
+                            style: const TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                              color: AppColors.primary,
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: AppSpacing.sm),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Wrap(
+                                crossAxisAlignment: WrapCrossAlignment.center,
+                                spacing: 8,
+                                runSpacing: 2,
+                                children: [
+                                  Text(
+                                    vocab.word,
+                                    style: const TextStyle(
+                                      fontSize: 16,
+                                      fontWeight: FontWeight.w700,
+                                      color: AppColors.text,
+                                    ),
+                                  ),
+                                  if (vocab.reading.isNotEmpty)
+                                    Text(
+                                      vocab.reading,
+                                      style: const TextStyle(
+                                        fontSize: 13,
+                                        fontWeight: FontWeight.w600,
+                                        color: AppColors.primary,
+                                      ),
+                                    ),
+                                ],
+                              ),
+                              if (vocab.meaning != null &&
+                                  vocab.meaning!.isNotEmpty) ...[
+                                const SizedBox(height: 2),
+                                Text(
+                                  vocab.meaning!,
+                                  style: const TextStyle(
+                                    fontSize: 13,
+                                    color: AppColors.textSoft,
+                                    height: 1.3,
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  );
+                },
+              ),
+            ),
+          ],
+        );
+      },
     );
   }
 

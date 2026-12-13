@@ -160,6 +160,7 @@ class WeakItemsModal extends ConsumerWidget {
                             items: items,
                             initialIndex: index,
                             kind: kind,
+                            sourceId: sourceId,
                             title: title,
                           ),
                         ),

@@ -111,5 +111,16 @@ void main() {
       week1Items.every((item) => item.mnemonic != null && item.mnemonic!.isNotEmpty),
       isTrue,
     );
+
+    final compoundsScoped = await repo.getKanjiCompounds(
+      day1Items.first.id,
+      sourceId: kanjiSource.id,
+    );
+    expect(compoundsScoped.length, greaterThanOrEqualTo(2));
+    expect(compoundsScoped.any((v) => v.word == '禁止'), isTrue);
+    expect(compoundsScoped.any((v) => v.word == '禁煙'), isTrue);
+
+    final compoundsAll = await repo.getKanjiCompounds(day1Items.first.id);
+    expect(compoundsAll.length, greaterThanOrEqualTo(compoundsScoped.length));
   });
 }

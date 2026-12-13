@@ -60,6 +60,7 @@ class UnitListModeScreen extends ConsumerWidget {
                     items: items,
                     initialIndex: index,
                     kind: kind,
+                    sourceId: sourceId,
                     title: unitTitle,
                   ),
                 ),

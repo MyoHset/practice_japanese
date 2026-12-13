@@ -1,6 +1,7 @@
 import 'package:drift/drift.dart';
 import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
+import 'package:practice_janpanese/features/library/domain/kanji_compound_item.dart';
 import 'package:practice_janpanese/features/library/domain/study_item.dart';
 import 'package:practice_janpanese/features/library/domain/unit_progress.dart';
 
@@ -590,5 +591,60 @@ class LibraryRepository {
       );
 
     return query.watchSingle().map((row) => row.read(countAll()) ?? 0);
+  }
+
+  /// Fetches compound vocabulary words (熟語) linked to a Kanji, optionally scoped to [sourceId].
+  Future<List<KanjiCompoundItem>> getKanjiCompounds(
+    int kanjiId, {
+    int? sourceId,
+  }) async {
+    Future<List<KanjiCompoundItem>> runQuery(int? scopedSourceId) async {
+      final sourceClause =
+          scopedSourceId != null ? 'AND kc.source_id = :sourceId' : '';
+      final sql = '''
+        SELECT
+          v.id AS vocab_id,
+          v.word AS word,
+          v.reading AS reading,
+          COALESCE(v.meaning_my, v.meaning_en) AS meaning
+        FROM kanji_compounds kc
+        JOIN vocabularies v ON v.id = kc.vocab_id
+        WHERE kc.kanji_id = :kanjiId $sourceClause
+        ORDER BY kc.position ASC, kc.id ASC
+      ''';
+      final rows = await _db.customSelect(
+        sql,
+        variables: [
+          Variable.withInt(kanjiId),
+          if (scopedSourceId != null) Variable.withInt(scopedSourceId),
+        ],
+        readsFrom: {_db.kanjiCompounds, _db.vocabularies},
+      ).get();
+
+      final seen = <String>{};
+      final items = <KanjiCompoundItem>[];
+      for (final row in rows) {
+        final word = row.read<String>('word');
+        final reading = row.read<String>('reading');
+        final key = '${word}_$reading';
+        if (seen.add(key)) {
+          items.add(
+            KanjiCompoundItem(
+              id: row.read<int>('vocab_id'),
+              word: word,
+              reading: reading,
+              meaning: row.readNullable<String>('meaning'),
+            ),
+          );
+        }
+      }
+      return items;
+    }
+
+    if (sourceId != null) {
+      final scoped = await runQuery(sourceId);
+      if (scoped.isNotEmpty) return scoped;
+    }
+    return runQuery(null);
   }
 }

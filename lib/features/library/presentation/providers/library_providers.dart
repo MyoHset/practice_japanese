@@ -3,6 +3,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:practice_janpanese/core/providers/core_providers.dart';
 import 'package:practice_janpanese/features/library/data/library_repository.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
+import 'package:practice_janpanese/features/library/domain/kanji_compound_item.dart';
 import 'package:practice_janpanese/features/library/domain/study_item.dart';
 import 'package:practice_janpanese/features/library/domain/unit_progress.dart';
 
@@ -192,3 +193,15 @@ final dueReviewCountProvider = StreamProvider<int>((ref) {
   final repo = ref.watch(libraryRepositoryProvider);
   return repo.watchDueReviewCount();
 });
+
+/// Parameter record for [kanjiCompoundsProvider].
+typedef KanjiCompoundsParams = ({int kanjiId, int? sourceId});
+
+/// Loads compound vocabulary words (熟語) for a given Kanji.
+final kanjiCompoundsProvider =
+    FutureProvider.family<List<KanjiCompoundItem>, KanjiCompoundsParams>(
+  (ref, params) {
+    final repo = ref.watch(libraryRepositoryProvider);
+    return repo.getKanjiCompounds(params.kanjiId, sourceId: params.sourceId);
+  },
+);
