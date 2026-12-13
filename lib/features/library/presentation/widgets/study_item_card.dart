@@ -146,6 +146,46 @@ class StudyItemCard extends ConsumerWidget {
                       ),
                     ),
                   ],
+                  if (item.mnemonic != null && item.mnemonic!.isNotEmpty) ...[
+                    const SizedBox(height: AppSpacing.xs),
+                    Container(
+                      width: double.infinity,
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: AppSpacing.sm,
+                        vertical: AppSpacing.xs,
+                      ),
+                      decoration: BoxDecoration(
+                        color: const Color(0xFFFFFBEB),
+                        borderRadius: BorderRadius.circular(AppRadius.sm),
+                        border: Border.all(color: const Color(0xFFFDE68A)),
+                      ),
+                      child: Row(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          const Text(
+                            '💡 မှတ်နည်း: ',
+                            style: TextStyle(
+                              fontSize: 11,
+                              fontWeight: FontWeight.w700,
+                              color: Color(0xFFB45309),
+                            ),
+                          ),
+                          Expanded(
+                            child: Text(
+                              item.mnemonic!,
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .bodySmall
+                                  ?.copyWith(
+                                    color: const Color(0xFF78350F),
+                                    height: 1.35,
+                                  ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ],
                   if (item.exampleJp != null && item.exampleJp!.isNotEmpty) ...[
                     const SizedBox(height: AppSpacing.sm),
                     Container(

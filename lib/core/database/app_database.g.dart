@@ -681,9 +681,15 @@ class $KanjisTable extends Kanjis with TableInfo<$KanjisTable, Kanji> {
   late final GeneratedColumn<String> radical = GeneratedColumn<String>(
       'radical', aliasedName, true,
       type: DriftSqlType.string, requiredDuringInsert: false);
+  static const VerificationMeta _mnemonicMeta =
+      const VerificationMeta('mnemonic');
+  @override
+  late final GeneratedColumn<String> mnemonic = GeneratedColumn<String>(
+      'mnemonic', aliasedName, true,
+      type: DriftSqlType.string, requiredDuringInsert: false);
   @override
   List<GeneratedColumn> get $columns =>
-      [id, character, meaningMy, meaningEn, strokeCount, radical];
+      [id, character, meaningMy, meaningEn, strokeCount, radical, mnemonic];
   @override
   String get aliasedName => _alias ?? actualTableName;
   @override
@@ -721,6 +727,10 @@ class $KanjisTable extends Kanjis with TableInfo<$KanjisTable, Kanji> {
       context.handle(_radicalMeta,
           radical.isAcceptableOrUnknown(data['radical']!, _radicalMeta));
     }
+    if (data.containsKey('mnemonic')) {
+      context.handle(_mnemonicMeta,
+          mnemonic.isAcceptableOrUnknown(data['mnemonic']!, _mnemonicMeta));
+    }
     return context;
   }
 
@@ -742,6 +752,8 @@ class $KanjisTable extends Kanjis with TableInfo<$KanjisTable, Kanji> {
           .read(DriftSqlType.int, data['${effectivePrefix}stroke_count']),
       radical: attachedDatabase.typeMapping
           .read(DriftSqlType.string, data['${effectivePrefix}radical']),
+      mnemonic: attachedDatabase.typeMapping
+          .read(DriftSqlType.string, data['${effectivePrefix}mnemonic']),
     );
   }
 
@@ -758,13 +770,15 @@ class Kanji extends DataClass implements Insertable<Kanji> {
   final String? meaningEn;
   final int? strokeCount;
   final String? radical;
+  final String? mnemonic;
   const Kanji(
       {required this.id,
       required this.character,
       this.meaningMy,
       this.meaningEn,
       this.strokeCount,
-      this.radical});
+      this.radical,
+      this.mnemonic});
   @override
   Map<String, Expression> toColumns(bool nullToAbsent) {
     final map = <String, Expression>{};
@@ -781,6 +795,9 @@ class Kanji extends DataClass implements Insertable<Kanji> {
     }
     if (!nullToAbsent || radical != null) {
       map['radical'] = Variable<String>(radical);
+    }
+    if (!nullToAbsent || mnemonic != null) {
+      map['mnemonic'] = Variable<String>(mnemonic);
     }
     return map;
   }
@@ -801,6 +818,9 @@ class Kanji extends DataClass implements Insertable<Kanji> {
       radical: radical == null && nullToAbsent
           ? const Value.absent()
           : Value(radical),
+      mnemonic: mnemonic == null && nullToAbsent
+          ? const Value.absent()
+          : Value(mnemonic),
     );
   }
 
@@ -814,6 +834,7 @@ class Kanji extends DataClass implements Insertable<Kanji> {
       meaningEn: serializer.fromJson<String?>(json['meaningEn']),
       strokeCount: serializer.fromJson<int?>(json['strokeCount']),
       radical: serializer.fromJson<String?>(json['radical']),
+      mnemonic: serializer.fromJson<String?>(json['mnemonic']),
     );
   }
   @override
@@ -826,6 +847,7 @@ class Kanji extends DataClass implements Insertable<Kanji> {
       'meaningEn': serializer.toJson<String?>(meaningEn),
       'strokeCount': serializer.toJson<int?>(strokeCount),
       'radical': serializer.toJson<String?>(radical),
+      'mnemonic': serializer.toJson<String?>(mnemonic),
     };
   }
 
@@ -835,7 +857,8 @@ class Kanji extends DataClass implements Insertable<Kanji> {
           Value<String?> meaningMy = const Value.absent(),
           Value<String?> meaningEn = const Value.absent(),
           Value<int?> strokeCount = const Value.absent(),
-          Value<String?> radical = const Value.absent()}) =>
+          Value<String?> radical = const Value.absent(),
+          Value<String?> mnemonic = const Value.absent()}) =>
       Kanji(
         id: id ?? this.id,
         character: character ?? this.character,
@@ -843,6 +866,7 @@ class Kanji extends DataClass implements Insertable<Kanji> {
         meaningEn: meaningEn.present ? meaningEn.value : this.meaningEn,
         strokeCount: strokeCount.present ? strokeCount.value : this.strokeCount,
         radical: radical.present ? radical.value : this.radical,
+        mnemonic: mnemonic.present ? mnemonic.value : this.mnemonic,
       );
   Kanji copyWithCompanion(KanjisCompanion data) {
     return Kanji(
@@ -853,6 +877,7 @@ class Kanji extends DataClass implements Insertable<Kanji> {
       strokeCount:
           data.strokeCount.present ? data.strokeCount.value : this.strokeCount,
       radical: data.radical.present ? data.radical.value : this.radical,
+      mnemonic: data.mnemonic.present ? data.mnemonic.value : this.mnemonic,
     );
   }
 
@@ -864,14 +889,15 @@ class Kanji extends DataClass implements Insertable<Kanji> {
           ..write('meaningMy: $meaningMy, ')
           ..write('meaningEn: $meaningEn, ')
           ..write('strokeCount: $strokeCount, ')
-          ..write('radical: $radical')
+          ..write('radical: $radical, ')
+          ..write('mnemonic: $mnemonic')
           ..write(')'))
         .toString();
   }
 
   @override
-  int get hashCode =>
-      Object.hash(id, character, meaningMy, meaningEn, strokeCount, radical);
+  int get hashCode => Object.hash(
+      id, character, meaningMy, meaningEn, strokeCount, radical, mnemonic);
   @override
   bool operator ==(Object other) =>
       identical(this, other) ||
@@ -881,7 +907,8 @@ class Kanji extends DataClass implements Insertable<Kanji> {
           other.meaningMy == this.meaningMy &&
           other.meaningEn == this.meaningEn &&
           other.strokeCount == this.strokeCount &&
-          other.radical == this.radical);
+          other.radical == this.radical &&
+          other.mnemonic == this.mnemonic);
 }
 
 class KanjisCompanion extends UpdateCompanion<Kanji> {
@@ -891,6 +918,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
   final Value<String?> meaningEn;
   final Value<int?> strokeCount;
   final Value<String?> radical;
+  final Value<String?> mnemonic;
   const KanjisCompanion({
     this.id = const Value.absent(),
     this.character = const Value.absent(),
@@ -898,6 +926,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
     this.meaningEn = const Value.absent(),
     this.strokeCount = const Value.absent(),
     this.radical = const Value.absent(),
+    this.mnemonic = const Value.absent(),
   });
   KanjisCompanion.insert({
     this.id = const Value.absent(),
@@ -906,6 +935,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
     this.meaningEn = const Value.absent(),
     this.strokeCount = const Value.absent(),
     this.radical = const Value.absent(),
+    this.mnemonic = const Value.absent(),
   }) : character = Value(character);
   static Insertable<Kanji> custom({
     Expression<int>? id,
@@ -914,6 +944,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
     Expression<String>? meaningEn,
     Expression<int>? strokeCount,
     Expression<String>? radical,
+    Expression<String>? mnemonic,
   }) {
     return RawValuesInsertable({
       if (id != null) 'id': id,
@@ -922,6 +953,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
       if (meaningEn != null) 'meaning_en': meaningEn,
       if (strokeCount != null) 'stroke_count': strokeCount,
       if (radical != null) 'radical': radical,
+      if (mnemonic != null) 'mnemonic': mnemonic,
     });
   }
 
@@ -931,7 +963,8 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
       Value<String?>? meaningMy,
       Value<String?>? meaningEn,
       Value<int?>? strokeCount,
-      Value<String?>? radical}) {
+      Value<String?>? radical,
+      Value<String?>? mnemonic}) {
     return KanjisCompanion(
       id: id ?? this.id,
       character: character ?? this.character,
@@ -939,6 +972,7 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
       meaningEn: meaningEn ?? this.meaningEn,
       strokeCount: strokeCount ?? this.strokeCount,
       radical: radical ?? this.radical,
+      mnemonic: mnemonic ?? this.mnemonic,
     );
   }
 
@@ -963,6 +997,9 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
     if (radical.present) {
       map['radical'] = Variable<String>(radical.value);
     }
+    if (mnemonic.present) {
+      map['mnemonic'] = Variable<String>(mnemonic.value);
+    }
     return map;
   }
 
@@ -974,7 +1011,8 @@ class KanjisCompanion extends UpdateCompanion<Kanji> {
           ..write('meaningMy: $meaningMy, ')
           ..write('meaningEn: $meaningEn, ')
           ..write('strokeCount: $strokeCount, ')
-          ..write('radical: $radical')
+          ..write('radical: $radical, ')
+          ..write('mnemonic: $mnemonic')
           ..write(')'))
         .toString();
   }
@@ -7201,6 +7239,7 @@ typedef $$KanjisTableCreateCompanionBuilder = KanjisCompanion Function({
   Value<String?> meaningEn,
   Value<int?> strokeCount,
   Value<String?> radical,
+  Value<String?> mnemonic,
 });
 typedef $$KanjisTableUpdateCompanionBuilder = KanjisCompanion Function({
   Value<int> id,
@@ -7209,6 +7248,7 @@ typedef $$KanjisTableUpdateCompanionBuilder = KanjisCompanion Function({
   Value<String?> meaningEn,
   Value<int?> strokeCount,
   Value<String?> radical,
+  Value<String?> mnemonic,
 });
 
 class $$KanjisTableFilterComposer
@@ -7237,6 +7277,9 @@ class $$KanjisTableFilterComposer
 
   ColumnFilters<String> get radical => $composableBuilder(
       column: $table.radical, builder: (column) => ColumnFilters(column));
+
+  ColumnFilters<String> get mnemonic => $composableBuilder(
+      column: $table.mnemonic, builder: (column) => ColumnFilters(column));
 }
 
 class $$KanjisTableOrderingComposer
@@ -7265,6 +7308,9 @@ class $$KanjisTableOrderingComposer
 
   ColumnOrderings<String> get radical => $composableBuilder(
       column: $table.radical, builder: (column) => ColumnOrderings(column));
+
+  ColumnOrderings<String> get mnemonic => $composableBuilder(
+      column: $table.mnemonic, builder: (column) => ColumnOrderings(column));
 }
 
 class $$KanjisTableAnnotationComposer
@@ -7293,6 +7339,9 @@ class $$KanjisTableAnnotationComposer
 
   GeneratedColumn<String> get radical =>
       $composableBuilder(column: $table.radical, builder: (column) => column);
+
+  GeneratedColumn<String> get mnemonic =>
+      $composableBuilder(column: $table.mnemonic, builder: (column) => column);
 }
 
 class $$KanjisTableTableManager extends RootTableManager<
@@ -7324,6 +7373,7 @@ class $$KanjisTableTableManager extends RootTableManager<
             Value<String?> meaningEn = const Value.absent(),
             Value<int?> strokeCount = const Value.absent(),
             Value<String?> radical = const Value.absent(),
+            Value<String?> mnemonic = const Value.absent(),
           }) =>
               KanjisCompanion(
             id: id,
@@ -7332,6 +7382,7 @@ class $$KanjisTableTableManager extends RootTableManager<
             meaningEn: meaningEn,
             strokeCount: strokeCount,
             radical: radical,
+            mnemonic: mnemonic,
           ),
           createCompanionCallback: ({
             Value<int> id = const Value.absent(),
@@ -7340,6 +7391,7 @@ class $$KanjisTableTableManager extends RootTableManager<
             Value<String?> meaningEn = const Value.absent(),
             Value<int?> strokeCount = const Value.absent(),
             Value<String?> radical = const Value.absent(),
+            Value<String?> mnemonic = const Value.absent(),
           }) =>
               KanjisCompanion.insert(
             id: id,
@@ -7348,6 +7400,7 @@ class $$KanjisTableTableManager extends RootTableManager<
             meaningEn: meaningEn,
             strokeCount: strokeCount,
             radical: radical,
+            mnemonic: mnemonic,
           ),
           withReferenceMapper: (p0) => p0
               .map((e) => (e.readTable(table), BaseReferences(db, table, e)))

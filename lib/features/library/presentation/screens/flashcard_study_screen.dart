@@ -937,6 +937,46 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
                           ),
                         ),
                       ],
+                      if (item.mnemonic != null &&
+                          item.mnemonic!.isNotEmpty) ...[
+                        const SizedBox(height: AppSpacing.sm),
+                        Container(
+                          width: double.infinity,
+                          padding: const EdgeInsets.symmetric(
+                            horizontal: AppSpacing.md,
+                            vertical: AppSpacing.sm,
+                          ),
+                          decoration: BoxDecoration(
+                            color: const Color(0xFFFFFBEB),
+                            borderRadius: BorderRadius.circular(AppRadius.md),
+                            border: Border.all(color: const Color(0xFFFDE68A)),
+                          ),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              const Text(
+                                '💡 မှတ်နည်း',
+                                style: TextStyle(
+                                  fontSize: 11,
+                                  fontWeight: FontWeight.w700,
+                                  color: Color(0xFFB45309),
+                                ),
+                              ),
+                              const SizedBox(height: 3),
+                              Text(
+                                item.mnemonic!,
+                                style: Theme.of(context)
+                                    .textTheme
+                                    .bodySmall
+                                    ?.copyWith(
+                                      color: const Color(0xFF78350F),
+                                      height: 1.4,
+                                    ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
                       if (item.exampleJp != null &&
                           item.exampleJp!.isNotEmpty) ...[
                         const SizedBox(height: AppSpacing.md),

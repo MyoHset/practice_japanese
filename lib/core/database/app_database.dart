@@ -76,6 +76,7 @@ class Kanjis extends Table {
   TextColumn get meaningEn => text().nullable()();
   IntColumn get strokeCount => integer().nullable()();
   TextColumn get radical => text().nullable()();
+  TextColumn get mnemonic => text().nullable()();
 }
 
 @TableIndex(name: 'idx_kanji_readings_kanji', columns: {#kanjiId})
@@ -393,7 +394,7 @@ class AppDatabase extends _$AppDatabase {
   AppDatabase.forTesting(super.e);
 
   @override
-  int get schemaVersion => 2;
+  int get schemaVersion => 3;
 
   @override
   MigrationStrategy get migration => MigrationStrategy(
@@ -405,6 +406,9 @@ class AppDatabase extends _$AppDatabase {
             await m.createTable(kanjiSourceItems);
             await m.drop(vocabSourceItems);
             await m.createTable(vocabSourceItems);
+          }
+          if (from < 3) {
+            await m.addColumn(kanjis, kanjis.mnemonic);
           }
         },
         beforeOpen: (details) async {

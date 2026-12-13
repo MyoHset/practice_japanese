@@ -391,6 +391,41 @@ class _StudyItemDetailScreenState extends ConsumerState<StudyItemDetailScreen> {
               const SizedBox(height: AppSpacing.md),
             ],
 
+            // Mnemonic Section (Kanji Easy Memorization Tip)
+            if (item.mnemonic != null && item.mnemonic!.isNotEmpty) ...[
+              const Text(
+                '💡 အလွယ်မှတ်နည်း (Mnemonic)',
+                style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.w700,
+                  color: Color(0xFFB45309),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(
+                  horizontal: AppSpacing.md,
+                  vertical: AppSpacing.sm + 2,
+                ),
+                decoration: BoxDecoration(
+                  color: const Color(0xFFFFFBEB),
+                  borderRadius: BorderRadius.circular(AppRadius.md),
+                  border: Border.all(color: const Color(0xFFFDE68A)),
+                ),
+                child: Text(
+                  item.mnemonic!,
+                  style: const TextStyle(
+                    fontSize: 15,
+                    color: Color(0xFF78350F),
+                    fontWeight: FontWeight.w500,
+                    height: 1.45,
+                  ),
+                ),
+              ),
+              const SizedBox(height: AppSpacing.md),
+            ],
+
             // Connection (Grammar pattern)
             if (item.connection != null && item.connection!.isNotEmpty) ...[
               const Text(

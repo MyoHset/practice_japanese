@@ -144,6 +144,7 @@ class LibraryRepository {
             (SELECT GROUP_CONCAT(reading, '、') FROM kanji_readings WHERE kanji_id = k.id AND type = 1) AS kun_readings,
             k.meaning_my AS item_meaning,
             NULL AS item_connection,
+            k.mnemonic AS item_mnemonic,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked
@@ -266,6 +267,7 @@ class LibraryRepository {
             (SELECT GROUP_CONCAT(reading, '、') FROM kanji_readings WHERE kanji_id = k.id AND type = 1) AS kun_readings,
             k.meaning_my AS item_meaning,
             NULL AS item_connection,
+            k.mnemonic AS item_mnemonic,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked
@@ -566,6 +568,9 @@ class LibraryRepository {
       secondary: secondary,
       meaning: row.readNullable<String>('item_meaning'),
       connection: row.readNullable<String>('item_connection'),
+      mnemonic: row.data.containsKey('item_mnemonic')
+          ? row.readNullable<String>('item_mnemonic')
+          : null,
       exampleJp: row.readNullable<String>('item_example_jp'),
       exampleMy: row.readNullable<String>('item_example_my'),
       streak: row.read<int>('item_streak'),

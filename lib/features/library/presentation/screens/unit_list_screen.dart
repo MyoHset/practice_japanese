@@ -278,22 +278,26 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
                 AppSpacing.xs,
               ),
               child: SegmentedButton<bool>(
-                segments: const [
+                segments: [
                   ButtonSegment<bool>(
                     value: false,
                     label: Text(
-                      'ပင်မ Kanji (၁၇၄)',
-                      style: TextStyle(fontWeight: FontWeight.w700),
+                      sourceTitle.contains('Speed Master N3')
+                          ? 'ပင်မ Kanji (၁၇၄)'
+                          : 'ပင်မ Kanji',
+                      style: const TextStyle(fontWeight: FontWeight.w700),
                     ),
-                    icon: Icon(Icons.translate_rounded, size: 18),
+                    icon: const Icon(Icons.translate_rounded, size: 18),
                   ),
                   ButtonSegment<bool>(
                     value: true,
                     label: Text(
-                      'Kanji တွဲလုံးများ (၅၆၃)',
-                      style: TextStyle(fontWeight: FontWeight.w700),
+                      sourceTitle.contains('Speed Master N3')
+                          ? 'Kanji တွဲလုံးများ (၅၆၃)'
+                          : 'Kanji တွဲလုံးများ',
+                      style: const TextStyle(fontWeight: FontWeight.w700),
                     ),
-                    icon: Icon(Icons.menu_book_rounded, size: 18),
+                    icon: const Icon(Icons.menu_book_rounded, size: 18),
                   ),
                 ],
                 selected: {isCompound},

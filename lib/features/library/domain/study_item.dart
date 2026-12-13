@@ -10,6 +10,7 @@ class StudyItem {
     this.secondary,
     this.meaning,
     this.connection,
+    this.mnemonic,
     this.exampleJp,
     this.exampleMy,
     this.streak = 0,
@@ -31,6 +32,9 @@ class StudyItem {
 
   /// Connection / grammatical note if applicable.
   final String? connection;
+
+  /// Easy memorization tip / mnemonic in Burmese (especially for Kanji).
+  final String? mnemonic;
 
   /// Japanese example sentence if applicable.
   final String? exampleJp;
@@ -60,6 +64,7 @@ class StudyItem {
     String? secondary,
     String? meaning,
     String? connection,
+    String? mnemonic,
     String? exampleJp,
     String? exampleMy,
     int? streak,
@@ -72,6 +77,7 @@ class StudyItem {
         secondary: secondary ?? this.secondary,
         meaning: meaning ?? this.meaning,
         connection: connection ?? this.connection,
+        mnemonic: mnemonic ?? this.mnemonic,
         exampleJp: exampleJp ?? this.exampleJp,
         exampleMy: exampleMy ?? this.exampleMy,
         streak: streak ?? this.streak,
@@ -89,6 +95,7 @@ class StudyItem {
           secondary == other.secondary &&
           meaning == other.meaning &&
           connection == other.connection &&
+          mnemonic == other.mnemonic &&
           exampleJp == other.exampleJp &&
           exampleMy == other.exampleMy &&
           streak == other.streak &&
@@ -102,6 +109,7 @@ class StudyItem {
         secondary,
         meaning,
         connection,
+        mnemonic,
         exampleJp,
         exampleMy,
         streak,

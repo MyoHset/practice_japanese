@@ -8,7 +8,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const String _kDevSeedVersionKey = 'dev_seed_completed_version';
-const int _kCurrentDevSeedVersion = 107;
+const int _kCurrentDevSeedVersion = 108;
 
 /// Seeds the database with realistic development data per spec B1.
 /// Runs only when the database is empty or new exam datasets were added.
@@ -18,6 +18,7 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
   await _ensureTangoBook(db, DateTime.now());
   await _ensureMinnaNoNihongo2Vocab(db, DateTime.now());
   await _ensureN4Kanji(db, DateTime.now());
+  await _ensureSoumatomeN2Kanji(db, DateTime.now());
   await _ensurePastExam201507(db, DateTime.now());
   await _ensurePastExam201512(db, DateTime.now());
   await _ensurePastExam201607(db, DateTime.now());
@@ -110,6 +111,7 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
     await _ensurePastExam201507N4(db, DateTime.now(), force: true);
     await _ensureMinnaNoNihongo2Vocab(db, DateTime.now());
     await _ensureN4Kanji(db, DateTime.now());
+    await _ensureSoumatomeN2Kanji(db, DateTime.now());
 
     if (prefs != null) {
       await prefs.setInt(_kDevSeedVersionKey, _kCurrentDevSeedVersion);
@@ -403,6 +405,11 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
     // Kanji Book 3: Speed Master N3 (10 chapters, 174 kanji from JSON asset)
     // ────────────────────────────────────────────────────────────────────────
     await _seedSpeedMasterN3KanjiFromJson(db, now);
+
+    // ────────────────────────────────────────────────────────────────────────
+    // Kanji Book 4: Nihongo Soumatome N2 (48 sections with mnemonics)
+    // ────────────────────────────────────────────────────────────────────────
+    await _seedSoumatomeN2KanjiFromJson(db, now);
 
     // ────────────────────────────────────────────────────────────────────────
     // 2) Vocab Book: Tango 2000 (all 60 sections, 1393 words from JSON asset)
@@ -3826,5 +3833,301 @@ Future<void> _ensureN4Kanji(AppDatabase db, DateTime now) async {
     });
   } catch (e, stack) {
     debugPrint('Error in _ensureN4Kanji: $e\n$stack');
+  }
+}
+
+/// Seeds Nihongo Soumatome N2 Kanji (with Burmese mnemonics) and its companion Vocab source from assets/data/kanji_soumatome_n2.json.
+Future<void> _seedSoumatomeN2KanjiFromJson(
+  AppDatabase db,
+  DateTime now,
+) async {
+  String? jsonStr;
+  try {
+    jsonStr =
+        await rootBundle.loadString('assets/data/kanji_soumatome_n2.json');
+  } catch (_) {
+    if (!kIsWeb) {
+      final file = File('assets/data/kanji_soumatome_n2.json');
+      if (file.existsSync()) {
+        jsonStr = await file.readAsString();
+      }
+    }
+  }
+
+  if (jsonStr == null || jsonStr.isEmpty) return;
+
+  final data = jsonDecode(jsonStr) as Map<String, dynamic>;
+  final bookTitle = data['book'] as String? ?? 'Nihongo Soumatome N2 漢字';
+  final bookLevel = data['level'] as String? ?? 'N2';
+  final chapters = data['chapters'] as List<dynamic>;
+
+  // 1) Kanji Source
+  final kanjiSource = await (db.sources.select()
+        ..where((s) => s.name.equals(bookTitle)))
+      .getSingleOrNull();
+
+  final int kanjiSourceId;
+  if (kanjiSource == null) {
+    kanjiSourceId = await db.into(db.sources).insert(
+          SourcesCompanion.insert(
+            type: SourceType.kanjiBook,
+            name: bookTitle,
+            jlptLevel: Value(bookLevel),
+            sortOrder: const Value(2),
+          ),
+        );
+  } else {
+    kanjiSourceId = kanjiSource.id;
+  }
+
+  // 2) Companion Vocab Source for compound words (語彙)
+  const vocabBookTitle = 'Nihongo Soumatome N2 語彙 (Kanji တွဲလုံးများ)';
+  final vocabSource = await (db.sources.select()
+        ..where((s) => s.name.equals(vocabBookTitle)))
+      .getSingleOrNull();
+
+  final int vocabSourceId;
+  if (vocabSource == null) {
+    vocabSourceId = await db.into(db.sources).insert(
+          SourcesCompanion.insert(
+            type: SourceType.vocabBook,
+            name: vocabBookTitle,
+            jlptLevel: Value(bookLevel),
+            sortOrder: const Value(3),
+          ),
+        );
+  } else {
+    vocabSourceId = vocabSource.id;
+  }
+
+  for (final chObj in chapters) {
+    final ch = chObj as Map<String, dynamic>;
+    final chNum = ch['chapter'] as int;
+    final chTitle = ch['title'] as String;
+    final kanjiList = ch['kanjis'] as List<dynamic>;
+
+    final kanjiUnit = await (db.units.select()
+          ..where(
+            (u) => u.sourceId.equals(kanjiSourceId) & u.orderNo.equals(chNum),
+          ))
+        .getSingleOrNull();
+    final int kanjiUnitId = kanjiUnit?.id ??
+        await db.into(db.units).insert(
+              UnitsCompanion.insert(
+                sourceId: kanjiSourceId,
+                name: chTitle,
+                orderNo: chNum,
+              ),
+            );
+
+    final vocabUnit = await (db.units.select()
+          ..where(
+            (u) => u.sourceId.equals(vocabSourceId) & u.orderNo.equals(chNum),
+          ))
+        .getSingleOrNull();
+    final int vocabUnitId = vocabUnit?.id ??
+        await db.into(db.units).insert(
+              UnitsCompanion.insert(
+                sourceId: vocabSourceId,
+                name: chTitle,
+                orderNo: chNum,
+              ),
+            );
+
+    var vocabPositionInChapter = 1;
+
+    for (var kIdx = 0; kIdx < kanjiList.length; kIdx++) {
+      final k = kanjiList[kIdx] as Map<String, dynamic>;
+      final char = k['character'] as String;
+      final on = k['onyomi'] as String? ?? '';
+      final kun = k['kunyomi'] as String? ?? '';
+      final my = k['meaning'] as String? ?? '';
+      final mnemonic = (k['mnemonic'] as String?)?.trim();
+      final vocabList = (k['vocab'] as List<dynamic>?) ?? [];
+
+      final existingKanji = await (db.kanjis.select()
+            ..where((item) => item.character.equals(char)))
+          .getSingleOrNull();
+
+      final int kanjiId;
+      if (existingKanji != null) {
+        kanjiId = existingKanji.id;
+        await (db.update(db.kanjis)..where((item) => item.id.equals(kanjiId)))
+            .write(
+          KanjisCompanion(
+            meaningMy: Value(my),
+            mnemonic:
+                mnemonic != null && mnemonic.isNotEmpty ? Value(mnemonic) : const Value.absent(),
+          ),
+        );
+      } else {
+        kanjiId = await db.into(db.kanjis).insert(
+              KanjisCompanion.insert(
+                character: char,
+                meaningMy: Value(my),
+                mnemonic: Value(mnemonic),
+              ),
+            );
+      }
+
+      final existingReadings = await (db.kanjiReadings.select()
+            ..where((r) => r.kanjiId.equals(kanjiId)))
+          .get();
+      final existingKeys =
+          existingReadings.map((r) => '${r.type}_${r.reading}').toSet();
+
+      if (on.isNotEmpty && !existingKeys.contains('${ReadingType.on}_$on')) {
+        await db.into(db.kanjiReadings).insert(
+              KanjiReadingsCompanion.insert(
+                kanjiId: kanjiId,
+                type: ReadingType.on,
+                reading: on,
+              ),
+            );
+      }
+      if (kun.isNotEmpty && !existingKeys.contains('${ReadingType.kun}_$kun')) {
+        await db.into(db.kanjiReadings).insert(
+              KanjiReadingsCompanion.insert(
+                kanjiId: kanjiId,
+                type: ReadingType.kun,
+                reading: kun,
+              ),
+            );
+      }
+
+      final existingKsi = await (db.kanjiSourceItems.select()
+            ..where(
+              (ksi) =>
+                  ksi.kanjiId.equals(kanjiId) &
+                  ksi.sourceId.equals(kanjiSourceId) &
+                  ksi.unitId.equals(kanjiUnitId),
+            ))
+          .getSingleOrNull();
+
+      if (existingKsi == null) {
+        await db.into(db.kanjiSourceItems).insert(
+              KanjiSourceItemsCompanion.insert(
+                kanjiId: kanjiId,
+                sourceId: kanjiSourceId,
+                unitId: Value(kanjiUnitId),
+                position: Value(kIdx + 1),
+                jlptLevel: Value(bookLevel),
+              ),
+            );
+      }
+
+      for (var vIdx = 0; vIdx < vocabList.length; vIdx++) {
+        final v = vocabList[vIdx] as Map<String, dynamic>;
+        final wordStr = (v['word'] as String? ?? '').trim();
+        final readingStr = (v['reading'] as String? ?? '').trim();
+        final meaningStr = (v['meaning'] as String? ?? '').trim();
+
+        if (wordStr.isEmpty) continue;
+
+        final existingVocab = await (db.vocabularies.select()
+              ..where(
+                (item) =>
+                    item.word.equals(wordStr) & item.reading.equals(readingStr),
+              )
+              ..limit(1))
+            .getSingleOrNull();
+
+        final int vocabId;
+        if (existingVocab != null) {
+          vocabId = existingVocab.id;
+          if (meaningStr.isNotEmpty) {
+            await (db.update(db.vocabularies)
+                  ..where((item) => item.id.equals(vocabId)))
+                .write(VocabulariesCompanion(meaningMy: Value(meaningStr)));
+          }
+        } else {
+          vocabId = await db.into(db.vocabularies).insert(
+                VocabulariesCompanion.insert(
+                  word: wordStr,
+                  reading: readingStr,
+                  meaningMy: Value(meaningStr),
+                ),
+              );
+        }
+
+        final existingKc = await (db.kanjiCompounds.select()
+              ..where(
+                (kc) =>
+                    kc.kanjiId.equals(kanjiId) &
+                    kc.vocabId.equals(vocabId) &
+                    kc.sourceId.equals(kanjiSourceId),
+              ))
+            .getSingleOrNull();
+
+        if (existingKc == null) {
+          await db.into(db.kanjiCompounds).insert(
+                KanjiCompoundsCompanion.insert(
+                  kanjiId: kanjiId,
+                  vocabId: vocabId,
+                  sourceId: kanjiSourceId,
+                  position: Value(vIdx + 1),
+                ),
+                mode: InsertMode.insertOrIgnore,
+              );
+        }
+
+        final existingVsi = await (db.vocabSourceItems.select()
+              ..where(
+                (vsi) =>
+                    vsi.vocabId.equals(vocabId) &
+                    vsi.sourceId.equals(vocabSourceId) &
+                    vsi.unitId.equals(vocabUnitId),
+              ))
+            .getSingleOrNull();
+
+        if (existingVsi == null) {
+          await db.into(db.vocabSourceItems).insert(
+                VocabSourceItemsCompanion.insert(
+                  vocabId: vocabId,
+                  sourceId: vocabSourceId,
+                  unitId: Value(vocabUnitId),
+                  position: Value(vocabPositionInChapter),
+                  jlptLevel: Value(bookLevel),
+                ),
+                mode: InsertMode.insertOrIgnore,
+              );
+          vocabPositionInChapter++;
+        }
+      }
+    }
+  }
+}
+
+/// Ensures Nihongo Soumatome N2 Kanji (and mnemonics) is seeded in the database.
+Future<void> _ensureSoumatomeN2Kanji(AppDatabase db, DateTime now) async {
+  final existingKanjiSource = await (db.sources.select()
+        ..where(
+          (s) =>
+              s.type.equalsValue(SourceType.kanjiBook) &
+              s.jlptLevel.equals('N2') &
+              s.name.equals('Nihongo Soumatome N2 漢字'),
+        ))
+      .getSingleOrNull();
+
+  if (existingKanjiSource != null) {
+    final count = await (db.kanjiSourceItems.select()
+          ..where((k) => k.sourceId.equals(existingKanjiSource.id)))
+        .get()
+        .then((l) => l.length);
+    final hasMnemonics = await (db.kanjis.select()
+          ..where((k) => k.mnemonic.isNotNull())
+          ..limit(1))
+        .getSingleOrNull();
+    if (count >= 341 && hasMnemonics != null) {
+      return; // Already fully seeded with mnemonics
+    }
+  }
+
+  try {
+    await db.transaction(() async {
+      await _seedSoumatomeN2KanjiFromJson(db, now);
+    });
+  } catch (e, stack) {
+    debugPrint('Error in _ensureSoumatomeN2Kanji: $e\n$stack');
   }
 }
