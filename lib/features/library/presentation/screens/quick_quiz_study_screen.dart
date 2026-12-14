@@ -1,6 +1,8 @@
+import 'dart:convert';
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart' show rootBundle;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
@@ -14,6 +16,24 @@ import 'package:practice_janpanese/features/library/domain/content_kind.dart';
 import 'package:practice_janpanese/features/library/domain/study_item.dart';
 import 'package:practice_janpanese/features/library/presentation/providers/library_providers.dart';
 
+final _shinkanzenExercisesProvider =
+    FutureProvider<Map<int, List<Map<String, dynamic>>>>((ref) async {
+  final raw = await rootBundle
+      .loadString('assets/data/grammar_shinkanzen_n2_exercises.json');
+  final decoded = jsonDecode(raw) as Map<String, dynamic>;
+  final chapters = decoded['chapters'] as List<dynamic>? ?? const [];
+  final map = <int, List<Map<String, dynamic>>>{};
+  for (final ch in chapters) {
+    final chMap = ch as Map<String, dynamic>;
+    final chapterNum = chMap['chapter'] as int?;
+    final questions = chMap['questions'] as List<dynamic>? ?? const [];
+    if (chapterNum != null) {
+      map[chapterNum] = questions.cast<Map<String, dynamic>>();
+    }
+  }
+  return map;
+});
+
 /// Single multiple-choice quiz question generated from a [StudyItem].
 class QuizQuestion {
   const QuizQuestion({
@@ -23,6 +43,8 @@ class QuizQuestion {
     this.promptText,
     this.promptSubtitle,
     this.isFillInTheBlank = false,
+    this.explanation,
+    this.questionTypeLabel,
   });
 
   final StudyItem item;
@@ -31,6 +53,8 @@ class QuizQuestion {
   final String? promptText;
   final String? promptSubtitle;
   final bool isFillInTheBlank;
+  final String? explanation;
+  final String? questionTypeLabel;
 }
 
 /// Interactive 4-choice Quick Quiz screen for Section and Chapter study.
@@ -90,7 +114,13 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
     }).toList();
   }
 
-  void _generateQuestions(List<StudyItem> items) {
+  void _generateQuestions(
+    List<StudyItem> items, {
+    String? sourceName,
+    int? unitNumber,
+    List<int>? effectiveChapters,
+    Map<int, List<Map<String, dynamic>>>? shinkanzenExercises,
+  }) {
     if (_questions != null) return;
 
     final random = math.Random();
@@ -102,6 +132,73 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
       _questions = const [];
       _isCompleted = true;
       return;
+    }
+
+    // Use dedicated non-example-sentence exercises for Shinkanzen Master N2 Grammar
+    if (widget.kind == ContentKind.grammar &&
+        (sourceName?.contains('Shinkanzen') ?? false) &&
+        shinkanzenExercises != null &&
+        shinkanzenExercises.isNotEmpty &&
+        !widget.onlyWeak) {
+      final targetDays = <int>[
+        if (unitNumber != null) unitNumber,
+        if (unitNumber == null &&
+            effectiveChapters != null &&
+            effectiveChapters.isNotEmpty)
+          ...effectiveChapters,
+        if (unitNumber == null &&
+            (effectiveChapters == null || effectiveChapters.isEmpty))
+          ...shinkanzenExercises.keys,
+      ];
+
+      final rawExercises = <Map<String, dynamic>>[
+        for (final day in targetDays) ...(shinkanzenExercises[day] ?? const []),
+      ];
+
+      if (rawExercises.isNotEmpty) {
+        if (widget.isRandom) {
+          rawExercises.shuffle(random);
+        }
+        final limited = (widget.questionLimit != null &&
+                widget.questionLimit! > 0 &&
+                widget.questionLimit! < rawExercises.length)
+            ? rawExercises.take(widget.questionLimit!).toList()
+            : rawExercises;
+
+        _questions = limited.map((ex) {
+          final pattern = (ex['pattern'] as String?) ?? '';
+          final matchedItem = validItems.firstWhere(
+            (it) =>
+                it.primary == pattern ||
+                it.primary.contains(pattern.replaceAll('〜', '').split('/').first.trim()) ||
+                pattern.contains(it.primary.replaceAll('〜', '').split('/').first.trim()),
+            orElse: () => validItems.first,
+          );
+
+          final rawOptions = (ex['options'] as List<dynamic>).cast<String>();
+          final origCorrectIdx = (ex['correctIndex'] as int?) ?? 0;
+          final indexed = List.generate(
+            rawOptions.length,
+            (i) => (text: rawOptions[i], isCorrect: i == origCorrectIdx),
+          )..shuffle(random);
+
+          return QuizQuestion(
+            item: matchedItem,
+            options: indexed.map((e) => e.text).toList(),
+            correctIndex: indexed.indexWhere((e) => e.isCorrect),
+            promptText: ex['prompt'] as String?,
+            promptSubtitle: ex['subtitle'] as String?,
+            isFillInTheBlank: true,
+            explanation: ex['explanation'] as String?,
+            questionTypeLabel: ex['type'] as String?,
+          );
+        }).toList();
+
+        _currentIndex = 0;
+        _selectedAnswers.clear();
+        _isCompleted = false;
+        return;
+      }
     }
 
     // Shuffle items for quiz if random is requested
@@ -129,6 +226,48 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
     _isCompleted = false;
   }
 
+  /// Finds the longest matching form of [pattern] inside [exampleJp] for
+  /// fill-in-the-blank grammar exercises (handling `/` variants, parenthetical
+  /// readings/particles, and trailing copula).
+  String? _findGrammarBlankMatch(String pattern, String exampleJp) {
+    final rawVariants = pattern.split(RegExp(r'[/／]'));
+    final candidates = <String>[];
+
+    void addCandidate(String value) {
+      final trimmed = value.trim();
+      if (trimmed.length >= 2 && !candidates.contains(trimmed)) {
+        candidates.add(trimmed);
+      }
+    }
+
+    for (final raw in rawVariants) {
+      final cleaned = raw.replaceAll('〜', '').replaceAll('~', '').trim();
+      if (cleaned.isEmpty) continue;
+
+      final noParen =
+          cleaned.replaceAll(RegExp(r'（[^）]*）|\([^\)]*\)'), '').trim();
+      final keepParen = cleaned.replaceAll(RegExp(r'[（）()]'), '').trim();
+
+      for (final base in [keepParen, noParen]) {
+        addCandidate(base);
+        if (base.length >= 3 && base.endsWith('だ')) {
+          addCandidate(base.substring(0, base.length - 1));
+        }
+        if (base.length >= 4 && base.endsWith('です')) {
+          addCandidate(base.substring(0, base.length - 2));
+        }
+      }
+    }
+
+    candidates.sort((a, b) => b.length.compareTo(a.length));
+    for (final candidate in candidates) {
+      if (exampleJp.contains(candidate)) {
+        return candidate;
+      }
+    }
+    return null;
+  }
+
   QuizQuestion _buildQuizQuestion({
     required StudyItem item,
     required List<StudyItem> allItems,
@@ -137,11 +276,11 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
     if (widget.kind == ContentKind.grammar &&
         item.exampleJp != null &&
         item.exampleJp!.isNotEmpty) {
-      final patternCore =
-          item.primary.replaceAll('〜', '').replaceAll('~', '').trim();
-      if (item.exampleJp!.contains(patternCore)) {
+      final matchedPattern =
+          _findGrammarBlankMatch(item.primary, item.exampleJp!);
+      if (matchedPattern != null) {
         final promptText =
-            item.exampleJp!.replaceFirst(patternCore, '（　★　）');
+            item.exampleJp!.replaceFirst(matchedPattern, '（　★　）');
         final promptSubtitle = item.exampleMy;
         final correctOption = item.primary;
 
@@ -439,6 +578,9 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
     final sourceAsync = ref.watch(sourceProvider(widget.sourceId));
     final unitAsync =
         widget.unitId != null ? ref.watch(unitProvider(widget.unitId!)) : null;
+    final shinkanzenExercisesAsync = widget.kind == ContentKind.grammar
+        ? ref.watch(_shinkanzenExercisesProvider)
+        : null;
 
     final String screenTitle;
     final weakTag = widget.onlyWeak ? ' · မေ့လွယ်တာများ' : '';
@@ -505,6 +647,8 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
                         promptText: q.promptText,
                         promptSubtitle: q.promptSubtitle,
                         isFillInTheBlank: q.isFillInTheBlank,
+                        explanation: q.explanation,
+                        questionTypeLabel: q.questionTypeLabel,
                       );
                     });
                     if (context.mounted) {
@@ -552,7 +696,20 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
             ? 'မေ့လွယ်သော စကားလုံး မရှိသေးပါ\n(အားလုံး မှတ်မိထားပြီး ဖြစ်ပါသည်)'
             : AppStrings.itemsCount(0),
         data: (items) {
-          _generateQuestions(items);
+          if (widget.kind == ContentKind.grammar &&
+              (sourceAsync.isLoading ||
+                  (unitAsync != null && unitAsync.isLoading) ||
+                  (shinkanzenExercisesAsync?.isLoading ?? false))) {
+            return const Center(child: CircularProgressIndicator());
+          }
+
+          _generateQuestions(
+            items,
+            sourceName: sourceAsync.valueOrNull?.name,
+            unitNumber: unitAsync?.valueOrNull?.orderNo,
+            effectiveChapters: effectiveChapters,
+            shinkanzenExercises: shinkanzenExercisesAsync?.valueOrNull,
+          );
 
           if (_questions == null || _questions!.isEmpty) {
             return Center(
@@ -651,9 +808,10 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
                         child: Column(
                           children: [
                             AppPill(
-                              label: question.isFillInTheBlank
-                                  ? '文法形式 · ကွက်လပ်ဖြည့်'
-                                  : widget.kind.label,
+                              label: question.questionTypeLabel ??
+                                  (question.isFillInTheBlank
+                                      ? '文法形式 · ကွက်လပ်ဖြည့်'
+                                      : widget.kind.label),
                               color: AppColors.primarySoft,
                               textColor: AppColors.primary,
                             ),
@@ -813,6 +971,20 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
                                         .labelSmall
                                         ?.copyWith(
                                           color: AppColors.textSoft,
+                                        ),
+                                  ),
+                                ],
+                                if (question.explanation != null &&
+                                    question.explanation!.isNotEmpty) ...[
+                                  const SizedBox(height: AppSpacing.xs),
+                                  Text(
+                                    question.explanation!,
+                                    style: Theme.of(context)
+                                        .textTheme
+                                        .bodySmall
+                                        ?.copyWith(
+                                          color: AppColors.text,
+                                          height: 1.4,
                                         ),
                                   ),
                                 ],

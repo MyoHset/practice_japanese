@@ -1,15 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:go_router/go_router.dart';
 import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
 import 'package:practice_janpanese/core/constants/app_strings.dart';
 import 'package:practice_janpanese/core/database/app_database.dart' show Source;
+import 'package:practice_janpanese/core/router/app_routes.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/core/widgets/app_card.dart';
 import 'package:practice_janpanese/core/widgets/app_progress_bar.dart';
 import 'package:practice_janpanese/core/widgets/async_value_view.dart';
 import 'package:practice_janpanese/features/library/domain/chapter_group.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
+import 'package:practice_janpanese/features/library/domain/study_mode.dart';
 import 'package:practice_janpanese/features/library/domain/unit_progress.dart';
 import 'package:practice_janpanese/features/library/presentation/providers/library_providers.dart';
 import 'package:practice_janpanese/features/library/presentation/widgets/chapter_practice_sheet.dart';
@@ -38,6 +41,26 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
 
   /// Whether the user has toggled to compound words mode (語彙) for companion sources.
   bool? _isCompoundMode;
+
+  void _onUnitTap(
+    BuildContext context, {
+    required ContentKind kind,
+    required int sourceId,
+    required UnitProgress unit,
+  }) {
+    if (kind == ContentKind.grammar) {
+      context.push(
+        AppRoutes.study(kind, sourceId, unit.id, StudyMode.list),
+      );
+      return;
+    }
+    StudyModeSheet.show(
+      context,
+      kind: kind,
+      sourceId: sourceId,
+      unit: unit,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -454,7 +477,7 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
               return UnitTile(
                 unit: section,
                 displayName: sectionTitle,
-                onTap: () => StudyModeSheet.show(
+                onTap: () => _onUnitTap(
                   context,
                   kind: activeKind,
                   sourceId: activeSourceId,
@@ -669,7 +692,7 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
                           return UnitTile(
                             unit: section,
                             displayName: sectionTitle,
-                            onTap: () => StudyModeSheet.show(
+                            onTap: () => _onUnitTap(
                               context,
                               kind: activeKind,
                               sourceId: activeSourceId,
@@ -1058,7 +1081,7 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
                       final unit = units[index];
                       return UnitTile(
                         unit: unit,
-                        onTap: () => StudyModeSheet.show(
+                        onTap: () => _onUnitTap(
                           context,
                           kind: activeKind,
                           sourceId: activeSourceId,
@@ -1108,7 +1131,7 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
         final unit = units[index - 1];
         return UnitTile(
           unit: unit,
-          onTap: () => StudyModeSheet.show(
+          onTap: () => _onUnitTap(
             context,
             kind: activeKind,
             sourceId: activeSourceId,

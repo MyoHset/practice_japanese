@@ -394,11 +394,13 @@ class _StudyItemDetailScreenState extends ConsumerState<StudyItemDetailScreen> {
               const SizedBox(height: AppSpacing.md),
             ],
 
-            // Mnemonic Section (Kanji Easy Memorization Tip)
+            // Mnemonic / Grammar Note Section
             if (item.mnemonic != null && item.mnemonic!.isNotEmpty) ...[
-              const Text(
-                '💡 အလွယ်မှတ်နည်း (Mnemonic)',
-                style: TextStyle(
+              Text(
+                widget.kind == ContentKind.grammar
+                    ? '📝 မှတ်စု / ရှင်းလင်းချက် (Grammar Note)'
+                    : '💡 အလွယ်မှတ်နည်း (Mnemonic)',
+                style: const TextStyle(
                   fontSize: 12,
                   fontWeight: FontWeight.w700,
                   color: Color(0xFFB45309),

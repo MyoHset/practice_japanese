@@ -8,7 +8,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const String _kDevSeedVersionKey = 'dev_seed_completed_version';
-const int _kCurrentDevSeedVersion = 108;
+const int _kCurrentDevSeedVersion = 112;
 
 /// Seeds the database with realistic development data per spec B1.
 /// Runs only when the database is empty or new exam datasets were added.
@@ -1151,6 +1151,7 @@ Future<void> _seedGrammarN3FromJson(AppDatabase db, DateTime now) async {
                 connection: Value(p['connection'] as String?),
                 exampleJp: Value(p['exampleJp'] as String?),
                 exampleMy: Value(p['exampleMy'] as String?),
+                note: Value(p['note'] as String?),
               ),
             );
 
@@ -1209,97 +1210,191 @@ Future<void> _ensureGrammarBooks(AppDatabase db, DateTime now) async {
       await _seedGrammarN3FromJson(db, now);
     }
 
-    // Also check N2
-    final existingN2 = await (db.sources.select()
+    // Also check Shinkanzen Master N2 文法
+    final existingShinkanzenN2 = await (db.sources.select()
           ..where(
             (s) =>
                 s.type.equalsValue(SourceType.grammarBook) &
-                s.jlptLevel.equals('N2'),
-          ))
-        .get();
+                s.jlptLevel.equals('N2') &
+                s.name.equals('Shinkanzen Master N2 文法'),
+          )
+          ..limit(1))
+        .getSingleOrNull();
 
-    if (existingN2.isEmpty) {
-      await db.transaction(() async {
-        final shinkanzenGrammarN2Id = await db.into(db.sources).insert(
-              SourcesCompanion.insert(
-                type: SourceType.grammarBook,
-                name: 'Shinkanzen Master N2 文法',
-                jlptLevel: const Value('N2'),
-                sortOrder: const Value(2),
-              ),
-            );
+    bool needsShinkanzenN2Seed = false;
+    if (existingShinkanzenN2 == null) {
+      needsShinkanzenN2Seed = true;
+    } else {
+      final unitCount = await (db.units.select()
+            ..where((u) => u.sourceId.equals(existingShinkanzenN2.id)))
+          .get()
+          .then((l) => l.length);
+      final patternCount = await (db.grammarSourceItems.select()
+            ..where((g) => g.sourceId.equals(existingShinkanzenN2.id)))
+          .get()
+          .then((l) => l.length);
+      if (unitCount < 30 || patternCount < 130) {
+        await (db.grammarSourceItems.delete()
+              ..where((item) => item.sourceId.equals(existingShinkanzenN2.id)))
+            .go();
+        await (db.units.delete()
+              ..where((u) => u.sourceId.equals(existingShinkanzenN2.id)))
+            .go();
+        await (db.sources.delete()
+              ..where((s) => s.id.equals(existingShinkanzenN2.id)))
+            .go();
+        needsShinkanzenN2Seed = true;
+      }
+    }
 
-        final grammarUnit1 = await db.into(db.units).insert(
-              UnitsCompanion.insert(
-                sourceId: shinkanzenGrammarN2Id,
-                name: 'Unit 1: 時・契機',
-                orderNo: 1,
-              ),
-            );
-        final grammarUnit2 = await db.into(db.units).insert(
-              UnitsCompanion.insert(
-                sourceId: shinkanzenGrammarN2Id,
-                name: 'Unit 2: 範囲・限定',
-                orderNo: 2,
-              ),
-            );
+    if (needsShinkanzenN2Seed) {
+      await _seedGrammarBookFromJson(
+        db,
+        now,
+        'assets/data/grammar_shinkanzen_n2.json',
+        sortOrder: 2,
+      );
+    }
 
-        final n2Patterns = [
-          (
-            title: '〜を契機に',
-            meaning: '〜ကို အကြောင်းပြု၍ / အစပြုကာ',
-            formation: 'N + を契機に',
-            exampleJp: 'オリンピックの開催を契機に、街の再開発が一気に進んだ。',
-            exampleMy:
-                'အိုလံပစ်ကျင်းပခြင်းကို အကြောင်းပြု၍ မြို့တော်ပြန်လည်တည်ဆောက်ရေး အရှိန်အဟုန်ဖြင့် တိုးတက်လာခဲ့သည်။',
-            unit: grammarUnit1,
-          ),
-          (
-            title: '〜につけ',
-            meaning: '〜တိုင်း / ဖြစ်တိုင်း',
-            formation: 'V-ru + につけ',
-            exampleJp: 'この写真を見るにつけ、故郷の家族の温かさを思い出す。',
-            exampleMy:
-                'ဒီဓာတ်ပုံကို ကြည့်တိုင်း မွေးရပ်မြေမှ မိသားစု၏ နွေးထွေးမှုကို သတိရမိသည်။',
-            unit: grammarUnit1,
-          ),
-          (
-            title: '〜のもとで',
-            meaning: '〜၏ လက်အောက်တွင် / လမ်းညွှန်မှုအောက်တွင်',
-            formation: 'N + のもとで',
-            exampleJp: '優れた指導者のもとで、選手たちは厳しい練習に励んでいる。',
-            exampleMy:
-                'ထူးချွန်သော နည်းပြ၏ လမ်းညွှန်မှုအောက်တွင် ကစားသမားများသည် ကြိုးစားလေ့ကျင့်နေကြသည်။',
-            unit: grammarUnit2,
-          ),
-        ];
+    // Also check TRY! N2 Grammar Notes book
+    final existingTryN2 = await (db.sources.select()
+          ..where(
+            (s) =>
+                s.type.equalsValue(SourceType.grammarBook) &
+                s.jlptLevel.equals('N2') &
+                s.name.equals('TRY! N2 文法 (Grammar Notes)'),
+          )
+          ..limit(1))
+        .getSingleOrNull();
 
-        for (var i = 0; i < n2Patterns.length; i++) {
-          final g = n2Patterns[i];
-          final grammarPointId = await db.into(db.grammarPoints).insert(
-                GrammarPointsCompanion.insert(
-                  pattern: g.title,
-                  meaningMy: Value(g.meaning),
-                  connection: Value(g.formation),
-                  exampleJp: Value(g.exampleJp),
-                  exampleMy: Value(g.exampleMy),
-                ),
-              );
-          await db.into(db.grammarSourceItems).insert(
-                GrammarSourceItemsCompanion.insert(
-                  grammarId: grammarPointId,
-                  sourceId: shinkanzenGrammarN2Id,
-                  unitId: Value(g.unit),
-                  position: Value(i + 1),
-                  jlptLevel: const Value('N2'),
-                ),
-              );
-        }
-      });
+    bool needsTryN2Seed = false;
+    if (existingTryN2 == null) {
+      needsTryN2Seed = true;
+    } else {
+      final unitCount = await (db.units.select()
+            ..where((u) => u.sourceId.equals(existingTryN2.id)))
+          .get()
+          .then((l) => l.length);
+      if (unitCount < 14) {
+        await (db.grammarSourceItems.delete()
+              ..where((item) => item.sourceId.equals(existingTryN2.id)))
+            .go();
+        await (db.units.delete()
+              ..where((u) => u.sourceId.equals(existingTryN2.id)))
+            .go();
+        await (db.sources.delete()..where((s) => s.id.equals(existingTryN2.id)))
+            .go();
+        needsTryN2Seed = true;
+      }
+    }
+
+    if (needsTryN2Seed) {
+      await _seedGrammarBookFromJson(
+        db,
+        now,
+        'assets/data/grammar_try_n2.json',
+        sortOrder: 1,
+      );
     }
   } catch (e, stack) {
     debugPrint('Error in _ensureGrammarBooks: $e\n$stack');
   }
+}
+
+/// Seeds a Grammar Book (units, grammar points, notes, examples) from a JSON asset.
+Future<void> _seedGrammarBookFromJson(
+  AppDatabase db,
+  DateTime now,
+  String assetPath, {
+  int sortOrder = 1,
+}) async {
+  String? jsonStr;
+  if (!kIsWeb) {
+    try {
+      final devFile = File(
+          '/Users/umgcidmobile/Documents/projects/practice_japanese/$assetPath');
+      if (devFile.existsSync()) {
+        jsonStr = await devFile.readAsString();
+      }
+    } catch (_) {}
+    if (jsonStr == null || jsonStr.isEmpty) {
+      try {
+        final file = File(assetPath);
+        if (file.existsSync()) {
+          jsonStr = await file.readAsString();
+        }
+      } catch (_) {}
+    }
+  }
+  if (jsonStr == null || jsonStr.isEmpty) {
+    try {
+      jsonStr = await rootBundle.loadString(assetPath);
+    } catch (_) {
+      if (!kIsWeb) {
+        final file = File(assetPath);
+        if (file.existsSync()) {
+          jsonStr = await file.readAsString();
+        }
+      }
+    }
+  }
+
+  if (jsonStr == null || jsonStr.isEmpty) return;
+
+  final data = jsonDecode(jsonStr) as Map<String, dynamic>;
+  final bookTitle = data['book'] as String? ?? 'Grammar Book';
+  final bookLevel = data['level'] as String? ?? 'N2';
+  final chapters = data['chapters'] as List<dynamic>;
+
+  await db.transaction(() async {
+    final sourceId = await db.into(db.sources).insert(
+          SourcesCompanion.insert(
+            type: SourceType.grammarBook,
+            name: bookTitle,
+            jlptLevel: Value(bookLevel),
+            sortOrder: Value(sortOrder),
+          ),
+        );
+
+    for (final ch in chapters) {
+      final chMap = ch as Map<String, dynamic>;
+      final chapterNum = chMap['chapter'] as int;
+      final chapterTitle = chMap['title'] as String;
+      final patterns = chMap['patterns'] as List<dynamic>;
+
+      final unitId = await db.into(db.units).insert(
+            UnitsCompanion.insert(
+              sourceId: sourceId,
+              name: chapterTitle,
+              orderNo: chapterNum,
+            ),
+          );
+
+      for (var i = 0; i < patterns.length; i++) {
+        final p = patterns[i] as Map<String, dynamic>;
+        final grammarPointId = await db.into(db.grammarPoints).insert(
+              GrammarPointsCompanion.insert(
+                pattern: p['pattern'] as String,
+                meaningMy: Value(p['meaning'] as String?),
+                connection: Value(p['connection'] as String?),
+                exampleJp: Value(p['exampleJp'] as String?),
+                exampleMy: Value(p['exampleMy'] as String?),
+                note: Value(p['note'] as String?),
+              ),
+            );
+
+        await db.into(db.grammarSourceItems).insert(
+              GrammarSourceItemsCompanion.insert(
+                grammarId: grammarPointId,
+                sourceId: sourceId,
+                unitId: Value(unitId),
+                position: Value(i + 1),
+                jlptLevel: Value(bookLevel),
+              ),
+            );
+      }
+    }
+  });
 }
 
 /// Seeds Speed Master N3 Kanji and its companion Vocab source from assets/data/kanji_speed_master_n3.json.
@@ -3956,8 +4051,9 @@ Future<void> _seedSoumatomeN2KanjiFromJson(
             .write(
           KanjisCompanion(
             meaningMy: Value(my),
-            mnemonic:
-                mnemonic != null && mnemonic.isNotEmpty ? Value(mnemonic) : const Value.absent(),
+            mnemonic: mnemonic != null && mnemonic.isNotEmpty
+                ? Value(mnemonic)
+                : const Value.absent(),
           ),
         );
       } else {
