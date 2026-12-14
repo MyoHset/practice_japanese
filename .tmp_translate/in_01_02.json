@@ -1,0 +1,1871 @@
+[
+  {
+    "no": 1,
+    "word": "一家",
+    "meaning": "တမိသားစု",
+    "meaningEn": "family",
+    "exampleJp": "兄が私達一家を支えてくれている。"
+  },
+  {
+    "no": 2,
+    "word": "ありがたい",
+    "meaning": "ကျေးဇူးတင်သော",
+    "meaningEn": "grateful",
+    "exampleJp": "家族は本当にありがたい存在だ。"
+  },
+  {
+    "no": 3,
+    "word": "向き合う",
+    "meaning": "မျက်နှာချင်းဆိုင်သည်",
+    "meaningEn": "face",
+    "exampleJp": "家族みんなで問題に向き合っている。"
+  },
+  {
+    "no": 4,
+    "word": "つくづくと",
+    "meaning": "လေးလေးနက်နက်၊ စိတ်ပါလက်ပါ",
+    "meaningEn": "deeply, greatly",
+    "exampleJp": "最近、家族のありがたさをつくづくと感じる。"
+  },
+  {
+    "no": 5,
+    "word": "養う",
+    "meaning": "ကျွေးမွေးပြုစုသည်",
+    "meaningEn": "provide for",
+    "exampleJp": "父は一生懸命に働いて、家族を養っている。"
+  },
+  {
+    "no": 6,
+    "word": "役目",
+    "meaning": "လုပ်ငန်းတာဝန်",
+    "meaningEn": "duty",
+    "exampleJp": "子どもを育てることが親の役目だ。"
+  },
+  {
+    "no": 7,
+    "word": "甘える",
+    "meaning": "ချွဲသည်",
+    "meaningEn": "to be spoiled, to be dependent",
+    "exampleJp": "妹は子どもの頃から、母に甘えている。"
+  },
+  {
+    "no": 8,
+    "word": "世間知らず",
+    "meaning": "အသုံးမကျခြင်း",
+    "meaningEn": "ignorant of the outside world, inexperienced",
+    "exampleJp": "父に「おまえは世間知らずだ」と言われた。"
+  },
+  {
+    "no": 9,
+    "word": "しつけ",
+    "meaning": "သွန်သင်ဆုံးမမှု",
+    "meaningEn": "discipline",
+    "exampleJp": "子どものしつけは、親の義務だ。"
+  },
+  {
+    "no": 10,
+    "word": "言いつける",
+    "meaning": "တိုင်ပြောသည်",
+    "meaningEn": "tell",
+    "exampleJp": "兄は妹のいたずらを母に言いつけた。"
+  },
+  {
+    "no": 11,
+    "word": "自立する",
+    "meaning": "မိမိကိုယ်တိုင် ရပ်တည်သည်",
+    "meaningEn": "independence",
+    "exampleJp": "兄は自立して、一人暮らしをしている。"
+  },
+  {
+    "no": 12,
+    "word": "言い出す",
+    "meaning": "ပြောထွက်သည်၊ စပြောသည်",
+    "meaningEn": "start saying",
+    "exampleJp": "妹はアメリカに語学留学したいと言い出した。"
+  },
+  {
+    "no": 13,
+    "word": "意思",
+    "meaning": "စိတ်ဆန္ဒ",
+    "meaningEn": "intention",
+    "exampleJp": "親に自分の意思を伝えるのは難しい。"
+  },
+  {
+    "no": 14,
+    "word": "尊重する",
+    "meaning": "လေးစားသည်",
+    "meaningEn": "respect",
+    "exampleJp": "両親はいつも、私の意見を尊重してくれる。"
+  },
+  {
+    "no": 15,
+    "word": "説得する",
+    "meaning": "ဖျောင်းဖျသည်",
+    "meaningEn": "convince",
+    "exampleJp": "父は私の留学に反対だったが、母が説得してくれた。"
+  },
+  {
+    "no": 16,
+    "word": "納得する",
+    "meaning": "နားလည်ကျေနပ်သည်",
+    "meaningEn": "acknowledgement",
+    "exampleJp": "父は私の留学を、やっと納得してくれた。"
+  },
+  {
+    "no": 17,
+    "word": "逆らう",
+    "meaning": "အာခံသည်၊ ဆန့်ကျင်သည်",
+    "meaningEn": "to go against",
+    "exampleJp": "①若いときは、よく親に逆らった。 ②強い風に逆らって歩く。"
+  },
+  {
+    "no": 18,
+    "word": "反省する",
+    "meaning": "ပြန်လည်သုံးသပ်သည်",
+    "meaningEn": "reflection",
+    "exampleJp": "昔親に逆らったことを、今は反省している。"
+  },
+  {
+    "no": 19,
+    "word": "放っておく",
+    "meaning": "တယောက်ထဲနေသည်",
+    "meaningEn": "to leave alone",
+    "exampleJp": "父はいちいちうるさい。放っておいてほしい。"
+  },
+  {
+    "no": 20,
+    "word": "介護する",
+    "meaning": "ပြုစုစောင့်ရှောက်သည်",
+    "meaningEn": "nursing",
+    "exampleJp": "家族みんなで祖母を介護している。"
+  },
+  {
+    "no": 21,
+    "word": "ホームヘルパー",
+    "meaning": "အိမ်တိုင်ရာရောက် ပြုစုစောင့်ရှောက်သူ",
+    "meaningEn": "home helper, home care worker",
+    "exampleJp": "週に3回、ホームヘルパーに来てもらう。"
+  },
+  {
+    "no": 22,
+    "word": "世代",
+    "meaning": "မျိုးဆက်",
+    "meaningEn": "generation",
+    "exampleJp": "世代が違うと、話が合わないこともある。"
+  },
+  {
+    "no": 23,
+    "word": "継ぐ",
+    "meaning": "အမွေဆက်ခံသည်",
+    "meaningEn": "to inherit",
+    "exampleJp": "来年、父の会社を継ぐことになった。"
+  },
+  {
+    "no": 24,
+    "word": "妊娠する",
+    "meaning": "ကိုယ်ဝန်ရသည်",
+    "meaningEn": "pregnancy",
+    "exampleJp": "妹は妊娠3か月だ。"
+  },
+  {
+    "no": 25,
+    "word": "出産する",
+    "meaning": "ကလေးမွေးသည်",
+    "meaningEn": "child birth",
+    "exampleJp": "実家の近くの病院で出産することにした。"
+  },
+  {
+    "no": 26,
+    "word": "産む",
+    "meaning": "မွေးသည်",
+    "meaningEn": "to give birth",
+    "exampleJp": "姉は二十歳のときに長男を産んだ。"
+  },
+  {
+    "no": 27,
+    "word": "友人",
+    "meaning": "သူငယ်ချင်း",
+    "meaningEn": "friend",
+    "exampleJp": "国から友人が遊びに来た。"
+  },
+  {
+    "no": 28,
+    "word": "仲",
+    "meaning": "ခင်မင်ရင်းနှီးခြင်း",
+    "meaningEn": "relationship",
+    "exampleJp": "このクラスの生徒は、とても仲がいい。"
+  },
+  {
+    "no": 29,
+    "word": "縁",
+    "meaning": "ကံကြမ္မာ",
+    "meaningEn": "fate",
+    "exampleJp": "縁があって、彼女と親友になれた。"
+  },
+  {
+    "no": 30,
+    "word": "ニックネーム",
+    "meaning": "နာမည်ပြောင်",
+    "meaningEn": "nickname",
+    "exampleJp": "彼と私はニックネームで呼び合っている。"
+  },
+  {
+    "no": 31,
+    "word": "大半",
+    "meaning": "အများစု",
+    "meaningEn": "most of",
+    "exampleJp": "一日の大半の時間を友達と過ごしている。"
+  },
+  {
+    "no": 32,
+    "word": "恵まれる",
+    "meaning": "ကံကောင်းပြည့်စုံသည်",
+    "meaningEn": "to blessed with",
+    "exampleJp": "私は、いつも友人に恵まれている。"
+  },
+  {
+    "no": 33,
+    "word": "頼る",
+    "meaning": "အားကိုးသည်",
+    "meaningEn": "to depend",
+    "exampleJp": "私達は親友なのだから、困ったときは頼ってほしい。"
+  },
+  {
+    "no": 34,
+    "word": "頼もしい",
+    "meaning": "အားကိုးရသော",
+    "meaningEn": "dependable",
+    "exampleJp": "彼女は何でも相談できる頼もしい存在だ。"
+  },
+  {
+    "no": 35,
+    "word": "見習う",
+    "meaning": "စံပြသူအတိုင်း အတုယူသည်",
+    "meaningEn": "to emulate",
+    "exampleJp": "私には見習うべき友人が何人かいる。"
+  },
+  {
+    "no": 36,
+    "word": "打ち明ける",
+    "meaning": "ဖွင့်ပြောဝန်ခံသည်",
+    "meaningEn": "to confess",
+    "exampleJp": "親友だけに秘密を打ち明けた。"
+  },
+  {
+    "no": 37,
+    "word": "励ます",
+    "meaning": "အားပေးသည်",
+    "meaningEn": "to encourage",
+    "exampleJp": "私が試験に落ちたとき、友達が励ましてくれた。"
+  },
+  {
+    "no": 38,
+    "word": "あえて",
+    "meaning": "ရဲရဲဝံ့ဝံ့၊ အလွန်အမင်း",
+    "meaningEn": "venture to, daringly",
+    "exampleJp": "大切な友達だから、あえて厳しい忠告もする。"
+  },
+  {
+    "no": 39,
+    "word": "なぐさめる",
+    "meaning": "နှစ်သိမ့်သည်",
+    "meaningEn": "to console",
+    "exampleJp": "彼女にふられたとき、友達がなぐさめてくれた。"
+  },
+  {
+    "no": 40,
+    "word": "察する",
+    "meaning": "မှန်းဆသည်၊ တွေးဆသည်",
+    "meaningEn": "to infer",
+    "exampleJp": "彼女の気持ちを察して、何も言わなかった。"
+  },
+  {
+    "no": 41,
+    "word": "思いやり",
+    "meaning": "တွေးပေးသည်",
+    "meaningEn": "thoughtfulness",
+    "exampleJp": "周りの人への思いやりを大切にしたい。"
+  },
+  {
+    "no": 42,
+    "word": "何気ない",
+    "meaning": "အမှတ်မထင်ဖြစ်သော",
+    "meaningEn": "casual",
+    "exampleJp": "友達との何気ない会話が楽しい。"
+  },
+  {
+    "no": 43,
+    "word": "からかう",
+    "meaning": "နောက်ပြောင်သည်",
+    "meaningEn": "to tease",
+    "exampleJp": "彼女ができて、友達にからかわれた。"
+  },
+  {
+    "no": 44,
+    "word": "幹事",
+    "meaning": "ပါတီပွဲဆောင်ရွက်သူ၊ အစီအစဉ်ဦးဆောင်သူ",
+    "meaningEn": "organizer, person in charge",
+    "exampleJp": "仲間の飲み会では、いつも私が幹事だ。"
+  },
+  {
+    "no": 45,
+    "word": "呼び出す",
+    "meaning": "ခေါ်ယူသည်",
+    "meaningEn": "to send for, to summon",
+    "exampleJp": "夜遅く、親友に「飲みに行こう」と呼び出された。"
+  },
+  {
+    "no": 46,
+    "word": "盛り上がる",
+    "meaning": "အရှိန်တက်သည်၊ မြင့်တက်လာသည်",
+    "meaningEn": "to liven up/to surge",
+    "exampleJp": "①パーティーは盛り上がって、夜中まで続いた。 ②地震で道が盛り上がった。"
+  },
+  {
+    "no": 47,
+    "word": "あきれる",
+    "meaning": "စိတ်ပျက်သည်",
+    "meaningEn": "to be appalled/to surge",
+    "exampleJp": "彼はいつも遅刻するので、あきれてしまう。"
+  },
+  {
+    "no": 48,
+    "word": "ふざける",
+    "meaning": "နောက်ပြောင်သည်",
+    "meaningEn": "to fool around",
+    "exampleJp": "友達とふざけていたら、転んで足の骨を折った。"
+  },
+  {
+    "no": 49,
+    "word": "久しい",
+    "meaning": "ကြာညောင်းသော",
+    "meaningEn": "long time",
+    "exampleJp": "高校時代のクラスメートと久しく会っていない。"
+  },
+  {
+    "no": 50,
+    "word": "初対面",
+    "meaning": "ပထမဦးဆုံး တွေ့ဆုံခြင်း",
+    "meaningEn": "first meeting",
+    "exampleJp": "山田さんとは初対面だったので、あいさつした。"
+  },
+  {
+    "no": 51,
+    "word": "自己紹介",
+    "meaning": "ကိုယ့်ကိုယ်ကို မိတ်ဆက်ခြင်း",
+    "meaningEn": "self-introduction",
+    "exampleJp": "合コンでお互いに自己紹介をした。"
+  },
+  {
+    "no": 52,
+    "word": "おじぎする",
+    "meaning": "ဦးညွှတ်ဂါရဝပြုသည်",
+    "meaningEn": "bow",
+    "exampleJp": "朝、大家さんに会ったので、おじぎした。"
+  },
+  {
+    "no": 53,
+    "word": "近所付き合い",
+    "meaning": "အိမ်နီးနားချင်း ခင်မင်မှု",
+    "meaningEn": "interaction with neighbors",
+    "exampleJp": "できるだけ近所付き合いを大切にしている。"
+  },
+  {
+    "no": 54,
+    "word": "大家",
+    "meaning": "အိမ်ရှင်",
+    "meaningEn": "landlord",
+    "exampleJp": "私のアパートの大家さんは、とても親切な人だ。"
+  },
+  {
+    "no": 55,
+    "word": "飼い主",
+    "meaning": "သခင်",
+    "meaningEn": "owner",
+    "exampleJp": "犬の飼い主同士が公園でおしゃべりをしている。"
+  },
+  {
+    "no": 56,
+    "word": "交わす",
+    "meaning": "အပြန်အလှန်ပြုလုပ်သည်၊ လဲလှယ်သည်",
+    "meaningEn": "to exchange",
+    "exampleJp": "近所の人達に会うと、笑顔であいさつを交わす。"
+  },
+  {
+    "no": 57,
+    "word": "呼び止める",
+    "meaning": "ခေါ်ပြီး တားဆီးသည်",
+    "meaningEn": "to stop",
+    "exampleJp": "アパートの前で管理人さんに呼び止められた。"
+  },
+  {
+    "no": 58,
+    "word": "振り返る",
+    "meaning": "ပြန်ဆန်းစစ်သည်၊ လှည့်ကြည့်သည်",
+    "meaningEn": "to look back/to reflect",
+    "exampleJp": "①後ろから名前を呼ばれて、振り返った。 ②学生時代を振り返ると、なつかしい。"
+  },
+  {
+    "no": 59,
+    "word": "再会する",
+    "meaning": "ပြန်လည်တွေ့ဆုံသည်",
+    "meaningEn": "reunion",
+    "exampleJp": "以前お世話になった人に再会した。"
+  },
+  {
+    "no": 60,
+    "word": "覚え",
+    "meaning": "အမှတ်ရသည်",
+    "meaningEn": "recollection",
+    "exampleJp": "田中さんとは会った覚えがない。"
+  },
+  {
+    "no": 61,
+    "word": "心当たり",
+    "meaning": "စိတ်ထဲမှာရှိသည်",
+    "meaningEn": "known of, something that comes to mind",
+    "exampleJp": "心当たりのない番号から電話が、かかってきた。"
+  },
+  {
+    "no": 62,
+    "word": "結びつく",
+    "meaning": "ဆက်သည်၊ ဆက်စပ်စေသည်",
+    "meaningEn": "to link, to be put together",
+    "exampleJp": "川田さんの名前と顔が結びつかない。"
+  },
+  {
+    "no": 63,
+    "word": "とっさに",
+    "meaning": "ချက်ချင်း (လျှပ်တပြက်အတွင်း ချက်ချင်းတုံ့ပြန်ခြင်း)",
+    "meaningEn": "instant/in a split second",
+    "exampleJp": "隣の人に会ったとき、とっさに名前が出てこなかった。（副）"
+  },
+  {
+    "no": 64,
+    "word": "てっきり",
+    "meaning": "သေချာပေါက်",
+    "meaningEn": "assumed",
+    "exampleJp": "てっきり彼らを兄弟だと思っていた。"
+  },
+  {
+    "no": 65,
+    "word": "思い込む",
+    "meaning": "ထင်မြင်ယူဆသည်",
+    "meaningEn": "to be under the impression",
+    "exampleJp": "私は木村さんが独身だと思い込んでいた。"
+  },
+  {
+    "no": 66,
+    "word": "コミュニケーション",
+    "meaning": "ဆက်သွယ်မှု",
+    "meaningEn": "communication",
+    "exampleJp": "いろいろな国の人とコミュニケーションを持ちたい。"
+  },
+  {
+    "no": 67,
+    "word": "ネットワーク",
+    "meaning": "ကွန်ရက်",
+    "meaningEn": "network",
+    "exampleJp": "将来のために、知り合いのネットワークを広げたい。"
+  },
+  {
+    "no": 68,
+    "word": "直接",
+    "meaning": "တိုက်ရိုက်",
+    "meaningEn": "direct/directly",
+    "exampleJp": "彼とは直接の友達ではない。（名）"
+  },
+  {
+    "no": 69,
+    "word": "接する",
+    "meaning": "ဆက်စပ်သည်၊ ဘေးချင်းကပ်လျက်ဖြစ်သည်",
+    "meaningEn": "coming in contact with ～/adjacent",
+    "exampleJp": "①敬語が下手なので、目上の人と接するのが苦手だ。 ②私のアパートは、隣のビルと接している。"
+  },
+  {
+    "no": 70,
+    "word": "招く",
+    "meaning": "ဖိတ်ခေါ်သည်",
+    "meaningEn": "invite",
+    "exampleJp": "①先日、部長のお宅に招かれた。 ②彼の言葉が大きな混乱を招いた。"
+  },
+  {
+    "no": 71,
+    "word": "気配りする",
+    "meaning": "စဉ်းစားဆင်ခြင်သည်",
+    "meaningEn": "consideration for others' feelings",
+    "exampleJp": "アルバイト先の先輩の気配りを見習いたい。"
+  },
+  {
+    "no": 72,
+    "word": "込める",
+    "meaning": "သွတ်သွင်းသည်",
+    "meaningEn": "infuse, insert, put in",
+    "exampleJp": "感謝の気持ちを込めて、先生へのプレゼントを選んだ。"
+  },
+  {
+    "no": 73,
+    "word": "同期",
+    "meaning": "လုပ်ဖော်ကိုင်ဖက်",
+    "meaningEn": "colleague",
+    "exampleJp": "彼は会社の同期と、とても仲がいい。"
+  },
+  {
+    "no": 74,
+    "word": "ぐち",
+    "meaning": "မကျေနပ်ရခြင်း",
+    "meaningEn": "complaint",
+    "exampleJp": "毎晩居酒屋で同期とぐちをこぼしている。"
+  },
+  {
+    "no": 75,
+    "word": "大いに",
+    "meaning": "အများကြီး",
+    "meaningEn": "very",
+    "exampleJp": "今日は大いに飲んで楽しもう。"
+  },
+  {
+    "no": 76,
+    "word": "カップル",
+    "meaning": "အတွဲ",
+    "meaningEn": "couple",
+    "exampleJp": "彼らは似合いのカップルだ。"
+  },
+  {
+    "no": 77,
+    "word": "愛",
+    "meaning": "အချစ်",
+    "meaningEn": "love",
+    "exampleJp": "愛を込めて、彼女にメッセージを送る。"
+  },
+  {
+    "no": 78,
+    "word": "同士",
+    "meaning": "အပြန်အလှန်၊ အချင်းချင်း",
+    "meaningEn": "each other",
+    "exampleJp": "恋人同士が見つめ合う。"
+  },
+  {
+    "no": 79,
+    "word": "お互いに",
+    "meaning": "အပြန်အလှန်",
+    "meaningEn": "each other/mutually",
+    "exampleJp": "二人はお互いの性格が気に入った。（名） 私達は会ったときから、お互いに好きだった。（副）"
+  },
+  {
+    "no": 80,
+    "word": "つり合う",
+    "meaning": "သင့်တော်သည်",
+    "meaningEn": "suitable",
+    "exampleJp": "僕が彼女とつり合っているかどうか心配だ。"
+  },
+  {
+    "no": 81,
+    "word": "むしろ",
+    "meaning": "ဒါထက်ပိုပြီး",
+    "meaningEn": "rather",
+    "exampleJp": "完ぺきな人より、むしろ欠点のある人の方が好きだ。"
+  },
+  {
+    "no": 82,
+    "word": "いわば",
+    "meaning": "ပြောရမယ်ဆိုရင်",
+    "meaningEn": "so to speak, as like ～",
+    "exampleJp": "彼女は僕にとって、いわば太陽のような人だ。"
+  },
+  {
+    "no": 83,
+    "word": "視線",
+    "meaning": "အကြည့်",
+    "meaningEn": "line of sight",
+    "exampleJp": "二人は、しばらく視線を合わせなかった。"
+  },
+  {
+    "no": 84,
+    "word": "見つめる",
+    "meaning": "စိုက်ကြည့်သည်",
+    "meaningEn": "stare",
+    "exampleJp": "彼は彼女をじっと見つめていた。"
+  },
+  {
+    "no": 85,
+    "word": "そらす",
+    "meaning": "အကြည့်လွှဲသည်",
+    "meaningEn": "look away",
+    "exampleJp": "彼女に気づかれて、目をそらした。"
+  },
+  {
+    "no": 86,
+    "word": "ちらっと",
+    "meaning": "လျှပ်တပြက်၊ ခဏတဖြုတ်",
+    "meaningEn": "peek",
+    "exampleJp": "好きな人が隣の席に座ったので、ちらっと見た。"
+  },
+  {
+    "no": 87,
+    "word": "もしかすると",
+    "meaning": "အကယ်၍၊ မဟုတ်မှ",
+    "meaningEn": "maybe",
+    "exampleJp": "もしかすると、彼は私のことが好きかもしれない。"
+  },
+  {
+    "no": 88,
+    "word": "探る",
+    "meaning": "မေးမြန်းစုံစမ်းရှာဖွေသည်၊ သတင်းနှိုက်သည်",
+    "meaningEn": "search",
+    "exampleJp": "①友達に頼んで、彼女の気持ちを探ってもらった。 ②ポケットを探ったら、500円玉が出てきた。"
+  },
+  {
+    "no": 89,
+    "word": "示す",
+    "meaning": "ညွှန်ပြသည်၊ ပြသသည်",
+    "meaningEn": "show/point",
+    "exampleJp": "①彼は彼女に自分の気持ちを示せない。 ②例を示して、文法を説明する。"
+  },
+  {
+    "no": 90,
+    "word": "口実",
+    "meaning": "အကြောင်းပြခြင်း",
+    "meaningEn": "excuse",
+    "exampleJp": "試験勉強を口実にして、彼女と図書館で会った。"
+  },
+  {
+    "no": 91,
+    "word": "うつむく",
+    "meaning": "ခေါင်းငုံ့သည်",
+    "meaningEn": "look down",
+    "exampleJp": "彼女は恥ずかしそうにうつむいた。"
+  },
+  {
+    "no": 92,
+    "word": "こそこそ",
+    "meaning": "ခိုးကြောင်ခိုးဝှက် (တိတ်တိတ်ကလေး)",
+    "meaningEn": "sneakily",
+    "exampleJp": "親に内緒にして、こそこそ付き合うのは嫌だ。"
+  },
+  {
+    "no": 93,
+    "word": "ささやく",
+    "meaning": "တီးတိုးပြောသည်",
+    "meaningEn": "whisper",
+    "exampleJp": "彼は、やさしい声で「愛してる」とささやいた。"
+  },
+  {
+    "no": 94,
+    "word": "禁物",
+    "meaning": "တားမြစ်ချက်၊ ရှောင်ရမည့်ကိစ္စ",
+    "meaningEn": "taboo",
+    "exampleJp": "私達の間で、うそは禁物だ。"
+  },
+  {
+    "no": 95,
+    "word": "許す",
+    "meaning": "ခွင့်လွှတ်သည်",
+    "meaningEn": "forgive",
+    "exampleJp": "彼にうそをついたことを謝って、許してもらった。"
+  },
+  {
+    "no": 96,
+    "word": "合コン",
+    "meaning": "မိတ်ဆက်တွေ့ဆုံပွဲ (ပါတီ)",
+    "meaningEn": "mixer",
+    "exampleJp": "二人は合コンで知り合ったそうだ。"
+  },
+  {
+    "no": 97,
+    "word": "アプローチする",
+    "meaning": "ချဉ်းကပ်သည်",
+    "meaningEn": "approach",
+    "exampleJp": "先にアプローチしたのは彼だった。"
+  },
+  {
+    "no": 98,
+    "word": "運命",
+    "meaning": "ကံကြမ္မာ",
+    "meaningEn": "destiny, fate",
+    "exampleJp": "彼女こそ、僕の運命の人だ。"
+  },
+  {
+    "no": 99,
+    "word": "決意する",
+    "meaning": "စိတ်ပိုင်းဖြတ်သည်",
+    "meaningEn": "determination",
+    "exampleJp": "ついに彼女との結婚を決意した。"
+  },
+  {
+    "no": 100,
+    "word": "プロポーズする",
+    "meaning": "လက်ထပ်ခွင့်တောင်းသည်",
+    "meaningEn": "proposal",
+    "exampleJp": "指輪を贈って、彼女にプロポーズした。"
+  },
+  {
+    "no": 101,
+    "word": "誓う",
+    "meaning": "ကျိန်ဆိုသည်",
+    "meaningEn": "swear, promise",
+    "exampleJp": "みんなの前で愛を誓った。"
+  },
+  {
+    "no": 102,
+    "word": "花嫁",
+    "meaning": "သတို့သမီး",
+    "meaningEn": "bride",
+    "exampleJp": "彼女の花嫁姿は、きっと美しいだろう。"
+  },
+  {
+    "no": 103,
+    "word": "ささいな",
+    "meaning": "အရေးမပါသော",
+    "meaningEn": "petty",
+    "exampleJp": "ささいなことが原因で、彼女とけんかになった。"
+  },
+  {
+    "no": 104,
+    "word": "避ける",
+    "meaning": "ရှောင်ကြဉ်သည်",
+    "meaningEn": "avoid",
+    "exampleJp": "私は彼のようなタイプが苦手で、つい避けてしまう。"
+  },
+  {
+    "no": 105,
+    "word": "誤解する",
+    "meaning": "အထင်လွဲသည်",
+    "meaningEn": "miscommunication",
+    "exampleJp": "小さなことが彼女の誤解を招いてしまった。"
+  },
+  {
+    "no": 106,
+    "word": "勘違いする",
+    "meaning": "အထင်လွဲသည်",
+    "meaningEn": "misunderstanding",
+    "exampleJp": "私の勘違いで、親友とけんかになった。"
+  },
+  {
+    "no": 107,
+    "word": "言い訳する",
+    "meaning": "ဆင်ခြေပေးသည်",
+    "meaningEn": "excuse",
+    "exampleJp": "彼女は言い訳が多い人だ。"
+  },
+  {
+    "no": 108,
+    "word": "きっぱりと",
+    "meaning": "ပြတ်ပြတ်သားသား",
+    "meaningEn": "firmly",
+    "exampleJp": "彼に食事に誘われたが、きっぱり断った。"
+  },
+  {
+    "no": 109,
+    "word": "ばかにする",
+    "meaning": "အရူးလုပ်သည်",
+    "meaningEn": "make fun of",
+    "exampleJp": "あの人は、いつも私をばかにしている。"
+  },
+  {
+    "no": 110,
+    "word": "いやみな",
+    "meaning": "ရွဲ့ပြောသော၊ စောင်းငဲ့နေသော",
+    "meaningEn": "sarcasm/sarcastic",
+    "exampleJp": "彼の言い方はいやみに聞こえる。（名）"
+  },
+  {
+    "no": 111,
+    "word": "責める",
+    "meaning": "အပြစ်တင်သည်",
+    "meaningEn": "accuse",
+    "exampleJp": "一方的に人を責めるのはよくない。"
+  },
+  {
+    "no": 112,
+    "word": "けなす",
+    "meaning": "ကဲ့ရဲ့သည်",
+    "meaningEn": "belittle",
+    "exampleJp": "彼は人をほめず、いつもけなしている。"
+  },
+  {
+    "no": 113,
+    "word": "だまる",
+    "meaning": "တိတ်ဆိတ်သည်",
+    "meaningEn": "be quiet",
+    "exampleJp": "彼女が怒っているときは、だまるしかない。"
+  },
+  {
+    "no": 114,
+    "word": "にらむ",
+    "meaning": "စောင့်ကြည့်သည်",
+    "meaningEn": "glare",
+    "exampleJp": "彼女は怖い顔で、じっと彼をにらんだ。"
+  },
+  {
+    "no": 115,
+    "word": "裏切る",
+    "meaning": "သစ္စာဖောက်သည်",
+    "meaningEn": "betray",
+    "exampleJp": "信じていた人に裏切られてしまった。"
+  },
+  {
+    "no": 116,
+    "word": "だます",
+    "meaning": "လှည့်စားသည်",
+    "meaningEn": "trick",
+    "exampleJp": "知り合いにだまされて、お金を貸してしまった。"
+  },
+  {
+    "no": 117,
+    "word": "せい",
+    "meaning": "အပြစ်ကြောင့်",
+    "meaningEn": "fault",
+    "exampleJp": "うそをついたせいで、彼とけんかになった。"
+  },
+  {
+    "no": 118,
+    "word": "行為",
+    "meaning": "အပြုအမူ၊ လှုပ်ရှားမှု",
+    "meaningEn": "action",
+    "exampleJp": "彼女の行為が、どうしても許せない。"
+  },
+  {
+    "no": 119,
+    "word": "口論する",
+    "meaning": "ငြင်းခုံသည်",
+    "meaningEn": "argument",
+    "exampleJp": "こんなことで友達と口論したくない。"
+  },
+  {
+    "no": 120,
+    "word": "怒鳴る",
+    "meaning": "အော်ငေါက်သည်",
+    "meaningEn": "yell",
+    "exampleJp": "父が大声で怒鳴るのを初めて聞いた。"
+  },
+  {
+    "no": 121,
+    "word": "殴る",
+    "meaning": "ထိုးသည်၊ ထုသည်",
+    "meaningEn": "hit",
+    "exampleJp": "友達に殴られて、大けがをした。"
+  },
+  {
+    "no": 122,
+    "word": "貸し借りする",
+    "meaning": "အချေးအငှားလုပ်သည်",
+    "meaningEn": "lend or borrow",
+    "exampleJp": "友達とは、お金の貸し借りをしない方がいい。"
+  },
+  {
+    "no": 123,
+    "word": "ばらす",
+    "meaning": "ဖွင့်ချသည်၊ လျှောက်ပြောသည်၊ ဖြန့်သည်",
+    "meaningEn": "reveal (the truth), disassemble",
+    "exampleJp": "①人の秘密をばらすなんて、彼は最低だ。 ②引っ越しで、ベッドをばらして運んだ。"
+  },
+  {
+    "no": 124,
+    "word": "気まずい",
+    "meaning": "ကသိကအောက်ဖြစ်သော",
+    "meaningEn": "awkward",
+    "exampleJp": "口論の後、二人は気まずくなった。"
+  },
+  {
+    "no": 125,
+    "word": "今さら",
+    "meaning": "အခုချိန်မှ",
+    "meaningEn": "now that",
+    "exampleJp": "今さら彼に謝られても、すぐには許せない。"
+  },
+  {
+    "no": 126,
+    "word": "台無し",
+    "meaning": "ပျက်စီးအလဟဿဖြစ်သော",
+    "meaningEn": "totally ruined",
+    "exampleJp": "けんかをして、親友との友情を台無しにしてしまった。"
+  },
+  {
+    "no": 127,
+    "word": "うらむ",
+    "meaning": "အငြိုးထားသည်၊ ခံပြင်းသည်",
+    "meaningEn": "blame",
+    "exampleJp": "彼女に裏切られたが、うらむ気にはなれない。"
+  },
+  {
+    "no": 128,
+    "word": "追い出す",
+    "meaning": "မောင်းထုတ်သည်",
+    "meaningEn": "drive someone out",
+    "exampleJp": "父とけんかして、家を追い出された。"
+  },
+  {
+    "no": 129,
+    "word": "仲間外れ",
+    "meaning": "ဖယ်ထားသည်",
+    "meaningEn": "leaving someone out",
+    "exampleJp": "私は、SNSで仲間外れにされてしまった。"
+  },
+  {
+    "no": 130,
+    "word": "あいつ",
+    "meaning": "ဟိုအကောင်",
+    "meaningEn": "him/her, that person (derogatory)",
+    "exampleJp": "あいつとは、もう二度と会いたくない。"
+  },
+  {
+    "no": 131,
+    "word": "他人",
+    "meaning": "တခြားသူ၊ လူစိမ်း",
+    "meaningEn": "stranger",
+    "exampleJp": "兄はけんかすると、他人のような態度になる。"
+  },
+  {
+    "no": 132,
+    "word": "一人住まい",
+    "meaning": "တစ်ယောက်တည်းနေထိုင်ခြင်း",
+    "meaningEn": "living alone",
+    "exampleJp": "このアパートは学生の一人住まいが多い。"
+  },
+  {
+    "no": 133,
+    "word": "賃貸",
+    "meaning": "ငှားရမ်းခြင်း",
+    "meaningEn": "rent",
+    "exampleJp": "去年から賃貸のアパートに住んでいる。"
+  },
+  {
+    "no": 134,
+    "word": "敷金",
+    "meaning": "စပေါ်ငွေ",
+    "meaningEn": "deposit",
+    "exampleJp": "このアパートは借りるときに敷金が必要だ。"
+  },
+  {
+    "no": 135,
+    "word": "更新する",
+    "meaning": "သက်တမ်းတိုးသည်",
+    "meaningEn": "renewal",
+    "exampleJp": "ここに住んで2年経ったので、もうすぐ更新だ。"
+  },
+  {
+    "no": 136,
+    "word": "ローン",
+    "meaning": "ချေးငွေ",
+    "meaningEn": "loan",
+    "exampleJp": "会社の先輩が30年ローンで家を買った。"
+  },
+  {
+    "no": 137,
+    "word": "決まり",
+    "meaning": "စည်းကမ်း၊ သတ်မှတ်ချက်",
+    "meaningEn": "rule",
+    "exampleJp": "ここではペットを飼ってはいけない決まりがある。"
+  },
+  {
+    "no": 138,
+    "word": "一戸建て",
+    "meaning": "လုံးချင်းအိမ်",
+    "meaningEn": "house",
+    "exampleJp": "先生が東京に一戸建てを買ったそうだ。"
+  },
+  {
+    "no": 139,
+    "word": "マイホーム",
+    "meaning": "ကိုယ်ပိုင်အိမ်",
+    "meaningEn": "my home",
+    "exampleJp": "日本でマイホームを買うのが夢だ。"
+  },
+  {
+    "no": 140,
+    "word": "我が家",
+    "meaning": "ကျွန်ုပ်တို့အိမ်",
+    "meaningEn": "my home",
+    "exampleJp": "やっぱりふるさとの我が家が一番だ。"
+  },
+  {
+    "no": 141,
+    "word": "家屋",
+    "meaning": "အိမ်",
+    "meaningEn": "house",
+    "exampleJp": "実家は家屋は大きくないが、庭がとても広い。"
+  },
+  {
+    "no": 142,
+    "word": "屋根",
+    "meaning": "အိမ်ခေါင်မိုး",
+    "meaningEn": "roof",
+    "exampleJp": "あの青い屋根が山田さんの家です。"
+  },
+  {
+    "no": 143,
+    "word": "洗面所",
+    "meaning": "မျက်နှာသစ်ခန်း၊ အဝတ်လျှော်ခန်း",
+    "meaningEn": "washroom",
+    "exampleJp": "この家には洗面所に洗濯機を置くスペースがある。"
+  },
+  {
+    "no": 144,
+    "word": "物置",
+    "meaning": "သိုလှောင်ခန်း",
+    "meaningEn": "storage",
+    "exampleJp": "使わない物は物置に入れておく。"
+  },
+  {
+    "no": 145,
+    "word": "間取り",
+    "meaning": "အခန်းအနေအထား",
+    "meaningEn": "floor plan",
+    "exampleJp": "我が家の間取りは4LDKだ。"
+  },
+  {
+    "no": 146,
+    "word": "空間",
+    "meaning": "နေရာလပ်",
+    "meaningEn": "space",
+    "exampleJp": "この部屋は、空間を広く見せる工夫をしている。"
+  },
+  {
+    "no": 147,
+    "word": "奥",
+    "meaning": "အတွင်းပိုင်း",
+    "meaningEn": "innermost/in back",
+    "exampleJp": "①寒くなったので、押し入れの奥からふとんを出した。②田中さんの家を訪ねたら、奥の部屋に通された。"
+  },
+  {
+    "no": 148,
+    "word": "手前",
+    "meaning": "မရောက်ခင်၊ လက်တစ်ကမ်း",
+    "meaningEn": "toward oneself",
+    "exampleJp": "そのドアは手前に引いてください。"
+  },
+  {
+    "no": 149,
+    "word": "南向き",
+    "meaning": "တောင်ဘက်သို့ မျက်နှာမူခြင်း",
+    "meaningEn": "facing south",
+    "exampleJp": "この部屋は南向きで暖かい。"
+  },
+  {
+    "no": 150,
+    "word": "温もり",
+    "meaning": "အငွေ့အသက်၊ နွေးထွေးမှု",
+    "meaningEn": "warmth",
+    "exampleJp": "この家は木の温もりが感じられる。"
+  },
+  {
+    "no": 151,
+    "word": "頑丈な",
+    "meaning": "ခိုင်မာသော",
+    "meaningEn": "sturdy",
+    "exampleJp": "うちは頑丈なので、地震が起きても大丈夫だ。"
+  },
+  {
+    "no": 152,
+    "word": "点検する",
+    "meaning": "စစ်ဆေးသည်",
+    "meaningEn": "check-up, maintenance",
+    "exampleJp": "今日はマンションのエレベーターが点検中で、動かない。"
+  },
+  {
+    "no": 153,
+    "word": "停止する",
+    "meaning": "ရပ်သည်",
+    "meaningEn": "stop",
+    "exampleJp": "今、エレベーターが停止している。"
+  },
+  {
+    "no": 154,
+    "word": "物音",
+    "meaning": "လှုပ်ရှားသံ၊ အသံ",
+    "meaningEn": "sound",
+    "exampleJp": "上の部屋で大きな物音がする。"
+  },
+  {
+    "no": 155,
+    "word": "防犯",
+    "meaning": "ပြစ်မှုကို ကာကွယ်တားဆီးသည်",
+    "meaningEn": "crime prevention",
+    "exampleJp": "防犯のために、ドアに特別な鍵をつけた。"
+  },
+  {
+    "no": 156,
+    "word": "ぞっとする",
+    "meaning": "အထိတ်တလန့်ဖြစ်သည်",
+    "meaningEn": "get the chills",
+    "exampleJp": "同じアパートに犯人が住んでいたなんて、ぞっとする。"
+  },
+  {
+    "no": 157,
+    "word": "警備する",
+    "meaning": "လုံခြုံသည်",
+    "meaningEn": "security",
+    "exampleJp": "このマンションは警備が厳しい。"
+  },
+  {
+    "no": 158,
+    "word": "新築する",
+    "meaning": "အိမ်အသစ်ဆောက်သည်",
+    "meaningEn": "newly built",
+    "exampleJp": "このアパートは新築ではないが、建ってからまだ2年だ。"
+  },
+  {
+    "no": 159,
+    "word": "収入",
+    "meaning": "ဝင်ငွေ",
+    "meaningEn": "income",
+    "exampleJp": "アルバイト生活なので、毎月の収入が違う。"
+  },
+  {
+    "no": 160,
+    "word": "ごく",
+    "meaning": "အရမ်း၊ အလွန်",
+    "meaningEn": "very",
+    "exampleJp": "ごくわずかだが、給料が上がった。"
+  },
+  {
+    "no": 161,
+    "word": "せいぜい",
+    "meaning": "အများဆုံး၊ အတတ်နိုင်ဆုံး",
+    "meaningEn": "at the very best/do one's best",
+    "exampleJp": "①私の給料はせいぜい月20万円くらいだ。②あきらめずに、せいぜい頑張りなさい。"
+  },
+  {
+    "no": 162,
+    "word": "出費",
+    "meaning": "အသုံးစရိတ်",
+    "meaningEn": "expenditure",
+    "exampleJp": "一人暮らしは出費が多くて、大変だ。"
+  },
+  {
+    "no": 163,
+    "word": "赤字",
+    "meaning": "လိုငွေ၊ အရှုံးပြခြင်း",
+    "meaningEn": "deficit/red letters",
+    "exampleJp": "①困った。今月もまた赤字だ。②レポートが返ってきたが、赤字が入っていた。"
+  },
+  {
+    "no": 164,
+    "word": "大金",
+    "meaning": "ငွေအမြောက်အမြား",
+    "meaningEn": "lot of money",
+    "exampleJp": "私にとって1万円は大金だ。"
+  },
+  {
+    "no": 165,
+    "word": "税金",
+    "meaning": "အခွန်",
+    "meaningEn": "tax",
+    "exampleJp": "市役所から税金の支払い通知が来た。"
+  },
+  {
+    "no": 166,
+    "word": "納める",
+    "meaning": "ပေးဆောင်သည်",
+    "meaningEn": "pay",
+    "exampleJp": "私は税金を、きちんと納めている。"
+  },
+  {
+    "no": 167,
+    "word": "含む",
+    "meaning": "ပါဝင်သည်၊ ထည့်သွင်းသည်",
+    "meaningEn": "included",
+    "exampleJp": "税込価格は消費税を含む。"
+  },
+  {
+    "no": 168,
+    "word": "公共料金",
+    "meaning": "အထွေထွေကုန်ကျစရိတ်",
+    "meaningEn": "utility charges",
+    "exampleJp": "日本の公共料金は私の国よりずっと高い。"
+  },
+  {
+    "no": 169,
+    "word": "払い込む",
+    "meaning": "ပေးချေသည်",
+    "meaningEn": "make payment",
+    "exampleJp": "商品の代金をコンビニのATMで払い込んだ。"
+  },
+  {
+    "no": 170,
+    "word": "引き落とし",
+    "meaning": "ငွေနှုတ်ယူသွားသည်",
+    "meaningEn": "withdrawal",
+    "exampleJp": "光熱費は銀行の引き落としにしている。"
+  },
+  {
+    "no": 171,
+    "word": "手数料",
+    "meaning": "ငွေလွှဲခ",
+    "meaningEn": "fee",
+    "exampleJp": "この時間にATMを利用すると、手数料がかかる。"
+  },
+  {
+    "no": 172,
+    "word": "出し入れする",
+    "meaning": "ငွေထုတ်ငွေသွင်းလုပ်သည်",
+    "meaningEn": "deposit and withdrawal",
+    "exampleJp": "銀行預金の出し入れは、コンビニでもできる。"
+  },
+  {
+    "no": 173,
+    "word": "高くつく",
+    "meaning": "အကုန်အကျများခြင်း",
+    "meaningEn": "cost a great deal",
+    "exampleJp": "一人暮らしの自炊は高くつくこともある。"
+  },
+  {
+    "no": 174,
+    "word": "残高",
+    "meaning": "ဘဏ်လက်ကျန်ငွေ",
+    "meaningEn": "balance",
+    "exampleJp": "ときどき銀行の残高をチェックする。"
+  },
+  {
+    "no": 175,
+    "word": "せっせと",
+    "meaning": "အပတ်တကုတ်",
+    "meaningEn": "busily",
+    "exampleJp": "せっせとバイトして、少しでも貯金したい。"
+  },
+  {
+    "no": 176,
+    "word": "大まかな",
+    "meaning": "အကြမ်းဖျင်းဖြစ်သော",
+    "meaningEn": "roughly",
+    "exampleJp": "大まかに1か月の生活費を計算すると、10万円だ。"
+  },
+  {
+    "no": 177,
+    "word": "差し引く",
+    "meaning": "ဖြတ်ယူသည်၊ နှုတ်သည်",
+    "meaningEn": "deduct",
+    "exampleJp": "給料から生活費を差し引くと、貯金はできない。"
+  },
+  {
+    "no": 178,
+    "word": "努める",
+    "meaning": "ကြိုးစားအားထုတ်သည်",
+    "meaningEn": "work on",
+    "exampleJp": "いつも節約に努めている。"
+  },
+  {
+    "no": 179,
+    "word": "立て替える",
+    "meaning": "ကိုယ်စားပေးချေသည်",
+    "meaningEn": "pay on behalf of",
+    "exampleJp": "友達に飲み会の勘定を立て替えてもらった。"
+  },
+  {
+    "no": 180,
+    "word": "援助する",
+    "meaning": "ထောက်ပံ့ပေးသည်",
+    "meaningEn": "aid",
+    "exampleJp": "生活が苦しくて、親に援助してもらった。"
+  },
+  {
+    "no": 181,
+    "word": "返済する",
+    "meaning": "အကြွေးဆပ်သည်",
+    "meaningEn": "repayment",
+    "exampleJp": "次のボーナスで親に借金を返済しよう。"
+  },
+  {
+    "no": 182,
+    "word": "安定する",
+    "meaning": "တည်ငြိမ်သည်၊ တည်ငြိမ်အေးချမ်းခြင်း",
+    "meaningEn": "stability",
+    "exampleJp": "①やっと、日本での生活が安定してきた。②この機械は安定したところに置いてください。"
+  },
+  {
+    "no": 183,
+    "word": "好き嫌い",
+    "meaning": "ကြိုက်ခြင်း၊ မကြိုက်ခြင်း",
+    "meaningEn": "likes and dislikes",
+    "exampleJp": "子どもの頃から好き嫌いが多かった。"
+  },
+  {
+    "no": 184,
+    "word": "好物",
+    "meaning": "နှစ်သက်ရာအစားအသောက်",
+    "meaningEn": "favorite thing",
+    "exampleJp": "私の好物は肉料理と甘い物だ。"
+  },
+  {
+    "no": 185,
+    "word": "飽きる",
+    "meaning": "ငြီးငွေ့သည်",
+    "meaningEn": "get bored with",
+    "exampleJp": "味の濃い料理は、すぐ飽きる。"
+  },
+  {
+    "no": 186,
+    "word": "物足りない",
+    "meaning": "အားမရသော",
+    "meaningEn": "feel like something is missing",
+    "exampleJp": "この料理は、まずくはないが、物足りない気がする。"
+  },
+  {
+    "no": 187,
+    "word": "ボリューム",
+    "meaning": "ပမာဏ၊ အသံအတိုးအကျယ်",
+    "meaningEn": "volume",
+    "exampleJp": "①この店の料理は、とてもボリュームがある。②すみませんが、少しボリュームを下げてください。"
+  },
+  {
+    "no": 188,
+    "word": "一口",
+    "meaning": "တစ်လုပ်စာ၊ တစ်လုပ်တည်း",
+    "meaningEn": "a bite",
+    "exampleJp": "①彼は寿司を一口で食べた。②彼女は納豆を一口食べて、二度と食べなかった。"
+  },
+  {
+    "no": 189,
+    "word": "かじる",
+    "meaning": "ကိုက်သည်",
+    "meaningEn": "bite",
+    "exampleJp": "りんごを一口かじってみたが、固くて食べられなかった。"
+  },
+  {
+    "no": 190,
+    "word": "ひとたび",
+    "meaning": "တစ်ကြိမ်၊ တစ်ခါ",
+    "meaningEn": "once",
+    "exampleJp": "この肉は、ひとたび食べたら、また食べたくなる味だ。"
+  },
+  {
+    "no": 191,
+    "word": "うまい",
+    "meaning": "အရသာကောင်းသော",
+    "meaningEn": "tasty/good",
+    "exampleJp": "①こんなにうまいラーメンは食べたことがない。②スピーチがうまい人が、うらやましい。"
+  },
+  {
+    "no": 192,
+    "word": "いける",
+    "meaning": "တော်သည်၊ လုပ်နိုင်သည်",
+    "meaningEn": "good at",
+    "exampleJp": "①彼女はお酒が、かなりいける。②彼はスポーツなら、何でもいける。"
+  },
+  {
+    "no": 193,
+    "word": "渋い",
+    "meaning": "ဖန်သော၊ တည်ငြိမ်သော",
+    "meaningEn": "bitter/refined",
+    "exampleJp": "①お茶は渋い方が好きだ。②まだ30代なのに、彼の趣味はとても渋い。"
+  },
+  {
+    "no": 194,
+    "word": "くどい",
+    "meaning": "အရသာပြင်းသော၊ ရှည်သော",
+    "meaningEn": "strong/repetitive",
+    "exampleJp": "①この料理はおいしいが、ちょっとくどい味だ。②また同じ話をしている。本当にくどい人だ。"
+  },
+  {
+    "no": 195,
+    "word": "ファミレス",
+    "meaning": "မိသားစုစားသောက်ဆိုင်",
+    "meaningEn": "casual restaurant (for families)",
+    "exampleJp": "昼ご飯はファミレスで食べた。"
+  },
+  {
+    "no": 196,
+    "word": "フルコース",
+    "meaning": "ဟင်းပွဲအစုံအလင်",
+    "meaningEn": "full-course meal",
+    "exampleJp": "彼にフランス料理のフルコースを、ごちそうしてもらった。"
+  },
+  {
+    "no": 197,
+    "word": "オーダーする",
+    "meaning": "အော်ဒါမှာသည်",
+    "meaningEn": "order",
+    "exampleJp": "オーダーをうかがって、よろしいでしょうか。"
+  },
+  {
+    "no": 198,
+    "word": "催促する",
+    "meaning": "သတိပေးနှိုးဆော်သည်",
+    "meaningEn": "reminder",
+    "exampleJp": "料理がなかなか来ないので、催促した。"
+  },
+  {
+    "no": 199,
+    "word": "会計する",
+    "meaning": "ငွေပေးချေသည်",
+    "meaningEn": "payment",
+    "exampleJp": "カードで会計を済ませた。"
+  },
+  {
+    "no": 200,
+    "word": "バイキング",
+    "meaning": "ကြိုက်နှစ်သက်ရာ ကြိုက်သလောက်စားခြင်း",
+    "meaningEn": "all-you-can-eat",
+    "exampleJp": "お昼はバイキングで、食べ過ぎてしまった。"
+  },
+  {
+    "no": 201,
+    "word": "トレイ",
+    "meaning": "ဗန်း",
+    "meaningEn": "tray",
+    "exampleJp": "ビュッフェでトレイの上に食べたいものを載せた。"
+  },
+  {
+    "no": 202,
+    "word": "器",
+    "meaning": "ထည့်စရာပန်းကန်ခွက်",
+    "meaningEn": "serving dish",
+    "exampleJp": "美しい器で食べる料理は本当においしい。"
+  },
+  {
+    "no": 203,
+    "word": "重ねる",
+    "meaning": "ထပ်ဆင့်သည်",
+    "meaningEn": "pile on top of something/repeat",
+    "exampleJp": "①回転寿司では、重ねた皿を数えて代金を払う。②わがままだった弟が、年を重ねて立派な人になった。"
+  },
+  {
+    "no": 204,
+    "word": "ずらりと",
+    "meaning": "အစီအရီ",
+    "meaningEn": "line up",
+    "exampleJp": "パーティーの会場にずらりとごちそうが並んだ。"
+  },
+  {
+    "no": 205,
+    "word": "主食",
+    "meaning": "အဓိကအစားအစာ",
+    "meaningEn": "main dish",
+    "exampleJp": "日本人の主食は米だ。"
+  },
+  {
+    "no": 206,
+    "word": "生",
+    "meaning": "အစိမ်း",
+    "meaningEn": "raw",
+    "exampleJp": "この魚は新鮮なので、生で食べられる。"
+  },
+  {
+    "no": 207,
+    "word": "なま物",
+    "meaning": "အသား၊ ငါးစိမ်း",
+    "meaningEn": "raw food",
+    "exampleJp": "夏はなま物が腐りやすいので、注意する。"
+  },
+  {
+    "no": 208,
+    "word": "特製",
+    "meaning": "အထူးပြုလုပ်ခြင်း",
+    "meaningEn": "special",
+    "exampleJp": "私の特製ケーキで彼の誕生日を祝う。"
+  },
+  {
+    "no": 209,
+    "word": "粗末な",
+    "meaning": "ချောမွေ့မှုမရှိသော၊ အရည်အသွေးနိမ့်/ညံ့သော",
+    "meaningEn": "miserable, shabby",
+    "exampleJp": "①最近、粗末な食生活が続いている。②親を粗末にしてはいけない。"
+  },
+  {
+    "no": 210,
+    "word": "購入する",
+    "meaning": "ဝယ်ယူသည်",
+    "meaningEn": "purchase",
+    "exampleJp": "重たい物はインターネットで購入する。"
+  },
+  {
+    "no": 211,
+    "word": "お買い得",
+    "meaning": "ဈေးတန်ခြင်း",
+    "meaningEn": "bargain",
+    "exampleJp": "スーパーのお買い得商品を毎日チェックしている。"
+  },
+  {
+    "no": 212,
+    "word": "手頃な",
+    "meaning": "လက်လှမ်းမီသော",
+    "meaningEn": "affordable",
+    "exampleJp": "あの店には、学生に手頃な値段の物がたくさんある。"
+  },
+  {
+    "no": 213,
+    "word": "値引き",
+    "meaning": "ဈေးလျှော့ခြင်း",
+    "meaningEn": "discount",
+    "exampleJp": "デパートの食品売り場は夜8時になると、値引きする。"
+  },
+  {
+    "no": 214,
+    "word": "おまけする",
+    "meaning": "အပိုပေးသည်",
+    "meaningEn": "extra",
+    "exampleJp": "①近くの八百屋で100円おまけしてくれた。②りんごを買ったら、みかんをおまけしてくれた。"
+  },
+  {
+    "no": 215,
+    "word": "返品する",
+    "meaning": "(ပစ္စည်း) ပြန်အမ်းသည်",
+    "meaningEn": "returns",
+    "exampleJp": "ネットの写真と違う商品が届いたので、返品した。"
+  },
+  {
+    "no": 216,
+    "word": "返金する",
+    "meaning": "ပိုက်ဆံပြန်အမ်းသည်",
+    "meaningEn": "repayment",
+    "exampleJp": "商品の代金は返金してもらえたが、手数料を取られた。"
+  },
+  {
+    "no": 217,
+    "word": "価格",
+    "meaning": "ဈေးနှုန်း",
+    "meaningEn": "price",
+    "exampleJp": "二つのスーパーが価格の競争をしている。"
+  },
+  {
+    "no": 218,
+    "word": "高価な",
+    "meaning": "ဈေးကြီးသော",
+    "meaningEn": "expensive",
+    "exampleJp": "ネットでは高価な物は買わないことにしている。"
+  },
+  {
+    "no": 219,
+    "word": "金額",
+    "meaning": "ငွေပမာဏ",
+    "meaningEn": "amount of money",
+    "exampleJp": "この店では買った金額によって、くじ引きができる。"
+  },
+  {
+    "no": 220,
+    "word": "価値",
+    "meaning": "တန်ဖိုး",
+    "meaningEn": "value",
+    "exampleJp": "この絵は20年後には価値が上がるだろう。"
+  },
+  {
+    "no": 221,
+    "word": "品質",
+    "meaning": "အရည်အသွေး",
+    "meaningEn": "quality",
+    "exampleJp": "品質のいい物を買うようにしている。"
+  },
+  {
+    "no": 222,
+    "word": "消費税",
+    "meaning": "စားသုံးခွန်",
+    "meaningEn": "consumption tax",
+    "exampleJp": "この価格には消費税が入っていますか。"
+  },
+  {
+    "no": 223,
+    "word": "オークション",
+    "meaning": "လေလံပွဲ",
+    "meaningEn": "auction",
+    "exampleJp": "ネットオークションでバッグを買ってみた。"
+  },
+  {
+    "no": 224,
+    "word": "名物",
+    "meaning": "နာမည်ကြီးပစ္စည်း၊ လူသိများသောထွက်ကုန်",
+    "meaningEn": "specialty",
+    "exampleJp": "最近は、地方の名物がネットで買える。"
+  },
+  {
+    "no": 225,
+    "word": "取り寄せる",
+    "meaning": "မှာယူသည်",
+    "meaningEn": "purchase by backorder",
+    "exampleJp": "一年に数回、北海道のお菓子を取り寄せている。"
+  },
+  {
+    "no": 226,
+    "word": "扱う",
+    "meaning": "ကိုင်တွယ်သည်",
+    "meaningEn": "handle/treat",
+    "exampleJp": "①あの店では食品は扱っていない。②子どもでも、一人の人間として扱うべきだ。"
+  },
+  {
+    "no": 227,
+    "word": "買い換える",
+    "meaning": "ဝယ်ယူလဲလှယ်သည်",
+    "meaningEn": "purchase a replacement",
+    "exampleJp": "そろそろ車を買い換えようと考えている。"
+  },
+  {
+    "no": 228,
+    "word": "売り出す",
+    "meaning": "ရောင်းထုတ်သည်",
+    "meaningEn": "sell",
+    "exampleJp": "A社から新しい車が売り出された。"
+  },
+  {
+    "no": 229,
+    "word": "チラシ",
+    "meaning": "ကြော်ငြာလက်ကမ်းစာစောင်",
+    "meaningEn": "flier",
+    "exampleJp": "デパートのチラシでバーゲンを知った。"
+  },
+  {
+    "no": 230,
+    "word": "切り取る",
+    "meaning": "ဖြတ်ယူသည်",
+    "meaningEn": "cut out",
+    "exampleJp": "支払いのときに、この券を切り取って出すと安くなる。"
+  },
+  {
+    "no": 231,
+    "word": "パックする",
+    "meaning": "မျက်နှာပေါင်းတင်သည်၊ အထုပ်",
+    "meaningEn": "pack/facial treatment",
+    "exampleJp": "①いちごを2パック買った。②お風呂の後、パックしてから寝る。"
+  },
+  {
+    "no": 232,
+    "word": "包装する",
+    "meaning": "ထုပ်ပိုးသည်",
+    "meaningEn": "wrapping",
+    "exampleJp": "家で使う物は包装を簡単にしてもらう。"
+  },
+  {
+    "no": 233,
+    "word": "試食する",
+    "meaning": "အရသာမြည်းသည်",
+    "meaningEn": "tasting",
+    "exampleJp": "デパートで試食してから、お菓子を買った。"
+  },
+  {
+    "no": 234,
+    "word": "試着する",
+    "meaning": "စမ်းဝတ်ကြည့်သည်",
+    "meaningEn": "trial fitting",
+    "exampleJp": "スカートは試着して買わないと心配だ。"
+  },
+  {
+    "no": 235,
+    "word": "わりあいに",
+    "meaning": "တော်တော်လေး",
+    "meaningEn": "kind of, sort of",
+    "exampleJp": "いい物がわりあい安く買えた。"
+  },
+  {
+    "no": 236,
+    "word": "ダブる",
+    "meaning": "နှစ်ကြိမ်၊ ထပ်နေသည်",
+    "meaningEn": "have two of the same thing",
+    "exampleJp": "同じ本をダブって買ってしまった。"
+  },
+  {
+    "no": 237,
+    "word": "よす",
+    "meaning": "ရပ်တန့်သည်",
+    "meaningEn": "quit",
+    "exampleJp": "無駄づかいはよしなさい。"
+  },
+  {
+    "no": 238,
+    "word": "わりと",
+    "meaning": "ထင်တာထက်",
+    "meaningEn": "quite",
+    "exampleJp": "あの店は広くないが、わりと商品が充実している。"
+  },
+  {
+    "no": 239,
+    "word": "実物",
+    "meaning": "မျက်မြင်ပစ္စည်း",
+    "meaningEn": "actual product",
+    "exampleJp": "届いた商品の実物が写真と全く違う。"
+  },
+  {
+    "no": 240,
+    "word": "粒",
+    "meaning": "အစေ့",
+    "meaningEn": "grain of, bead of, sand of",
+    "exampleJp": "粒が大きい真珠は値段が高い。"
+  },
+  {
+    "no": 241,
+    "word": "スペース",
+    "meaning": "နေရာလပ်",
+    "meaningEn": "space",
+    "exampleJp": "ここは障がい者が駐車するスペースです。"
+  },
+  {
+    "no": 242,
+    "word": "現在",
+    "meaning": "လက်ရှိအချိန်",
+    "meaningEn": "the present",
+    "exampleJp": "実家を出て、現在は一人暮らしです。"
+  },
+  {
+    "no": 243,
+    "word": "過去",
+    "meaning": "အတိတ်",
+    "meaningEn": "past",
+    "exampleJp": "過去は忘れて、未来に向かって進もう。"
+  },
+  {
+    "no": 244,
+    "word": "年月",
+    "meaning": "နှစ်တွေလတွေ",
+    "meaningEn": "years",
+    "exampleJp": "長い年月をかけて、この木はこんなに成長した。"
+  },
+  {
+    "no": 245,
+    "word": "月日",
+    "meaning": "လတွေရက်တွေ၊ နေ့ရက်",
+    "meaningEn": "days",
+    "exampleJp": "月日が経つのは本当に早いものだ。"
+  },
+  {
+    "no": 246,
+    "word": "日時",
+    "meaning": "နေ့ရက်တွေအချိန်တွေ",
+    "meaningEn": "time and date",
+    "exampleJp": "忘年会の日時はメールでお知らせします。"
+  },
+  {
+    "no": 247,
+    "word": "今日",
+    "meaning": "ဒီနေ့၊ ယနေ့",
+    "meaningEn": "today",
+    "exampleJp": "今日の世界には多くの問題がある。"
+  },
+  {
+    "no": 248,
+    "word": "年代",
+    "meaning": "ခေတ်၊ အသက်အရွယ်",
+    "meaningEn": "era/age",
+    "exampleJp": "①これは1980年代に流行したファッションだ。②彼女と私では年代が全く違う。"
+  },
+  {
+    "no": 249,
+    "word": "年間",
+    "meaning": "တစ်နှစ်ကြာ",
+    "meaningEn": "annual",
+    "exampleJp": "年間の訪日観光客が急に増えた。"
+  },
+  {
+    "no": 250,
+    "word": "年中",
+    "meaning": "တစ်နှစ်ပတ်လုံး",
+    "meaningEn": "all year round/all year",
+    "exampleJp": "この店は年中無休だ。（名）父は年中ゴルフばかりしている。（副）"
+  },
+  {
+    "no": 251,
+    "word": "本年",
+    "meaning": "ဒီနှစ်",
+    "meaningEn": "this year",
+    "exampleJp": "本年もよろしくお願いします。"
+  },
+  {
+    "no": 252,
+    "word": "日中",
+    "meaning": "နေ့ဘက်၊ နေ့အချိန်",
+    "meaningEn": "daytime",
+    "exampleJp": "日中は天気がよく、暖かかった。"
+  },
+  {
+    "no": 253,
+    "word": "夜間",
+    "meaning": "ညဘက်၊ ညအချိန်",
+    "meaningEn": "nighttime",
+    "exampleJp": "この辺りで夜間の一人歩きは危険だ。"
+  },
+  {
+    "no": 254,
+    "word": "ただ今",
+    "meaning": "အခု၊ အခုအချိန်",
+    "meaningEn": "now/currently",
+    "exampleJp": "田中はただ今席を外しております。（副）"
+  },
+  {
+    "no": 255,
+    "word": "先ほど",
+    "meaning": "အခုနက၊ စောစောက",
+    "meaningEn": "earlier",
+    "exampleJp": "先ほどアメリカ出張から戻りました。"
+  },
+  {
+    "no": 256,
+    "word": "近々",
+    "meaning": "မကြာမီ",
+    "meaningEn": "soon",
+    "exampleJp": "近々そちらにお邪魔したいと思います。"
+  },
+  {
+    "no": 257,
+    "word": "後日",
+    "meaning": "နောက်နေ့၊ နောက်ရက်",
+    "meaningEn": "later date",
+    "exampleJp": "詳しいことは後日決めましょう。"
+  },
+  {
+    "no": 258,
+    "word": "やがて",
+    "meaning": "သိပ်မကြာခင်",
+    "meaningEn": "before long",
+    "exampleJp": "今は小雨だが、やがて雨も風も強くなるだろう。"
+  },
+  {
+    "no": 259,
+    "word": "いずれ",
+    "meaning": "တစ်နေ့နေ့မှာ၊ တစ်ချိန်မှာဘယ်ဟာပဲဖြစ်ဖြစ်",
+    "meaningEn": "eventually, some day",
+    "exampleJp": "いずれ子ども達も自立して、家を出ていく。"
+  },
+  {
+    "no": 260,
+    "word": "今後",
+    "meaning": "နောင်တွင်",
+    "meaningEn": "hereafter/from now on",
+    "exampleJp": "今後の連絡は、新しいアドレスにお願いします。（名）"
+  },
+  {
+    "no": 261,
+    "word": "すでに",
+    "meaning": "စောစောက...ပြီးပြီ",
+    "meaningEn": "already",
+    "exampleJp": "日本に来たとき、すでに桜の季節は終わっていた。"
+  },
+  {
+    "no": 262,
+    "word": "あらかじめ",
+    "meaning": "ကြိုတင်",
+    "meaningEn": "in advance",
+    "exampleJp": "会議の予定をあらかじめ教えてください。"
+  },
+  {
+    "no": 263,
+    "word": "従来",
+    "meaning": "အရင်က~၊ ယခုထိ~",
+    "meaningEn": "past/up to now",
+    "exampleJp": "従来のやり方を、そろそろ変えた方がいい。（名）"
+  },
+  {
+    "no": 264,
+    "word": "あくる〜",
+    "meaning": "~နောက်",
+    "meaningEn": "next",
+    "exampleJp": "大雪が降った。あくる朝、外は真っ白だった。"
+  },
+  {
+    "no": 265,
+    "word": "一時",
+    "meaning": "တစ်ချိန်တုန်းက",
+    "meaningEn": "moment/momentarily",
+    "exampleJp": "事故で一時、電車が止まった。（副）"
+  },
+  {
+    "no": 266,
+    "word": "一生",
+    "meaning": "တစ်ဘဝလုံး၊ တစ်သက်လုံး၊ တစ်သက်တာ၊ ရာသက်ပန်",
+    "meaningEn": "all one's life/rest of my life",
+    "exampleJp": "一生のお願いです。私の話を聞いてください。（名）この感謝の気持ちは一生忘れません。（副）"
+  },
+  {
+    "no": 267,
+    "word": "永遠に",
+    "meaning": "ထာဝရ",
+    "meaningEn": "forever, eternally",
+    "exampleJp": "この愛は永遠に続く。"
+  }
+]

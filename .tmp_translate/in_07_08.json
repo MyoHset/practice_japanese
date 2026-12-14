@@ -1,0 +1,1892 @@
+[
+  {
+    "no": 778,
+    "word": "競技",
+    "meaning": "ပြိုင်ပွဲ၊ ယှဉ်ပြိုင်ခြင်း",
+    "meaningEn": "competition, event",
+    "exampleJp": "オリンピックの新しい競技が決まった。"
+  },
+  {
+    "no": 779,
+    "word": "競う",
+    "meaning": "ပြိုင်ဆိုင်သည်",
+    "meaningEn": "compete",
+    "exampleJp": "8チームが優勝を競って戦っている。"
+  },
+  {
+    "no": 780,
+    "word": "戦う",
+    "meaning": "တိုက်ခိုက်သည်",
+    "meaningEn": "fight",
+    "exampleJp": "次の試合で人気チーム同士が戦う。"
+  },
+  {
+    "no": 781,
+    "word": "勝負",
+    "meaning": "အနိုင်အရှုံးပြိုင်ခြင်း",
+    "meaningEn": "contest, game",
+    "exampleJp": "ライバルの選手と勝負して、負けた。"
+  },
+  {
+    "no": 782,
+    "word": "勝敗",
+    "meaning": "အနိုင်အရှုံး",
+    "meaningEn": "victory or defeat",
+    "exampleJp": "この試合は、なかなか勝敗が決まらない。"
+  },
+  {
+    "no": 783,
+    "word": "勝利",
+    "meaning": "အောင်ပွဲ",
+    "meaningEn": "win",
+    "exampleJp": "ついに、我々のチームが大きな試合で勝利した。"
+  },
+  {
+    "no": 784,
+    "word": "破る",
+    "meaning": "အနိုင်ယူသည်၊ ဆုတ်ဖြဲသည်",
+    "meaningEn": "defeat",
+    "exampleJp": "ずっと優勝を逃していた選手が、とうとうライバルを破った。"
+  },
+  {
+    "no": 785,
+    "word": "やっつける",
+    "meaning": "ချေမှုန်းသည်၊ ဖျက်ဆီးသည်",
+    "meaningEn": "beat",
+    "exampleJp": "今日こそ敵をやっつけよう。"
+  },
+  {
+    "no": 786,
+    "word": "敗れる",
+    "meaning": "ရှုံးသည်",
+    "meaningEn": "defeated",
+    "exampleJp": "逆転でライバルに敗れてしまった。"
+  },
+  {
+    "no": 787,
+    "word": "攻める",
+    "meaning": "တိုက်ခိုက်သည်",
+    "meaningEn": "attack",
+    "exampleJp": "優勝候補の選手が、積極的に相手を攻めている。"
+  },
+  {
+    "no": 788,
+    "word": "逆転",
+    "meaning": "ဆန့်ကျင်ဘက်အနေအထားဖြစ်ခြင်း၊ နောက်မှလိုက်၍အနိုင်ရခြင်း",
+    "meaningEn": "come-from-behind victory, comeback victory",
+    "exampleJp": "試合の最後に逆転した。"
+  },
+  {
+    "no": 789,
+    "word": "開会",
+    "meaning": "(အစည်းအဝေး၊ အခမ်းအနား) ဖွင့်ခြင်း၊ ဖွင့်သည်",
+    "meaningEn": "start",
+    "exampleJp": "10時から開会式が行われる。"
+  },
+  {
+    "no": 790,
+    "word": "中断",
+    "meaning": "ခဏရပ်စဲခြင်း၊ ခဏပြတ်တောက်ခြင်း",
+    "meaningEn": "interruption, suspension",
+    "exampleJp": "大雨で試合が中断された。"
+  },
+  {
+    "no": 791,
+    "word": "延長",
+    "meaning": "အချိန်တိုးခြင်း၊ ရက်တိုးခြင်း",
+    "meaningEn": "extension",
+    "exampleJp": "同点で試合は延長になった。"
+  },
+  {
+    "no": 792,
+    "word": "勇ましい",
+    "meaning": "ရဲရင့်သော",
+    "meaningEn": "mighty",
+    "exampleJp": "選手達の勇ましい声で、試合が始まった。"
+  },
+  {
+    "no": 793,
+    "word": "勢い",
+    "meaning": "အရှိန်၊ အင်အား",
+    "meaningEn": "force, energy/force",
+    "exampleJp": "①このチームは勢いがあるので、勝つだろう。\n②この火事は火の勢いが強くて、消すことができない。"
+  },
+  {
+    "no": 794,
+    "word": "さすがに",
+    "meaning": "မျှော်လင့်သည့်အတိုင်း",
+    "meaningEn": "as one would expect",
+    "exampleJp": "去年の優勝チームはさすがに強い。"
+  },
+  {
+    "no": 795,
+    "word": "観客",
+    "meaning": "ပွဲကြည့်ပရိသတ်၊ ပရိသတ်",
+    "meaningEn": "audience",
+    "exampleJp": "競技場に多くの観客が集まった。"
+  },
+  {
+    "no": 796,
+    "word": "敵",
+    "meaning": "ရန်သူ၊ ပြိုင်ဘက်",
+    "meaningEn": "opponent",
+    "exampleJp": "試合前に敵と味方に分かれて練習する。"
+  },
+  {
+    "no": 797,
+    "word": "グラウンド",
+    "meaning": "အားကစားကွင်း၊ ကွင်းပြင်",
+    "meaningEn": "ground",
+    "exampleJp": "グラウンドに観客の声が響いた。"
+  },
+  {
+    "no": 798,
+    "word": "順位",
+    "meaning": "အဆင့်",
+    "meaningEn": "ranking",
+    "exampleJp": "去年より上の順位を目指したい。"
+  },
+  {
+    "no": 799,
+    "word": "トレーナー",
+    "meaning": "① နည်းပြ ② အားကစားအင်္ကျီ",
+    "meaningEn": "trainer/sweat shirt",
+    "exampleJp": "①あの選手のトレーナーは厳しいらしい。\n②このトレーナーは動きやすくて便利だ。"
+  },
+  {
+    "no": 800,
+    "word": "指導",
+    "meaning": "ခေါင်းဆောင်မှု၊ လမ်းညွှန်မှု",
+    "meaningEn": "instruction",
+    "exampleJp": "有名な選手に指導を受ける。"
+  },
+  {
+    "no": 801,
+    "word": "取り入れる",
+    "meaning": "လက်ခံကျင့်သုံးသည်",
+    "meaningEn": "take in",
+    "exampleJp": "今年から新しいトレーニング法を取り入れている。"
+  },
+  {
+    "no": 802,
+    "word": "ハードな",
+    "meaning": "ပြင်းထန်သော",
+    "meaningEn": "hard",
+    "exampleJp": "優勝するために毎日ハードな練習をこなす。"
+  },
+  {
+    "no": 803,
+    "word": "通用する",
+    "meaning": "အသုံးဝင်ခြင်း၊ လက်ခံအသိအမှတ်ပြုခံရသည်",
+    "meaningEn": "be valid, be accepted",
+    "exampleJp": "彼は世界に通用する選手になるはずだ。"
+  },
+  {
+    "no": 804,
+    "word": "技",
+    "meaning": "စွမ်းရည်၊ ကျင်လည်မှု",
+    "meaningEn": "trick, technique",
+    "exampleJp": "彼女の技は誰もまねできない。"
+  },
+  {
+    "no": 805,
+    "word": "今に",
+    "meaning": "မကြာမီအတွင်း",
+    "meaningEn": "before long",
+    "exampleJp": "彼は今にきっと一流の選手になる。"
+  },
+  {
+    "no": 806,
+    "word": "格好",
+    "meaning": "ပုံပန်းသဏ္ဌာန်၊ စတိုင်",
+    "meaningEn": "form, appearance",
+    "exampleJp": "そんな格好で外出するのは、やめなさい。"
+  },
+  {
+    "no": 807,
+    "word": "持ち物",
+    "meaning": "ပိုင်ဆိုင်သည့်ပစ္စည်း",
+    "meaningEn": "belongings",
+    "exampleJp": "この女優の持ち物は全て有名ブランド品だ。"
+  },
+  {
+    "no": 808,
+    "word": "身につける",
+    "meaning": "① ဝတ်ထားသည် ② ဆည်းပူးသည်၊ ကျင့်ယူသည်",
+    "meaningEn": "wear something/acquire skills",
+    "exampleJp": "①先生が身につけているものはセンスがいい。\n②日本語を勉強して、会話力を身につけたい。"
+  },
+  {
+    "no": 809,
+    "word": "センス",
+    "meaning": "အာရုံခံစားခြင်း",
+    "meaningEn": "taste",
+    "exampleJp": "彼女はセンスがよく、とても個性的だ。"
+  },
+  {
+    "no": 810,
+    "word": "ダサい",
+    "meaning": "ခေတ်မမီသော၊ ပုံမလာသော",
+    "meaningEn": "uncool, unfashionable",
+    "exampleJp": "弟はセンスが悪く、服装がダサい。"
+  },
+  {
+    "no": 811,
+    "word": "いまひとつ",
+    "meaning": "မပြည့်စုံသေး၊ အနည်းငယ်လိုသေးသည်",
+    "meaningEn": "not quite",
+    "exampleJp": "この帽子は私にはいまひとつ似合わない。"
+  },
+  {
+    "no": 812,
+    "word": "スタイル",
+    "meaning": "① ကိုယ်ခန္ဓာအချိုးအစား ② စတိုင်",
+    "meaningEn": "figure/style",
+    "exampleJp": "①彼女はモデルみたいにスタイルがいい。\n②これが私のライフスタイルだ。"
+  },
+  {
+    "no": 813,
+    "word": "足元",
+    "meaning": "ခြေရင်း၊ ခြေထောက်ပိုင်း",
+    "meaningEn": "footing",
+    "exampleJp": "彼は足元のおしゃれにも、こだわっている。"
+  },
+  {
+    "no": 814,
+    "word": "ウエスト",
+    "meaning": "ခါး",
+    "meaningEn": "waist",
+    "exampleJp": "このスカートはウエストがきつい。"
+  },
+  {
+    "no": 815,
+    "word": "見た目",
+    "meaning": "ရုပ်အသွင်၊ ပုံပန်း",
+    "meaningEn": "looks",
+    "exampleJp": "妹は見た目は派手だが、性格は地味だ。"
+  },
+  {
+    "no": 816,
+    "word": "人目",
+    "meaning": "လူတွေရဲ့အကြည့်",
+    "meaningEn": "public eye",
+    "exampleJp": "彼女の服装は街の中でも人目を引く。"
+  },
+  {
+    "no": 817,
+    "word": "色彩",
+    "meaning": "အရောင်အဆင်း",
+    "meaningEn": "coloring",
+    "exampleJp": "この服は色彩は豊かだが、派手ではない。"
+  },
+  {
+    "no": 818,
+    "word": "華やかな",
+    "meaning": "ခမ်းနားသော၊ တောက်ပလှပသော",
+    "meaningEn": "colorful",
+    "exampleJp": "妹は華やかな色が似合う。"
+  },
+  {
+    "no": 819,
+    "word": "鮮やかな",
+    "meaning": "ပေါ်လွင်သော၊ ထင်ရှားသော၊ ပီပြင်သော",
+    "meaningEn": "bright",
+    "exampleJp": "鮮やかなピンクのシャツが欲しい。"
+  },
+  {
+    "no": 820,
+    "word": "統一",
+    "meaning": "စည်းလုံးခြင်း၊ တညီတညွတ်တည်းဖြစ်ခြင်း",
+    "meaningEn": "unified",
+    "exampleJp": "上着とバッグの色を統一する。"
+  },
+  {
+    "no": 821,
+    "word": "フリーサイズ",
+    "meaning": "ဖရီးဆိုက် (လူတိုင်းနှင့်တော်သော အရွယ်အစား)",
+    "meaningEn": "one-size-fits-all",
+    "exampleJp": "このTシャツはフリーサイズだ。"
+  },
+  {
+    "no": 822,
+    "word": "ぶかぶか",
+    "meaning": "တင်းကျပ်ခြင်းမရှိသော၊ ချောင်သော၊ ကြီးလွန်းနေပုံ",
+    "meaningEn": "loose/too large",
+    "exampleJp": "この服はデザインは好みだが、ぶかぶかだ。（ナ形）"
+  },
+  {
+    "no": 823,
+    "word": "生地",
+    "meaning": "အထည်အလိပ်",
+    "meaningEn": "material",
+    "exampleJp": "社長のスーツの生地は上等だ。"
+  },
+  {
+    "no": 824,
+    "word": "綿",
+    "meaning": "ချည်ထည်",
+    "meaningEn": "cotton",
+    "exampleJp": "綿の服は着心地が、とてもいい。"
+  },
+  {
+    "no": 825,
+    "word": "オーダーメイド",
+    "meaning": "အော်ဒါမှာချုပ်ခြင်း၊ စိတ်ကြိုက်မှာယူချုပ်လုပ်ခြင်း",
+    "meaningEn": "made-to-order",
+    "exampleJp": "オーダーメイドでスーツを作った。"
+  },
+  {
+    "no": 826,
+    "word": "サングラス",
+    "meaning": "နေကာမျက်မှန်",
+    "meaningEn": "sunglasses",
+    "exampleJp": "夏はサングラスが欠かせない。"
+  },
+  {
+    "no": 827,
+    "word": "（ボタンが）取れる",
+    "meaning": "ကြယ်သီးပြုတ်ထွက်သည်၊ ကျွတ်သွားသည်",
+    "meaningEn": "(button) come off",
+    "exampleJp": "このシャツはボタンが取れやすい。"
+  },
+  {
+    "no": 828,
+    "word": "浴衣",
+    "meaning": "ယူကာတာ (နွေရာသီဝတ် ဂျပန်ရိုးရာဝတ်စုံ)",
+    "meaningEn": "yukata; informal cotton kimono",
+    "exampleJp": "新しい浴衣を着て、花火大会に行きたい。"
+  },
+  {
+    "no": 829,
+    "word": "イベント",
+    "meaning": "ပွဲ၊ အခမ်းအနား",
+    "meaningEn": "event",
+    "exampleJp": "週末のイベントが楽しみだ。"
+  },
+  {
+    "no": 830,
+    "word": "アイドル",
+    "meaning": "အိုင်ဒေါလ်၊ အားကျနှစ်သက်ရသော အနုပညာရှင်",
+    "meaningEn": "idol",
+    "exampleJp": "大好きなアイドルのコンサートには必ず行く。"
+  },
+  {
+    "no": 831,
+    "word": "ステージ",
+    "meaning": "စင်မြင့်၊ ဇာတ်စင်",
+    "meaningEn": "stage",
+    "exampleJp": "アイドルがステージに現れた。"
+  },
+  {
+    "no": 832,
+    "word": "興奮",
+    "meaning": "သွေးဆူခြင်း၊ စိတ်လှုပ်ရှားခြင်း",
+    "meaningEn": "excitement",
+    "exampleJp": "会場の空気にファン達は興奮した。"
+  },
+  {
+    "no": 833,
+    "word": "続々と",
+    "meaning": "ဆက်ခါဆက်ခါ၊ ဆက်တိုက်",
+    "meaningEn": "one after another",
+    "exampleJp": "会場に続々と人が集まった。"
+  },
+  {
+    "no": 834,
+    "word": "演劇",
+    "meaning": "ပြဇာတ်",
+    "meaningEn": "play",
+    "exampleJp": "父は演劇を見に行くのが趣味だ。"
+  },
+  {
+    "no": 835,
+    "word": "劇場",
+    "meaning": "ပြဇာတ်ရုံ",
+    "meaningEn": "theater",
+    "exampleJp": "今度の日曜に、劇場に芝居を見に行く。"
+  },
+  {
+    "no": 836,
+    "word": "役者",
+    "meaning": "သရုပ်ဆောင်၊ ဇာတ်ဆောင် (အဓိကဇာတ်ဆောင်)",
+    "meaningEn": "actor",
+    "exampleJp": "好きな役者が出る演劇を見に行った。"
+  },
+  {
+    "no": 837,
+    "word": "主役",
+    "meaning": "အဓိကဇာတ်ဆောင်",
+    "meaningEn": "main role",
+    "exampleJp": "主役は今一番人気がある女優だ。"
+  },
+  {
+    "no": 838,
+    "word": "セリフ",
+    "meaning": "① ပြဇာတ်၊ ရုပ်ရှင်များတွင် သုံးသောစကား ② ပြောဆိုသည့်စကား",
+    "meaningEn": "line/words",
+    "exampleJp": "①役者はセリフを覚えるのも仕事だ。\n②親に、よくそんなセリフが言えるわね。"
+  },
+  {
+    "no": 839,
+    "word": "演技",
+    "meaning": "သရုပ်ဆောင်မှု၊ ဟန်ဆောင်မှု",
+    "meaningEn": "acting/act",
+    "exampleJp": "①あの俳優はかっこいいが、演技は下手だ。\n②彼女が泣いたのは、きっと演技だ。"
+  },
+  {
+    "no": 840,
+    "word": "オーケストラ",
+    "meaning": "တေးသံစုံတူရိယာအဖွဲ့",
+    "meaningEn": "orchestra",
+    "exampleJp": "月に1回はオーケストラを聴きに行く。"
+  },
+  {
+    "no": 841,
+    "word": "リズム",
+    "meaning": "သံစဉ်၊ အသံညီစည်းချက်၊ စည်းချက်ဝါးချက်ကျခြင်း",
+    "meaningEn": "rhythm",
+    "exampleJp": "リズムに合わせて、みんなで踊る。"
+  },
+  {
+    "no": 842,
+    "word": "鑑賞する",
+    "meaning": "ကြည့်ရှုခံစားခြင်း၊ ခံစားသည်",
+    "meaningEn": "observe, watch",
+    "exampleJp": "家で映画を鑑賞する。"
+  },
+  {
+    "no": 843,
+    "word": "芸術家",
+    "meaning": "အနုပညာရှင်",
+    "meaningEn": "artist",
+    "exampleJp": "これは有名な芸術家の物語だ。"
+  },
+  {
+    "no": 844,
+    "word": "監督",
+    "meaning": "ဒါရိုက်တာ",
+    "meaningEn": "director",
+    "exampleJp": "この監督の映画は全て見ている。"
+  },
+  {
+    "no": 845,
+    "word": "あらすじ",
+    "meaning": "ဇာတ်လမ်းအကျဉ်း",
+    "meaningEn": "synopsis",
+    "exampleJp": "ネットであらすじを見てから、映画を見に行く。"
+  },
+  {
+    "no": 846,
+    "word": "ありふれた〜",
+    "meaning": "သာမညဖြစ်သော",
+    "meaningEn": "commonplace",
+    "exampleJp": "どこかで聞いたようなありふれた話は、つまらない。"
+  },
+  {
+    "no": 847,
+    "word": "ばかばかしい",
+    "meaning": "တန်ဖိုးမရှိသော၊ အဓိပ္ပာယ်မရှိသော",
+    "meaningEn": "silly",
+    "exampleJp": "あの映画はばかばかしいストーリーだが、面白かった。"
+  },
+  {
+    "no": 848,
+    "word": "退屈",
+    "meaning": "ပျင်းစရာကောင်းသော",
+    "meaningEn": "boring",
+    "exampleJp": "昨日の映画は退屈で、途中で寝てしまった。（ナ形）"
+  },
+  {
+    "no": 849,
+    "word": "人物",
+    "meaning": "လူပုဂ္ဂိုလ်၊ ဇာတ်ကောင်",
+    "meaningEn": "character",
+    "exampleJp": "このドラマに登場する人物は、みんなユニークだ。"
+  },
+  {
+    "no": 850,
+    "word": "場面",
+    "meaning": "① ပြကွင်း၊ ပြကွက် ② အခြေအနေ",
+    "meaningEn": "scene/scene, situation",
+    "exampleJp": "①主役が死ぬ場面で大声で泣いてしまった。\n②ビジネスの場面では敬語を話すべきだ。"
+  },
+  {
+    "no": 851,
+    "word": "展開",
+    "meaning": "ကျယ်ပြန့်ခြင်း၊ ဖြန့်ထုတ်ခြင်း၊ ဖြစ်ပေါ်တိုးတက်မှု",
+    "meaningEn": "development",
+    "exampleJp": "このゲームは予想できない展開で、面白かった。"
+  },
+  {
+    "no": 852,
+    "word": "テンポ",
+    "meaning": "① အရှိန်အဟုန် ② သီချင်းအနှေးအမြန်ညှိခြင်း",
+    "meaningEn": "tempo/tempo",
+    "exampleJp": "①この話はテンポが速くて、あっという間に終わった。\n②テンポの速い音楽の方が好きだ。"
+  },
+  {
+    "no": 853,
+    "word": "評判",
+    "meaning": "ဂုဏ်သတင်း၊ ဝေဖန်သုံးသပ်ချက်",
+    "meaningEn": "review",
+    "exampleJp": "彼の映画は評判がいいが、私は好きではない。"
+  },
+  {
+    "no": 854,
+    "word": "評価",
+    "meaning": "တန်ဖိုးဖြတ်ခြင်း",
+    "meaningEn": "evaluation",
+    "exampleJp": "この監督の映画は海外で評価が高い。"
+  },
+  {
+    "no": 855,
+    "word": "感想",
+    "meaning": "ခံစားချက်၊ ထင်မြင်ချက်",
+    "meaningEn": "impression, opinion",
+    "exampleJp": "あの映画見たの？感想聞かせて。"
+  },
+  {
+    "no": 856,
+    "word": "賞",
+    "meaning": "ဆု",
+    "meaningEn": "award",
+    "exampleJp": "人気映画の最新作が映画祭で賞をもらった。"
+  },
+  {
+    "no": 857,
+    "word": "書物",
+    "meaning": "စာအုပ်",
+    "meaningEn": "book",
+    "exampleJp": "子どもの頃から書物に親しむことは大切だ。"
+  },
+  {
+    "no": 858,
+    "word": "絵本",
+    "meaning": "ပန်းချီစာအုပ်၊ ရုပ်ပြစာအုပ်",
+    "meaningEn": "picture book",
+    "exampleJp": "絵本は子どもだけじゃなく、大人にも人気だ。"
+  },
+  {
+    "no": 859,
+    "word": "作品",
+    "meaning": "လက်ရာပစ္စည်း၊ စာပေလက်ရာ",
+    "meaningEn": "work",
+    "exampleJp": "この小説家の作品は世界中で読まれている。"
+  },
+  {
+    "no": 860,
+    "word": "著者",
+    "meaning": "ကလောင်ရှင်၊ စာအုပ်ရေးသူ",
+    "meaningEn": "author",
+    "exampleJp": "本屋で著者のサイン会が開かれている。"
+  },
+  {
+    "no": 861,
+    "word": "書き手",
+    "meaning": "စာရေးသူ",
+    "meaningEn": "writer",
+    "exampleJp": "この小説の書き手の気持ちが、わからない。"
+  },
+  {
+    "no": 862,
+    "word": "ペンネーム",
+    "meaning": "ကလောင်နာမည်",
+    "meaningEn": "pen name",
+    "exampleJp": "この著者のペンネームはユニークだ。"
+  },
+  {
+    "no": 863,
+    "word": "主人公",
+    "meaning": "အဓိကဇာတ်ဆောင်",
+    "meaningEn": "protagonist",
+    "exampleJp": "この物語の主人公は不思議な人物だ。"
+  },
+  {
+    "no": 864,
+    "word": "ロマン",
+    "meaning": "ကြည်နူးဖွယ်အချစ်ဇာတ်လမ်း၊ စိတ်ကူးယဉ်ဆန်မှု",
+    "meaningEn": "romance",
+    "exampleJp": "彼が書くストーリーにはロマンがある。"
+  },
+  {
+    "no": 865,
+    "word": "伝記",
+    "meaning": "အတ္ထုပ္ပတ္တိ",
+    "meaningEn": "biography",
+    "exampleJp": "偉い人の伝記から生き方を学ぶ。"
+  },
+  {
+    "no": 866,
+    "word": "人生",
+    "meaning": "လူ့ဘဝ",
+    "meaningEn": "life",
+    "exampleJp": "ある野球選手の人生が本になった。"
+  },
+  {
+    "no": 867,
+    "word": "神話",
+    "meaning": "ဒဏ္ဍာရီပုံပြင်",
+    "meaningEn": "myth",
+    "exampleJp": "この本を読んでから、神話の世界に夢中だ。"
+  },
+  {
+    "no": 868,
+    "word": "中世",
+    "meaning": "အလယ်ခေတ် (အေဒီ ၁၁၀၀ မှ ၁၄၀၀ ခန့်)",
+    "meaningEn": "Medieval Ages",
+    "exampleJp": "彼女の本を読んで、中世に興味を持つようになった。"
+  },
+  {
+    "no": 869,
+    "word": "文明",
+    "meaning": "ယဉ်ကျေးမှု၊ ယဉ်ကျေးအောင်ဆောင်ရွက်ခြင်း",
+    "meaningEn": "civilization",
+    "exampleJp": "これは世界の文明に関する本だ。"
+  },
+  {
+    "no": 870,
+    "word": "忠実な",
+    "meaning": "လိုက်နာဆောင်ရွက်သော၊ နာခံသော၊ သစ္စာရှိသော",
+    "meaningEn": "faithful",
+    "exampleJp": "①この話は歴史に忠実に書かれている。\n②犬は主人に忠実だ。"
+  },
+  {
+    "no": 871,
+    "word": "奇妙な",
+    "meaning": "ဆန်းကြယ်သော၊ ထူးဆန်းသော",
+    "meaningEn": "strange",
+    "exampleJp": "このまんがのストーリーは奇妙だ。"
+  },
+  {
+    "no": 872,
+    "word": "背景",
+    "meaning": "နောက်ခံ",
+    "meaningEn": "background/background",
+    "exampleJp": "①この記事から事件の背景がわかる。\n②滝を背景に写真を撮った。"
+  },
+  {
+    "no": 873,
+    "word": "実際",
+    "meaning": "အမှန်တကယ်၊ လက်တွေ့",
+    "meaningEn": "actuality",
+    "exampleJp": "この小説の話は実際に起こったことだ。"
+  },
+  {
+    "no": 874,
+    "word": "文句",
+    "meaning": "① စာသားအသုံးအနှုန်း၊ စကားလုံး ② မကျေနပ်မှု၊ ညည်းညူပြောဆိုခြင်း",
+    "meaningEn": "expression/complaint",
+    "exampleJp": "①文句の一つひとつに作家の個性が出ている。\n②文句ばかり言っていないで、行動しなさい。"
+  },
+  {
+    "no": 875,
+    "word": "果たして",
+    "meaning": "① တကယ်တမ်း ② ထင်တဲ့အတိုင်း",
+    "meaningEn": "really/sure enough",
+    "exampleJp": "①主人公は果たしてどうなるのだろうか。\n②果たして、天気予報通りに台風が来た。"
+  },
+  {
+    "no": 876,
+    "word": "発想",
+    "meaning": "အကြံရခြင်း၊ အကြံဉာဏ်ထွက်ခြင်း",
+    "meaningEn": "idea",
+    "exampleJp": "こんな発想ができるなんて、彼は天才だ。"
+  },
+  {
+    "no": 877,
+    "word": "由来",
+    "meaning": "အဓိပ္ပာယ်ဆင်းသက်လာပုံ၊ မူလဇာစ်မြစ်",
+    "meaningEn": "origin",
+    "exampleJp": "地名の由来について知りたいなら、この辞典がいい。"
+  },
+  {
+    "no": 878,
+    "word": "空想",
+    "meaning": "စိတ်ကူးယဉ်ခြင်း",
+    "meaningEn": "imagination",
+    "exampleJp": "これは空想の世界の物語だ。"
+  },
+  {
+    "no": 879,
+    "word": "連想",
+    "meaning": "ဆက်စပ်တွေးခေါ်ခြင်း",
+    "meaningEn": "association",
+    "exampleJp": "この話は10年前の事件を連想させる。"
+  },
+  {
+    "no": 880,
+    "word": "解釈",
+    "meaning": "အဓိပ္ပာယ်ကောက်ယူခြင်း",
+    "meaningEn": "interpretation",
+    "exampleJp": "本の解釈は一つではない。読む人が決めればいい。"
+  },
+  {
+    "no": 881,
+    "word": "発行する",
+    "meaning": "ထုတ်ဝေသည်",
+    "meaningEn": "publish",
+    "exampleJp": "新作が発行されて、100万部も売れている。"
+  },
+  {
+    "no": 882,
+    "word": "生み出す",
+    "meaning": "ဖန်တီးသည်",
+    "meaningEn": "create",
+    "exampleJp": "彼はデビュー以来、多くの名作を生み出している。"
+  },
+  {
+    "no": 883,
+    "word": "読書家",
+    "meaning": "စာဖတ်ဝါသနာပါသူ၊ စာဖတ်သူ",
+    "meaningEn": "avid reader",
+    "exampleJp": "読書家の父の影響で、私もよく本を読む。"
+  },
+  {
+    "no": 884,
+    "word": "習い事",
+    "meaning": "သင်ခန်းစာများ၊ ပြင်ပသင်တန်းများ",
+    "meaningEn": "lessons, learning something",
+    "exampleJp": "子どもの頃、ピアノなどの習い事をしていた。"
+  },
+  {
+    "no": 885,
+    "word": "こだわる",
+    "meaning": "စွဲမြဲသည်၊ အစွဲရှိသည်၊ ဂရုတစိုက်ရွေးချယ်သည်",
+    "meaningEn": "be particular/be bothered",
+    "exampleJp": "①母は外出するとき、靴にこだわる。\n②そんなことに、いつまでこだわっているの？"
+  },
+  {
+    "no": 886,
+    "word": "こだわり",
+    "meaning": "လိုလားမှု၊ စိတ်ဝင်စားမှု၊ ကိုယ်ပိုင်အကြိုက်",
+    "meaningEn": "preference, obsessiveness",
+    "exampleJp": "彼はコーヒーの入れ方にこだわりがある。"
+  },
+  {
+    "no": 887,
+    "word": "凝る",
+    "meaning": "အာရုံစိုက်သည်၊ အသေးစိတ်စေ့စပ်သည်၊ စွဲလမ်းနှစ်ခြိုက်သည်",
+    "meaningEn": "be wrapped up in, be passionate about",
+    "exampleJp": "最近、父は釣りに凝っている。"
+  },
+  {
+    "no": 888,
+    "word": "熱中",
+    "meaning": "အာရုံစိုက်ခြင်း၊ စိတ်နှစ်မြှုပ်ခြင်း",
+    "meaningEn": "absorption",
+    "exampleJp": "弟はオンラインゲームに熱中している。"
+  },
+  {
+    "no": 889,
+    "word": "コレクション",
+    "meaning": "စုဆောင်းခြင်း",
+    "meaningEn": "collection",
+    "exampleJp": "海外の絵をコレクションしている。"
+  },
+  {
+    "no": 890,
+    "word": "多彩な",
+    "meaning": "စုံလင်သော၊ အမျိုးမျိုးအဖုံဖုံဖြစ်သော",
+    "meaningEn": "varying",
+    "exampleJp": "先生は多彩な趣味を持っている。"
+  },
+  {
+    "no": 891,
+    "word": "素人",
+    "meaning": "အပျော်တမ်း၊ မကျွမ်းကျင်သေးသူ",
+    "meaningEn": "novice",
+    "exampleJp": "写真を始めたが、まだまだ素人だ。"
+  },
+  {
+    "no": 892,
+    "word": "初心者",
+    "meaning": "သင်ခါစသူ၊ အတွေ့အကြုံနည်းသောသူ",
+    "meaningEn": "beginner",
+    "exampleJp": "この教室は茶道の初心者でも、ていねいに教える。"
+  },
+  {
+    "no": 893,
+    "word": "本格的な",
+    "meaning": "ပင်ကိုယ်စနစ်ဖြစ်သော၊ စနစ်တကျအလေးအနက်ဖြစ်သော",
+    "meaningEn": "serious",
+    "exampleJp": "本格的に絵を習うことにした。"
+  },
+  {
+    "no": 894,
+    "word": "名人",
+    "meaning": "ကျွမ်းကျင်သူ၊ ပညာရှင်",
+    "meaningEn": "master",
+    "exampleJp": "父は自分のことを「釣りの名人」と呼んでいる。"
+  },
+  {
+    "no": 895,
+    "word": "共通",
+    "meaning": "တူညီမှု၊ တူညီခြင်း",
+    "meaningEn": "common",
+    "exampleJp": "彼との共通の趣味はクラシック音楽だ。"
+  },
+  {
+    "no": 896,
+    "word": "ブーム",
+    "meaning": "ခေတ်စားခြင်း",
+    "meaningEn": "fad",
+    "exampleJp": "ジョギングがブームになって、何年も経つ。"
+  },
+  {
+    "no": 897,
+    "word": "アウトドア",
+    "meaning": "အိမ်ပြင်ပလှုပ်ရှားမှု၊ ပြင်ပ",
+    "meaningEn": "outdoor",
+    "exampleJp": "週末はいつも、アウトドアを楽しんでいる。"
+  },
+  {
+    "no": 898,
+    "word": "編み物",
+    "meaning": "သိုးမွေးထိုးသည့်ပစ္စည်း၊ သိုးမွေးထည်",
+    "meaningEn": "knitting",
+    "exampleJp": "母から編み物を教わっている。"
+  },
+  {
+    "no": 899,
+    "word": "手品",
+    "meaning": "မျက်လှည့်",
+    "meaningEn": "magic",
+    "exampleJp": "宴会で趣味の手品を見てもらった。"
+  },
+  {
+    "no": 900,
+    "word": "占い",
+    "meaning": "ဗေဒင်",
+    "meaningEn": "fortune-telling",
+    "exampleJp": "占いが好きで、本を買って勉強している。"
+  },
+  {
+    "no": 901,
+    "word": "手話",
+    "meaning": "ခြေဟန်လက်ဟန်ပြဆက်သွယ်မှု၊ လက်ဟန်ပြဘာသာစကား",
+    "meaningEn": "sign language",
+    "exampleJp": "先月から手話の教室に通い始めた。"
+  },
+  {
+    "no": 902,
+    "word": "伝統",
+    "meaning": "ထုံးတမ်းစဉ်လာ၊ ရိုးရာ",
+    "meaningEn": "tradition",
+    "exampleJp": "留学をきっかけに、日本の伝統に興味を持った。"
+  },
+  {
+    "no": 903,
+    "word": "作法",
+    "meaning": "လုပ်နည်းလုပ်ဟန်၊ ကျင့်ဝတ်ထုံးစံ",
+    "meaningEn": "manners",
+    "exampleJp": "日本で生け花や茶道の作法を学びたい。"
+  },
+  {
+    "no": 904,
+    "word": "撮影",
+    "meaning": "ရိုက်ကူးခြင်း",
+    "meaningEn": "photography",
+    "exampleJp": "先週、風景や建物を、たくさん撮影した。"
+  },
+  {
+    "no": 905,
+    "word": "レンズ",
+    "meaning": "မှန်ဘီလူး",
+    "meaningEn": "lens",
+    "exampleJp": "このレンズはカメラより高かった。"
+  },
+  {
+    "no": 906,
+    "word": "宝くじ",
+    "meaning": "ထီ",
+    "meaningEn": "lottery",
+    "exampleJp": "毎週月曜日に宝くじを買う。"
+  },
+  {
+    "no": 907,
+    "word": "当たる",
+    "meaning": "① ပေါက်သည် (ထီပေါက်သည်) ② ထိမှန်သည်",
+    "meaningEn": "win/hit",
+    "exampleJp": "①宝くじで10万円当たった。\n②野球のボールが当たって、腕にけがをした。"
+  },
+  {
+    "no": 908,
+    "word": "コツ",
+    "meaning": "အရိပ်အမြွက်၊ နည်းလမ်းကောင်း",
+    "meaningEn": "tip",
+    "exampleJp": "ギターがうまくなるコツを知りたい。"
+  },
+  {
+    "no": 909,
+    "word": "瞬間",
+    "meaning": "လျှပ်တစ်ပြက်အချိန်၊ ခဏတာ",
+    "meaningEn": "moment",
+    "exampleJp": "決定的瞬間の動画をサイトにアップする。"
+  },
+  {
+    "no": 910,
+    "word": "組み合わせる",
+    "meaning": "တွဲဖက်သည်၊ ပေါင်းစပ်သည်",
+    "meaningEn": "combine",
+    "exampleJp": "四角い箱を組み合わせて棚を作る。"
+  },
+  {
+    "no": 911,
+    "word": "身近な",
+    "meaning": "နီးနီးနားနားမှာရှိသော၊ ရင်းနှီးသော",
+    "meaningEn": "close/familiar",
+    "exampleJp": "好きな物は、いつも身近に置いておきたい。（名）\n世間は身近な問題に興味を持つ。（ナ形）"
+  },
+  {
+    "no": 912,
+    "word": "気候",
+    "meaning": "ရာသီဥတု",
+    "meaningEn": "climate",
+    "exampleJp": "この辺りは一年中温暖な気候だ。"
+  },
+  {
+    "no": 913,
+    "word": "シーズン",
+    "meaning": "ရာသီဥတု",
+    "meaningEn": "season",
+    "exampleJp": "一番いいシーズンを選んで、旅行に行く。"
+  },
+  {
+    "no": 914,
+    "word": "四季",
+    "meaning": "လေးရာသီ",
+    "meaningEn": "four seasons",
+    "exampleJp": "日本には、春、夏、秋、冬の四季がある。"
+  },
+  {
+    "no": 915,
+    "word": "ふくらむ",
+    "meaning": "ဖောင်းပွသည်၊ ကြွသည်",
+    "meaningEn": "budding/swell",
+    "exampleJp": "①桜のつぼみがふくらみ始めた。\n②入学が決まり、期待に胸がふくらむ。"
+  },
+  {
+    "no": 916,
+    "word": "梅雨",
+    "meaning": "မိုးရာသီ",
+    "meaningEn": "rainy season",
+    "exampleJp": "春が終わり、もうすぐ梅雨が始まる。"
+  },
+  {
+    "no": 917,
+    "word": "初夏",
+    "meaning": "နွေရာသီအစပိုင်း",
+    "meaningEn": "early summer",
+    "exampleJp": "真夏ではなく、初夏が好きだ。"
+  },
+  {
+    "no": 918,
+    "word": "温帯",
+    "meaning": "သမပိုင်းဇုန်",
+    "meaningEn": "temperate zone",
+    "exampleJp": "温帯では4つの季節がある。"
+  },
+  {
+    "no": 919,
+    "word": "属する",
+    "meaning": "ပါဝင်သည်၊ အကျုံးဝင်သည်",
+    "meaningEn": "belong to",
+    "exampleJp": "日本は温帯に属するが、亜熱帯化してきた。"
+  },
+  {
+    "no": 920,
+    "word": "確率",
+    "meaning": "ဖြစ်နိုင်ခြေ၊ ရာခိုင်နှုန်း",
+    "meaningEn": "probability",
+    "exampleJp": "明日の降水確率は100パーセントだ。"
+  },
+  {
+    "no": 921,
+    "word": "夕立",
+    "meaning": "နွေရာသီညနေဖက်ရွာသောမိုး",
+    "meaningEn": "evening shower",
+    "exampleJp": "夕立が降る前に家に帰ろう。"
+  },
+  {
+    "no": 922,
+    "word": "にわかな",
+    "meaning": "ရုတ်တရက်",
+    "meaningEn": "before we know it",
+    "exampleJp": "空がにわかに暗くなってきた。"
+  },
+  {
+    "no": 923,
+    "word": "覆う",
+    "meaning": "ဖုံးလွှမ်းသည်",
+    "meaningEn": "cover",
+    "exampleJp": "空が黒い雲に覆われている。"
+  },
+  {
+    "no": 924,
+    "word": "びしょびしょな",
+    "meaning": "စိုစိုရွှဲဖြစ်သော",
+    "meaningEn": "soaked",
+    "exampleJp": "突然雨に降られて、びしょびしょになった。"
+  },
+  {
+    "no": 925,
+    "word": "あいにく",
+    "meaning": "ကံမကောင်းစွာနဲ့",
+    "meaningEn": "I'm afraid, unfortunately",
+    "exampleJp": "今日はあいにくなお天気ですね。（ナ形）"
+  },
+  {
+    "no": 926,
+    "word": "吹雪",
+    "meaning": "နှင်းမုန်တိုင်း",
+    "meaningEn": "blizzard",
+    "exampleJp": "明日は吹雪になりそうだ。"
+  },
+  {
+    "no": 927,
+    "word": "凍える",
+    "meaning": "အအေးဒဏ်ခံရသည်၊ အေးစက်တောင့်တင်းသွားသည်",
+    "meaningEn": "freeze",
+    "exampleJp": "北国の冬は凍えそうな寒さだ。"
+  },
+  {
+    "no": 928,
+    "word": "冷え込む",
+    "meaning": "ပိုအေးလာသည်",
+    "meaningEn": "get colder",
+    "exampleJp": "今朝は、とても冷え込んでいた。"
+  },
+  {
+    "no": 929,
+    "word": "陽気な",
+    "meaning": "① ရာသီဥတု ② ရွှင်မြူးသော၊ ရွှင်ပြသော",
+    "meaningEn": "weather/cheerful",
+    "exampleJp": "①今日は陽気がいい。（名）\n②彼は本当に陽気な人だ。（ナ形）"
+  },
+  {
+    "no": 930,
+    "word": "日和",
+    "meaning": "ရာသီဥတု၊ သာယာသောအခြေအနေ",
+    "meaningEn": "weather condition",
+    "exampleJp": "今日は洗濯日和になりそうだ。"
+  },
+  {
+    "no": 931,
+    "word": "日差し",
+    "meaning": "နေရောင်ခြည်",
+    "meaningEn": "sunlight",
+    "exampleJp": "今日は日差しが強いので、傘をさして出かける。"
+  },
+  {
+    "no": 932,
+    "word": "いっそう",
+    "meaning": "တဆင့်ပို၊ အရင်ကထက်ပို",
+    "meaningEn": "yet",
+    "exampleJp": "雨はいっそう強くなった。"
+  },
+  {
+    "no": 933,
+    "word": "一段と",
+    "meaning": "တဆင့်ထက်ပိုပြီး",
+    "meaningEn": "further",
+    "exampleJp": "暑さが一段と厳しくなってきた。"
+  },
+  {
+    "no": 934,
+    "word": "急速な",
+    "meaning": "လျင်မြန်သော၊ ရုတ်တရက်သော",
+    "meaningEn": "suddenly",
+    "exampleJp": "今日は明け方、急速に冷え込んだ。"
+  },
+  {
+    "no": 935,
+    "word": "ぐんぐんと",
+    "meaning": "ပိုမို၊ တဟုန်ထိုး",
+    "meaningEn": "steadily",
+    "exampleJp": "朝からぐんぐん気温が上がっている。"
+  },
+  {
+    "no": 936,
+    "word": "いくぶん",
+    "meaning": "အနည်းအကျဉ်း",
+    "meaningEn": "somewhat",
+    "exampleJp": "雨はいくぶん弱くなった。"
+  },
+  {
+    "no": 937,
+    "word": "めっきり",
+    "meaning": "တော်တော် (အပြောင်းအလဲများတာကို ဖော်ပြသည်)",
+    "meaningEn": "remarkably",
+    "exampleJp": "年末が近くなり、めっきり寒くなった。"
+  },
+  {
+    "no": 938,
+    "word": "あまりにも",
+    "meaning": "အရမ်း ... လွန်းသည်",
+    "meaningEn": "too much, so much",
+    "exampleJp": "今年の夏はあまりにも暑い。"
+  },
+  {
+    "no": 939,
+    "word": "差",
+    "meaning": "ခြားနားမှု၊ ကွာဟမှု",
+    "meaningEn": "difference",
+    "exampleJp": "今週は昼間と夜の気温に差がある。"
+  },
+  {
+    "no": 940,
+    "word": "本来",
+    "meaning": "နဂို၊ ပင်ကိုယ်",
+    "meaningEn": "in and of itself/originally",
+    "exampleJp": "この地域は本来、雪は降らない。（副）"
+  },
+  {
+    "no": 941,
+    "word": "接近",
+    "meaning": "ချဉ်းကပ်လာခြင်း",
+    "meaningEn": "approach",
+    "exampleJp": "台風が日本に接近している。"
+  },
+  {
+    "no": 942,
+    "word": "備える",
+    "meaning": "အသင့်ပြင်ဆင်သည်",
+    "meaningEn": "prepare",
+    "exampleJp": "台風に備えて、社員は早めに退社した。"
+  },
+  {
+    "no": 943,
+    "word": "砂",
+    "meaning": "သဲ",
+    "meaningEn": "sand",
+    "exampleJp": "砂を袋に詰めて、家の前に積む。"
+  },
+  {
+    "no": 944,
+    "word": "あふれる",
+    "meaning": "ပြည့်သည်၊ ပြည့်လျှံသည်၊ ရေလျှံသည်",
+    "meaningEn": "overflow",
+    "exampleJp": "大雨で川の水があふれている。"
+  },
+  {
+    "no": 945,
+    "word": "降水量",
+    "meaning": "မိုးရွာတဲ့ပမာဏ၊ မိုးရေချိန်",
+    "meaningEn": "rainfall",
+    "exampleJp": "今月、この地域では例年にない降水量を記録した。"
+  },
+  {
+    "no": 946,
+    "word": "観測する",
+    "meaning": "ကြည့်ရှုတိုင်းတာခြင်း",
+    "meaningEn": "observe",
+    "exampleJp": "最近、日本の各地で地震を観測している。"
+  },
+  {
+    "no": 947,
+    "word": "大気",
+    "meaning": "လေထုကြီး",
+    "meaningEn": "atmosphere",
+    "exampleJp": "今週は大気が不安定だ。"
+  },
+  {
+    "no": 948,
+    "word": "荒れる",
+    "meaning": "ပျက်ပြားသည်၊ ရမ်းကားသည်၊ ပျက်စီးသည်",
+    "meaningEn": "get rough/get rough",
+    "exampleJp": "①天気予報によると、明日は海が荒れるそうだ。\n②最近、肌が荒れて仕方ない。"
+  },
+  {
+    "no": 949,
+    "word": "傾く",
+    "meaning": "တိမ်းစောင်းသည်",
+    "meaningEn": "tilt/decline",
+    "exampleJp": "①台風で大きな木が傾いた。\n②不景気で会社が傾いている。"
+  },
+  {
+    "no": 950,
+    "word": "またぐ",
+    "meaning": "ခွစီးသည်",
+    "meaningEn": "step over",
+    "exampleJp": "倒れた木をまたいで、先に進む。"
+  },
+  {
+    "no": 951,
+    "word": "応答",
+    "meaning": "ပြန်ဖြေခြင်း",
+    "meaningEn": "response",
+    "exampleJp": "家が崩れた現場で名前を呼んだが、応答がない。"
+  },
+  {
+    "no": 952,
+    "word": "静まる",
+    "meaning": "တိတ်ဆိတ်ငြိမ်သက်သည်",
+    "meaningEn": "quiet down",
+    "exampleJp": "夜になって、雨も風も静まった。"
+  },
+  {
+    "no": 953,
+    "word": "もたらす",
+    "meaning": "ဖြစ်စေသည်",
+    "meaningEn": "cause",
+    "exampleJp": "台風が、この地域に大きな被害をもたらした。"
+  },
+  {
+    "no": 954,
+    "word": "及ぼす",
+    "meaning": "ဩဇာအာဏာလွှမ်းမိုးသည်",
+    "meaningEn": "impact, influence",
+    "exampleJp": "台風が農業に大きな被害を及ぼした。"
+  },
+  {
+    "no": 955,
+    "word": "及ぶ",
+    "meaning": "မှီသည်၊ ရောက်ရှိလာသည်",
+    "meaningEn": "extend to",
+    "exampleJp": "地震の被害は数十億円に及んだ。"
+  },
+  {
+    "no": 956,
+    "word": "去る",
+    "meaning": "ထွက်ခွာသည်၊ ထွက်သွားသည်",
+    "meaningEn": "leave",
+    "exampleJp": "大型の台風が、ようやく去った。"
+  },
+  {
+    "no": 957,
+    "word": "ひとまず",
+    "meaning": "လောလောဆယ်",
+    "meaningEn": "for the time being",
+    "exampleJp": "台風が去り、ひとまず安心だ。"
+  },
+  {
+    "no": 958,
+    "word": "直後",
+    "meaning": "ပြီးပြီးနောက်၊ ပြီးပြီးချင်း",
+    "meaningEn": "immediately after",
+    "exampleJp": "スマホが鳴った直後、地震が起きた。"
+  },
+  {
+    "no": 959,
+    "word": "行動",
+    "meaning": "လှုပ်ရှားမှု",
+    "meaningEn": "action",
+    "exampleJp": "地震です。皆さん、落ち着いて行動してください。"
+  },
+  {
+    "no": 960,
+    "word": "万一",
+    "meaning": "မတော်တဆ၊ အကယ်၍",
+    "meaningEn": "in case/in case",
+    "exampleJp": "万一、大地震が起きたときに備えておく。（副）"
+  },
+  {
+    "no": 961,
+    "word": "傾向",
+    "meaning": "လားရာ၊ အလားအလာ၊ တိမ်းစောင်းမှု",
+    "meaningEn": "tendency",
+    "exampleJp": "台風などの天災が最近増える傾向にある。"
+  },
+  {
+    "no": 962,
+    "word": "達する",
+    "meaning": "မှီသည်၊ ရောက်သည်",
+    "meaningEn": "reach",
+    "exampleJp": "台風の被害は5億円に達した。"
+  },
+  {
+    "no": 963,
+    "word": "災害",
+    "meaning": "ဘေးအန္တရာယ်၊ မီးဘေးဒုက္ခ",
+    "meaningEn": "disaster",
+    "exampleJp": "常に災害に備えておくことが大切だ。"
+  },
+  {
+    "no": 964,
+    "word": "大地",
+    "meaning": "ကုန်းမြေ",
+    "meaningEn": "land",
+    "exampleJp": "アフリカの大地を、いつか訪れたい。"
+  },
+  {
+    "no": 965,
+    "word": "広大な",
+    "meaning": "ကျယ်ပြန့်သော",
+    "meaningEn": "vast",
+    "exampleJp": "広大な森林には多くの動物がいる。"
+  },
+  {
+    "no": 966,
+    "word": "砂漠",
+    "meaning": "သဲကန္တာရ",
+    "meaningEn": "desert",
+    "exampleJp": "ここから先は、砂漠がどこまでも続いている。"
+  },
+  {
+    "no": 967,
+    "word": "谷",
+    "meaning": "တောင်ကြား၊ ချိုင့်ဝှမ်း",
+    "meaningEn": "valley",
+    "exampleJp": "谷の間を川が流れている。"
+  },
+  {
+    "no": 968,
+    "word": "滝",
+    "meaning": "ရေတံခွန်",
+    "meaningEn": "waterfall",
+    "exampleJp": "ナイアガラの滝はカナダとアメリカの境にある。"
+  },
+  {
+    "no": 969,
+    "word": "岸",
+    "meaning": "ကမ်းခြေ၊ ကမ်းပါး",
+    "meaningEn": "shore",
+    "exampleJp": "川の向こうの岸まで泳げるだろうか。"
+  },
+  {
+    "no": 970,
+    "word": "海辺",
+    "meaning": "ပင်လယ်ကမ်းစပ်",
+    "meaningEn": "seashore",
+    "exampleJp": "海辺の町に住むのが昔からの夢だ。"
+  },
+  {
+    "no": 971,
+    "word": "透明な",
+    "meaning": "ထိုးဖောက်မြင်နိုင်သော",
+    "meaningEn": "transparent, clear",
+    "exampleJp": "海が透明で、魚が泳いでいるのが見える。"
+  },
+  {
+    "no": 972,
+    "word": "底",
+    "meaning": "အောက်ခြေ",
+    "meaningEn": "bottom",
+    "exampleJp": "この海は透明で、底まで見えそうだ。"
+  },
+  {
+    "no": 973,
+    "word": "生き物",
+    "meaning": "သက်ရှိသတ္တဝါ",
+    "meaningEn": "creature",
+    "exampleJp": "生き物は大切に飼わなければならない。"
+  },
+  {
+    "no": 974,
+    "word": "生物",
+    "meaning": "သက်ရှိသတ္တဝါ",
+    "meaningEn": "organism, creature",
+    "exampleJp": "研究者が森林で生物に関する調査を行う。"
+  },
+  {
+    "no": 975,
+    "word": "植物",
+    "meaning": "သစ်ပင်ပန်းမန်",
+    "meaningEn": "plant",
+    "exampleJp": "庭で、いろいろな植物を育てている。"
+  },
+  {
+    "no": 976,
+    "word": "芽",
+    "meaning": "အညွန့်",
+    "meaningEn": "bud",
+    "exampleJp": "春が訪れて、花の芽が出た。"
+  },
+  {
+    "no": 977,
+    "word": "人間",
+    "meaning": "လူသား",
+    "meaningEn": "human",
+    "exampleJp": "人間は自然とうまく付き合いながら生きてきた。"
+  },
+  {
+    "no": 978,
+    "word": "天然",
+    "meaning": "သဘာဝ",
+    "meaningEn": "natural",
+    "exampleJp": "天然の資源を大事に使う。"
+  },
+  {
+    "no": 979,
+    "word": "日光",
+    "meaning": "အလင်းရောင်၊ နေရောင်ခြည်",
+    "meaningEn": "sunlight",
+    "exampleJp": "公園に行って、日光をたくさん浴びる。"
+  },
+  {
+    "no": 980,
+    "word": "昇る",
+    "meaning": "တက်သည်",
+    "meaningEn": "rise",
+    "exampleJp": "朝日が昇る光景は美しい。"
+  },
+  {
+    "no": 981,
+    "word": "日陰",
+    "meaning": "အရိပ်၊ နေရိပ်",
+    "meaningEn": "shadow",
+    "exampleJp": "日陰と日なたでは気温が3度くらい違う。"
+  },
+  {
+    "no": 982,
+    "word": "夕焼け",
+    "meaning": "နေဝင်ဆည်းဆာ",
+    "meaningEn": "sunset",
+    "exampleJp": "夕焼けがきれいだ。明日は晴れるだろう。"
+  },
+  {
+    "no": 983,
+    "word": "飛び回る",
+    "meaning": "① ပျံသန်းနေတယ် ② နေရာအမျိုးမျိုးကို သွားမယ်",
+    "meaningEn": "fly around",
+    "exampleJp": "①この島では、いろいろな種類の鳥が飛び回っている。\n②彼は一年中、仕事で世界を飛び回っている。"
+  },
+  {
+    "no": 984,
+    "word": "鳴く",
+    "meaning": "အော်မြည်သည် (ငိုသည်)",
+    "meaningEn": "cry",
+    "exampleJp": "森の中で鳥が鳴いている。"
+  },
+  {
+    "no": 985,
+    "word": "しいんと",
+    "meaning": "တိတ်တဆိတ်",
+    "meaningEn": "quietly",
+    "exampleJp": "森の中は何も聞こえず、しんとしている。"
+  },
+  {
+    "no": 986,
+    "word": "休息",
+    "meaning": "အနားယူခြင်း",
+    "meaningEn": "rest",
+    "exampleJp": "休みの日は休息のために使う。"
+  },
+  {
+    "no": 987,
+    "word": "ゆっくり",
+    "meaning": "ဖြည်းညှင်း",
+    "meaningEn": "slowly",
+    "exampleJp": "休日は時間を忘れて、ゆっくりする。"
+  },
+  {
+    "no": 988,
+    "word": "ごろごろ",
+    "meaning": "အပျင်းထူတာဖြစ်",
+    "meaningEn": "idly",
+    "exampleJp": "休みの日は家でごろごろするのが一番だ。"
+  },
+  {
+    "no": 989,
+    "word": "だらだらと",
+    "meaning": "ပျင်းရိပျင်းတွဲ၊ အချိန်ဆွဲခြင်း",
+    "meaningEn": "drag out",
+    "exampleJp": "だらだらと一日過ごしてしまい、夜、後悔した。"
+  },
+  {
+    "no": 990,
+    "word": "のびのびする",
+    "meaning": "အေးဆေး၊ သက်တောင့်သက်သာ",
+    "meaningEn": "feel relaxed",
+    "exampleJp": "昨日試験が終わった。久しぶりにのびのびできる。"
+  },
+  {
+    "no": 991,
+    "word": "くつろぐ",
+    "meaning": "အပန်းဖြေသည်",
+    "meaningEn": "relax",
+    "exampleJp": "家でくつろぎながら、映画を見る。"
+  },
+  {
+    "no": 992,
+    "word": "こもる",
+    "meaning": "① ပုန်းအောင်းသည် ② မွှန်သည်",
+    "meaningEn": "be confined in, filled with",
+    "exampleJp": "①休みの日は、家にこもってゲームをしている。\n②台所に魚を焼いた臭いがこもっている。"
+  },
+  {
+    "no": 993,
+    "word": "ぐうぐう",
+    "meaning": "ကခေါခေါ၊ တဂွီဂွီ",
+    "meaningEn": "snoring (sound)",
+    "exampleJp": "①疲れていたのか、ぐうぐう寝てしまった。\n②おなかがぐうぐう鳴っている。"
+  },
+  {
+    "no": 994,
+    "word": "どっと",
+    "meaning": "တပြိုင်နက် (အသံပြုခြင်း၊ ကြိတ်တိုးခြင်း)၊ ရုတ်တရက်မောပန်းခြင်း",
+    "meaningEn": "rush out/suddenly",
+    "exampleJp": "①平日の疲れが週末にどっと出た。\n②映画を見て、観客がどっと笑った。"
+  },
+  {
+    "no": 995,
+    "word": "切り替える",
+    "meaning": "အသစ်လဲသည်",
+    "meaningEn": "switch",
+    "exampleJp": "日曜は気持ちをオフに切り替える。"
+  },
+  {
+    "no": 996,
+    "word": "あれこれ",
+    "meaning": "ဟိုဟာဒီဟာ",
+    "meaningEn": "this and that/this and that",
+    "exampleJp": "休みの日も、あれこれやることが多い。（副）"
+  },
+  {
+    "no": 997,
+    "word": "芝生",
+    "meaning": "မြက်ခင်း",
+    "meaningEn": "lawn",
+    "exampleJp": "公園で芝生の上に寝て、本を読む。"
+  },
+  {
+    "no": 998,
+    "word": "転がる",
+    "meaning": "လိမ့်သည်",
+    "meaningEn": "roll",
+    "exampleJp": "公園のベンチに座っていたら、ボールが転がってきた。"
+  },
+  {
+    "no": 999,
+    "word": "うなる",
+    "meaning": "ညည်းသည်",
+    "meaningEn": "growl/groan",
+    "exampleJp": "①散歩中の犬がこちらを見て、「ウーッ」とうなった。\n②試験問題があまりに難しくて、思わずうなった。"
+  },
+  {
+    "no": 1000,
+    "word": "ボート",
+    "meaning": "လှေ",
+    "meaningEn": "boat",
+    "exampleJp": "湖で彼女とボートに乗る。"
+  },
+  {
+    "no": 1001,
+    "word": "こぐ",
+    "meaning": "လှေလှော်သည်",
+    "meaningEn": "row",
+    "exampleJp": "私はボートをこぐのが得意だ。"
+  },
+  {
+    "no": 1002,
+    "word": "展覧会",
+    "meaning": "ပြပွဲ",
+    "meaningEn": "exhibition",
+    "exampleJp": "散歩のついでに、展覧会を見に行った。"
+  },
+  {
+    "no": 1003,
+    "word": "ばったり",
+    "meaning": "ရုတ်တရက်၊ မမျှော်လင့်ဘဲ",
+    "meaningEn": "run into/fall flat",
+    "exampleJp": "①美術館でばったり友達に会った。\n②マラソンでゴールして、ばったり倒れた。"
+  },
+  {
+    "no": 1004,
+    "word": "はらはら",
+    "meaning": "တဖြုတ်ကျပုံ၊ စိတ်ပူပုံ၊ ပြန့်ကျဲကျသော",
+    "meaningEn": "nervously",
+    "exampleJp": "野球の試合ではらはらしながら、弟を応援した。"
+  },
+  {
+    "no": 1005,
+    "word": "お墓",
+    "meaning": "အုတ်ဂူ",
+    "meaningEn": "grave",
+    "exampleJp": "月に1回、我が家のお墓に行く。"
+  },
+  {
+    "no": 1006,
+    "word": "突っ込む",
+    "meaning": "ထိုးသွင်းသည်",
+    "meaningEn": "stuff",
+    "exampleJp": "休日出勤で、鞄に書類を突っ込んで出かけた。"
+  },
+  {
+    "no": 1007,
+    "word": "見渡す",
+    "meaning": "မျက်စိတဆုံးကြည့်သည်",
+    "meaningEn": "glance",
+    "exampleJp": "山に登って、遠くを見渡す。"
+  },
+  {
+    "no": 1008,
+    "word": "眺める",
+    "meaning": "မျှော်ကြည့်သည်",
+    "meaningEn": "glance/gaze",
+    "exampleJp": "①山を眺めると、リラックスできる。\n②毎晩寝る前に家族の写真を眺める。"
+  },
+  {
+    "no": 1009,
+    "word": "眺め",
+    "meaning": "ရှုခင်း",
+    "meaningEn": "view",
+    "exampleJp": "ここからの眺めは最高だ。"
+  },
+  {
+    "no": 1010,
+    "word": "かすかな",
+    "meaning": "မှုန်ဝါးသော",
+    "meaningEn": "faint",
+    "exampleJp": "天気は悪いが、かすかに富士山が見える。"
+  },
+  {
+    "no": 1011,
+    "word": "おぶう",
+    "meaning": "ကျောပိုးသည်",
+    "meaningEn": "carry on one's back",
+    "exampleJp": "寝てしまった子どもをおぶって帰った。"
+  },
+  {
+    "no": 1012,
+    "word": "最適な",
+    "meaning": "အသင့်တော်ဆုံးသော",
+    "meaningEn": "best",
+    "exampleJp": "日曜日は外出に最適な天気だった。"
+  },
+  {
+    "no": 1013,
+    "word": "余裕",
+    "meaning": "အပိုအလျှံ၊ ချောင်လည်ခြင်း",
+    "meaningEn": "room/capacity",
+    "exampleJp": "①今年は休む余裕はなさそうだ。\n②彼には余裕が見られる。成績はもっと伸びそうだ。"
+  },
+  {
+    "no": 1014,
+    "word": "旅",
+    "meaning": "ခရီး",
+    "meaningEn": "travel",
+    "exampleJp": "初めて一人で旅をした。"
+  },
+  {
+    "no": 1015,
+    "word": "レジャー",
+    "meaning": "အပျော်အပါး",
+    "meaningEn": "leisure activities",
+    "exampleJp": "今年は夏のレジャーを楽しむ予定だ。"
+  },
+  {
+    "no": 1016,
+    "word": "訪れる",
+    "meaning": "အလည်အပတ်",
+    "meaningEn": "visit/arrive",
+    "exampleJp": "①ここは週末になると、多くの観光客が訪れる。\n②もうすぐ桜の季節が訪れる。"
+  },
+  {
+    "no": 1017,
+    "word": "体験",
+    "meaning": "အတွေ့အကြုံ",
+    "meaningEn": "experience",
+    "exampleJp": "異文化に接する体験は、きっと将来の役に立つ。"
+  },
+  {
+    "no": 1018,
+    "word": "冒険",
+    "meaning": "စွန့်စားခြင်း",
+    "meaningEn": "adventure",
+    "exampleJp": "たまには少し冒険してみたい。"
+  },
+  {
+    "no": 1019,
+    "word": "見聞きする",
+    "meaning": "မြင်ခြင်း၊ ကြားခြင်း",
+    "meaningEn": "see and hear",
+    "exampleJp": "旅行で知らないことを見聞きしたい。"
+  },
+  {
+    "no": 1020,
+    "word": "巡る",
+    "meaning": "လှည့်ပတ်သည်",
+    "meaningEn": "go around/surrounding",
+    "exampleJp": "①世界遺産を巡るのが夢だった。\n②税金を巡る問題が起きている。"
+  },
+  {
+    "no": 1021,
+    "word": "プラン",
+    "meaning": "အစီအစဉ်၊ စီမံကိန်း",
+    "meaningEn": "plan",
+    "exampleJp": "夏休みのプランを立てる。"
+  },
+  {
+    "no": 1022,
+    "word": "思い立つ",
+    "meaning": "စိတ်ကူးသည်",
+    "meaningEn": "come up with",
+    "exampleJp": "連休中、急に旅行を思い立った。"
+  },
+  {
+    "no": 1023,
+    "word": "豪華な",
+    "meaning": "ကြီးကျယ်ခမ်းနားသော",
+    "meaningEn": "luxurious",
+    "exampleJp": "世界を巡る豪華な船旅をしてみたい。"
+  },
+  {
+    "no": 1024,
+    "word": "手配",
+    "meaning": "စီစဉ်ခြင်း",
+    "meaningEn": "arrangement/search",
+    "exampleJp": "①旅行会社でホテルと飛行機を手配した。\n②手配されていた犯人が、やっと捕まった。"
+  },
+  {
+    "no": 1025,
+    "word": "前もって",
+    "meaning": "ကြိုတင်ပြီး",
+    "meaningEn": "beforehand",
+    "exampleJp": "現地の友達に前もって連絡しておこう。"
+  },
+  {
+    "no": 1026,
+    "word": "便",
+    "meaning": "လေယာဉ်ခရီးစဉ်",
+    "meaningEn": "flight",
+    "exampleJp": "出発は午後の便になった。"
+  },
+  {
+    "no": 1027,
+    "word": "空席",
+    "meaning": "ထိုင်ခုံလွတ်",
+    "meaningEn": "vacancy",
+    "exampleJp": "飛行機に空席があって、よかった。"
+  },
+  {
+    "no": 1028,
+    "word": "超過",
+    "meaning": "ကျော်လွန်ခြင်း၊ အပို",
+    "meaningEn": "excess",
+    "exampleJp": "荷物が多すぎて、空港で超過料金を払った。"
+  },
+  {
+    "no": 1029,
+    "word": "飛ぶ",
+    "meaning": "ပျံသန်းသည်",
+    "meaningEn": "fly",
+    "exampleJp": "飛行機は時間通りに飛んだ。"
+  },
+  {
+    "no": 1030,
+    "word": "思いがけず",
+    "meaning": "မထင်မှတ်ဘဲ၊ မျှော်လင့်မထားဘဲ",
+    "meaningEn": "unexpectedly",
+    "exampleJp": "思いがけず、知り合いと同じ便だった。"
+  },
+  {
+    "no": 1031,
+    "word": "引き返す",
+    "meaning": "ပြန်လှည့်လာသည်",
+    "meaningEn": "return",
+    "exampleJp": "行きの便はエンジントラブルで、空港に引き返した。"
+  },
+  {
+    "no": 1032,
+    "word": "間もなく",
+    "meaning": "မကြာမီ၊ အချိန်အတွင်း",
+    "meaningEn": "soon",
+    "exampleJp": "バスは間もなく目的地に着く。"
+  },
+  {
+    "no": 1033,
+    "word": "宿泊",
+    "meaning": "တည်းခိုခြင်း",
+    "meaningEn": "stay",
+    "exampleJp": "町の中心にあるホテルに宿泊した。"
+  },
+  {
+    "no": 1034,
+    "word": "大幅な",
+    "meaning": "ကျယ်ပြန့်သော၊ တော်တော်များသော",
+    "meaningEn": "major",
+    "exampleJp": "連休中は旅行代が大幅に上がる。"
+  },
+  {
+    "no": 1035,
+    "word": "旅先",
+    "meaning": "ဦးတည်ရာ၊ သွားရောက်သည့်နေရာ",
+    "meaningEn": "travel destination",
+    "exampleJp": "旅先から友達に、はがきを送った。"
+  },
+  {
+    "no": 1036,
+    "word": "各地",
+    "meaning": "အနယ်နယ်အရပ်ရပ်",
+    "meaningEn": "each place",
+    "exampleJp": "連休に友達と日本の各地を回るつもりだ。"
+  },
+  {
+    "no": 1037,
+    "word": "名所",
+    "meaning": "လူသိများရာနေရာ",
+    "meaningEn": "sites",
+    "exampleJp": "観光の名所をガイドブックで調べる。"
+  },
+  {
+    "no": 1038,
+    "word": "市場",
+    "meaning": "ဈေး",
+    "meaningEn": "market",
+    "exampleJp": "外国の市場には見たこともない野菜がある。"
+  },
+  {
+    "no": 1039,
+    "word": "免税店",
+    "meaning": "လေဆိပ်တွေထဲရှိတဲ့ဆိုင် (အခွန်ကင်းလွတ်တဲ့ဆိုင်)",
+    "meaningEn": "duty free shop",
+    "exampleJp": "空港の免税店で化粧品を買った。"
+  },
+  {
+    "no": 1040,
+    "word": "風景",
+    "meaning": "ရှုခင်း",
+    "meaningEn": "scenery",
+    "exampleJp": "目の前の風景を、しっかりと記憶しておこう。"
+  },
+  {
+    "no": 1041,
+    "word": "海水浴",
+    "meaning": "ပင်လယ်ရေထဲဆင်းကစားခြင်း၊ ပင်လယ်ထဲရေကူးခြင်း",
+    "meaningEn": "sea swimming",
+    "exampleJp": "ホテルの近くに海があるので、海水浴もできる。"
+  },
+  {
+    "no": 1042,
+    "word": "もぐる",
+    "meaning": "ရေငုပ်သည်",
+    "meaningEn": "dive",
+    "exampleJp": "こんな美しい海にもぐれるなんて、感動する。"
+  },
+  {
+    "no": 1043,
+    "word": "跡",
+    "meaning": "ခြေရာ၊ လမ်းကြောင်း",
+    "meaningEn": "track, trace",
+    "exampleJp": "砂の上に、足の跡がはっきり残った。"
+  },
+  {
+    "no": 1044,
+    "word": "位置",
+    "meaning": "တည်နေရာ",
+    "meaningEn": "location, position",
+    "exampleJp": "スマホで現在の位置を調べる。"
+  },
+  {
+    "no": 1045,
+    "word": "めいめい",
+    "meaning": "အသီးသီး",
+    "meaningEn": "each individual",
+    "exampleJp": "朝はめいめい好きなものを皿にとって食べる。"
+  },
+  {
+    "no": 1046,
+    "word": "しばしば",
+    "meaning": "မကြာခဏ",
+    "meaningEn": "often",
+    "exampleJp": "ハワイの観光地で、しばしば日本人を見かけた。"
+  },
+  {
+    "no": 1047,
+    "word": "出来事",
+    "meaning": "အဖြစ်အပျက်",
+    "meaningEn": "occurence",
+    "exampleJp": "旅行での出来事は、全部いい思い出だ。"
+  }
+]

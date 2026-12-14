@@ -8,7 +8,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const String _kDevSeedVersionKey = 'dev_seed_completed_version';
-const int _kCurrentDevSeedVersion = 112;
+const int _kCurrentDevSeedVersion = 113;
 
 /// Seeds the database with realistic development data per spec B1.
 /// Runs only when the database is empty or new exam datasets were added.
@@ -16,6 +16,7 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
   // Always ensure grammar, vocabulary books, and exams with required passages exist even if other sources were already seeded
   await _ensureGrammarBooks(db, DateTime.now());
   await _ensureTangoBook(db, DateTime.now());
+  await _ensureTango2500N2Book(db, DateTime.now());
   await _ensureMinnaNoNihongo2Vocab(db, DateTime.now());
   await _ensureN4Kanji(db, DateTime.now());
   await _ensureSoumatomeN2Kanji(db, DateTime.now());
@@ -63,6 +64,7 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
   final sourceCount = await db.sources.count().getSingle();
   if (sourceCount > 0) {
     await _ensureTangoBook(db, DateTime.now());
+    await _ensureTango2500N2Book(db, DateTime.now());
     await _ensureSpeedMasterN3Kanji(db, DateTime.now());
     await _ensureGrammarBooks(db, DateTime.now());
     await _ensurePastExam201007(db, DateTime.now());
@@ -415,6 +417,11 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
     // 2) Vocab Book: Tango 2000 (all 60 sections, 1393 words from JSON asset)
     // ────────────────────────────────────────────────────────────────────────
     await _seedTangoFromJson(db, now);
+
+    // ────────────────────────────────────────────────────────────────────────
+    // 2b) Vocab Book: Tango 2500 N2 (all 60 sections, 1546 words from JSON asset)
+    // ────────────────────────────────────────────────────────────────────────
+    await _seedTango2500N2FromJson(db, now);
 
     // ────────────────────────────────────────────────────────────────────────
     // 3) Grammar Book: Shinkanzen 文法 N2 (2 units × 3 patterns)
@@ -1058,6 +1065,130 @@ Future<void> _ensureTangoLevelN3(AppDatabase db) async {
               (s.jlptLevel.isNull() | s.jlptLevel.isNotValue('N3')),
         ))
       .write(const SourcesCompanion(jlptLevel: Value('N3')));
+}
+
+/// Loads Tango 2500 N2 vocabulary from [assets/data/tango_2500_n2.json]
+/// into [Sources], [Units], [Vocabularies], and [VocabSourceItems].
+Future<void> _seedTango2500N2FromJson(AppDatabase db, DateTime now) async {
+  String? jsonStr;
+  try {
+    jsonStr = await rootBundle.loadString('assets/data/tango_2500_n2.json');
+  } catch (_) {
+    if (!kIsWeb) {
+      final file = File('assets/data/tango_2500_n2.json');
+      if (file.existsSync()) {
+        jsonStr = await file.readAsString();
+      }
+    }
+  }
+
+  if (jsonStr == null || jsonStr.isEmpty) return;
+
+  final data = jsonDecode(jsonStr) as Map<String, dynamic>;
+  final bookName = data['book'] as String? ?? 'Tango 2500';
+  final bookLevel = data['level'] as String? ?? 'N2';
+  final sections = data['sections'] as List<dynamic>;
+
+  final tango2500Id = await db.into(db.sources).insert(
+        SourcesCompanion.insert(
+          type: SourceType.vocabBook,
+          name: bookName,
+          jlptLevel: Value(bookLevel),
+          sortOrder: const Value(1),
+        ),
+      );
+
+  for (var sIdx = 0; sIdx < sections.length; sIdx++) {
+    final sec = sections[sIdx] as Map<String, dynamic>;
+    final secTitle = sec['title'] as String;
+    final words = sec['words'] as List<dynamic>;
+
+    final unitId = await db.into(db.units).insert(
+          UnitsCompanion.insert(
+            sourceId: tango2500Id,
+            name: secTitle,
+            orderNo: sIdx + 1,
+          ),
+        );
+
+    for (var wIdx = 0; wIdx < words.length; wIdx++) {
+      final w = words[wIdx] as Map<String, dynamic>;
+      final wordStr = w['word'] as String;
+      final readingStr = w['reading'] as String;
+      final meaningStr = w['meaning'] as String;
+      final meaningEnStr = w['meaningEn'] as String?;
+      final posStr = w['partOfSpeech'] as String?;
+      final exampleJpStr = w['exampleJp'] as String?;
+
+      final vocabId = await db.into(db.vocabularies).insert(
+            VocabulariesCompanion.insert(
+              word: wordStr,
+              reading: readingStr,
+              meaningMy: Value(meaningStr),
+              meaningEn: meaningEnStr != null && meaningEnStr.isNotEmpty
+                  ? Value(meaningEnStr)
+                  : const Value.absent(),
+              partOfSpeech: posStr != null && posStr.isNotEmpty
+                  ? Value(posStr)
+                  : const Value.absent(),
+              exampleJp: exampleJpStr != null && exampleJpStr.isNotEmpty
+                  ? Value(exampleJpStr)
+                  : const Value.absent(),
+            ),
+          );
+
+      await db.into(db.vocabSourceItems).insert(
+            VocabSourceItemsCompanion.insert(
+              vocabId: vocabId,
+              sourceId: tango2500Id,
+              unitId: Value(unitId),
+              position: Value(wIdx + 1),
+              jlptLevel: Value(bookLevel),
+            ),
+          );
+    }
+  }
+}
+
+/// Ensures Tango 2500 N2 vocabulary book is properly seeded in an already
+/// populated or partially seeded database.
+Future<void> _ensureTango2500N2Book(AppDatabase db, DateTime now) async {
+  try {
+    final existingTango = await (db.sources.select()
+          ..where(
+            (s) =>
+                s.type.equalsValue(SourceType.vocabBook) &
+                s.jlptLevel.equals('N2') &
+                s.name.equals('Tango 2500'),
+          ))
+        .getSingleOrNull();
+
+    if (existingTango == null) {
+      await db.transaction(() async {
+        await _seedTango2500N2FromJson(db, now);
+      });
+      return;
+    }
+
+    final unitCount = await db.units
+        .count(where: (u) => u.sourceId.equals(existingTango.id))
+        .getSingle();
+
+    final itemsCount = await db.vocabSourceItems
+        .count(where: (vsi) => vsi.sourceId.equals(existingTango.id))
+        .getSingle();
+
+    if (unitCount != 60 || itemsCount != 1546) {
+      await db.transaction(() async {
+        await (db.delete(db.sources)
+              ..where((s) => s.id.equals(existingTango.id)))
+            .go();
+        await _seedTango2500N2FromJson(db, now);
+      });
+    }
+  } catch (e, stack) {
+    debugPrint('Error in _ensureTango2500N2Book: $e\n$stack');
+  }
 }
 
 /// Ensures Speed Master N3 Kanji and its companion Vocab source are seeded in an already populated database.

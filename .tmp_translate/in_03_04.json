@@ -1,0 +1,1640 @@
+[
+  {
+    "no": 268,
+    "word": "夜明け",
+    "meaning": "အာရုဏ်တက်ချိန်",
+    "meaningEn": "daybreak",
+    "exampleJp": "最近、夜明け頃に一度目が覚める。"
+  },
+  {
+    "no": 269,
+    "word": "起床する",
+    "meaning": "အိပ်ယာထသည်",
+    "meaningEn": "uprise",
+    "exampleJp": "毎朝、6時に起床している。"
+  },
+  {
+    "no": 270,
+    "word": "もたれる",
+    "meaning": "မှီတွယ်သည်၊ အမှီသဟဲပြုသည်",
+    "meaningEn": "lean on something/being heavy",
+    "exampleJp": "①壁にもたれて、歯をみがく。②この料理は胃にもたれる。"
+  },
+  {
+    "no": 271,
+    "word": "フレッシュな",
+    "meaning": "လတ်ဆတ်သော",
+    "meaningEn": "fresh",
+    "exampleJp": "毎朝、フレッシュな野菜ジュースを作って飲んでいる。"
+  },
+  {
+    "no": 272,
+    "word": "乳製品",
+    "meaning": "နို့ထွက်ပစ္စည်း",
+    "meaningEn": "dairy product",
+    "exampleJp": "朝ご飯は乳製品とサラダだ。"
+  },
+  {
+    "no": 273,
+    "word": "洗い物",
+    "meaning": "ဆေးစရာ၊ လျှော်စရာ",
+    "meaningEn": "dirty dishes, laundry (for clothes)",
+    "exampleJp": "食事が終わったら、洗い物をする。"
+  },
+  {
+    "no": 274,
+    "word": "欠かす",
+    "meaning": "ပျက်ကွက်သည်",
+    "meaningEn": "miss",
+    "exampleJp": "毎朝欠かさず、ジョギングをする。"
+  },
+  {
+    "no": 275,
+    "word": "配達する",
+    "meaning": "သယ်ယူပို့ဆောင်သည်",
+    "meaningEn": "delivery",
+    "exampleJp": "朝、新聞配達のバイトをしている。"
+  },
+  {
+    "no": 276,
+    "word": "見出し",
+    "meaning": "ခေါင်းစဉ်ပိုင်း",
+    "meaningEn": "headline",
+    "exampleJp": "ネットニュースの見出しをざっと見る。"
+  },
+  {
+    "no": 277,
+    "word": "一切",
+    "meaning": "~လုံးဝ~ဘူး",
+    "meaningEn": "totally",
+    "exampleJp": "私は新聞を一切読まない。"
+  },
+  {
+    "no": 278,
+    "word": "合間",
+    "meaning": "ကြားအချိန်၊ ကြားကာလ၊ အားလပ်အချိန်",
+    "meaningEn": "in between",
+    "exampleJp": "洗濯の合間にネットでニュースを読む。"
+  },
+  {
+    "no": 279,
+    "word": "てきぱきと",
+    "meaning": "မြန်မြန်ဆန်ဆန်",
+    "meaningEn": "swiftly",
+    "exampleJp": "家事をてきぱきと片付け、出かける準備をする。"
+  },
+  {
+    "no": 280,
+    "word": "間",
+    "meaning": "~ကြားအချိန်",
+    "meaningEn": "interval, opening, gap, pause",
+    "exampleJp": "出かけるまでに少し間がある。"
+  },
+  {
+    "no": 281,
+    "word": "周辺",
+    "meaning": "တဝိုက်၊ ပတ်ပတ်လည်",
+    "meaningEn": "surroundings/surrounding area",
+    "exampleJp": "毎日、公園の周辺を30分歩く。"
+  },
+  {
+    "no": 282,
+    "word": "周囲",
+    "meaning": "ပတ်ဝန်းကျင်၊ ပတ်လည်",
+    "meaningEn": "circumference",
+    "exampleJp": "朝ご飯の前に、家の周囲を犬と散歩する。"
+  },
+  {
+    "no": 283,
+    "word": "あと",
+    "meaning": "~ပြီးတဲ့နောက်၊ ~နောက်",
+    "meaningEn": "after, later",
+    "exampleJp": "あと5分でバスが来る。急がなきゃ。"
+  },
+  {
+    "no": 284,
+    "word": "すれ違う",
+    "meaning": "လွဲချော်သည်",
+    "meaningEn": "pass by one another",
+    "exampleJp": "ごみを出しに行くと、いつも隣の人とすれ違う。"
+  },
+  {
+    "no": 285,
+    "word": "はう",
+    "meaning": "လေးဘက်သွားသည်၊ တွားသွားသည်",
+    "meaningEn": "crawl",
+    "exampleJp": "コンタクトを落として、床の上をはって探した。"
+  },
+  {
+    "no": 286,
+    "word": "替える",
+    "meaning": "ပြောင်းလဲသည်",
+    "meaningEn": "change",
+    "exampleJp": "出かける前にバッグを替えた。"
+  },
+  {
+    "no": 287,
+    "word": "整える",
+    "meaning": "အသင့်ပြင်ဆင်သည်၊ သပ်သပ်ရပ်ရပ်ဖြစ်အောင်လုပ်သည်",
+    "meaningEn": "straighten, tidy, set",
+    "exampleJp": "①服装を整えて、出かける。②この病院は最新の設備を整えている。"
+  },
+  {
+    "no": 288,
+    "word": "ろくに",
+    "meaning": "~သေချာ~ဘူး၊ ~သင့်တင့်လျောက်ပတ်စွာ~ဘူး",
+    "meaningEn": "properly",
+    "exampleJp": "この頃ろくに寝ていないので、午前中は眠い。"
+  },
+  {
+    "no": 289,
+    "word": "めりはり",
+    "meaning": "အစီအစဉ်တကျ",
+    "meaningEn": "modulation",
+    "exampleJp": "日課を決めて、生活にめりはりをつけている。"
+  },
+  {
+    "no": 290,
+    "word": "何度も",
+    "meaning": "အကြိမ်များစွာ",
+    "meaningEn": "many times",
+    "exampleJp": "一日に何度も歯をみがく。"
+  },
+  {
+    "no": 291,
+    "word": "ほぼ",
+    "meaning": "~လုနီးပါး",
+    "meaningEn": "almost",
+    "exampleJp": "ほぼ毎日、彼にSNSでメッセージを送る。"
+  },
+  {
+    "no": 292,
+    "word": "寄り道する",
+    "meaning": "လမ်းကြုံဝင်သည်",
+    "meaningEn": "dropping by",
+    "exampleJp": "帰る途中でスーパーに寄り道する。"
+  },
+  {
+    "no": 293,
+    "word": "食物",
+    "meaning": "အစားအစာ",
+    "meaningEn": "food",
+    "exampleJp": "食物アレルギーの表示を見ながら買い物をする。"
+  },
+  {
+    "no": 294,
+    "word": "換気する",
+    "meaning": "လေဝင်လေထွက်ပြုလုပ်သည်",
+    "meaningEn": "ventilation",
+    "exampleJp": "家に帰ったら、まず窓を開けて換気する。"
+  },
+  {
+    "no": 295,
+    "word": "いったん",
+    "meaning": "တစ်ကြိမ်...ပြီးတော့",
+    "meaningEn": "temporarily",
+    "exampleJp": "いったん家に帰ってから、食事に出かける。"
+  },
+  {
+    "no": 296,
+    "word": "物干し",
+    "meaning": "အဝတ်လှန်းစင်",
+    "meaningEn": "drying rack",
+    "exampleJp": "洗濯物を物干しから外して、中にしまう。"
+  },
+  {
+    "no": 297,
+    "word": "食卓",
+    "meaning": "ထမင်းစားပွဲ",
+    "meaningEn": "dinner table",
+    "exampleJp": "ご飯を食べる前に、食卓をきれいにふく。"
+  },
+  {
+    "no": 298,
+    "word": "後回し",
+    "meaning": "နောက်မှလုပ်စေခြင်း၊ နောက်မှာထားခြင်း",
+    "meaningEn": "postpone",
+    "exampleJp": "食事を後回しにして、宿題を片付ける。"
+  },
+  {
+    "no": 299,
+    "word": "削る",
+    "meaning": "လျှော့ချသည်၊ ဖယ်ရှားသည်၊ ချွန်သည်",
+    "meaningEn": "cut back/shave",
+    "exampleJp": "①寝る時間を削って、受験勉強をしている。②弟は鉛筆が上手に削れない。"
+  },
+  {
+    "no": 300,
+    "word": "かなえる",
+    "meaning": "ဆန္ဒပြည့်ဝစေသည်",
+    "meaningEn": "make come true, grant",
+    "exampleJp": "夢をかなえるために、毎日一生懸命勉強している。"
+  },
+  {
+    "no": 301,
+    "word": "調節する",
+    "meaning": "ညှိသည်",
+    "meaningEn": "save, economise",
+    "exampleJp": "エアコンの温度を調節する。"
+  },
+  {
+    "no": 302,
+    "word": "ゆったりする",
+    "meaning": "ချောင်ချောင်လည်လည်ဖြစ်သည်",
+    "meaningEn": "relaxed/loose",
+    "exampleJp": "①家に帰ったら、ゆったりした気分で過ごす。②このパジャマはゆったりしている。"
+  },
+  {
+    "no": 303,
+    "word": "売り買いする",
+    "meaning": "ရောင်းဝယ်သည်",
+    "meaningEn": "sell and buy",
+    "exampleJp": "毎日ネットのオークションで売り買いしている。"
+  },
+  {
+    "no": 304,
+    "word": "思い浮かべる",
+    "meaning": "ပြန်တွေးသည်",
+    "meaningEn": "recollect",
+    "exampleJp": "その日の出来事を思い浮かべて、日記を書く。"
+  },
+  {
+    "no": 305,
+    "word": "独り言",
+    "meaning": "တစ်ယောက်တည်း စကားပြောခြင်း",
+    "meaningEn": "talking to oneself",
+    "exampleJp": "テレビを見ながら、つい独り言を言ってしまう。"
+  },
+  {
+    "no": 306,
+    "word": "風呂場",
+    "meaning": "ရေချိုးခန်း",
+    "meaningEn": "bathroom",
+    "exampleJp": "毎晩、風呂場で歌を歌っている。"
+  },
+  {
+    "no": 307,
+    "word": "かぐ",
+    "meaning": "အနံ့ခံသည်",
+    "meaningEn": "smell",
+    "exampleJp": "ハーブの匂いをかいで、リラックスする。"
+  },
+  {
+    "no": 308,
+    "word": "寝つき",
+    "meaning": "အိပ်ပျော်နိုင်တဲ့စွမ်းရည်",
+    "meaningEn": "quality of sleep",
+    "exampleJp": "寝つきが悪いので、寝るときに薬を飲む。"
+  },
+  {
+    "no": 309,
+    "word": "用心する",
+    "meaning": "သတိထားသည်",
+    "meaningEn": "caution",
+    "exampleJp": "一人暮らしなので、いつも用心している。"
+  },
+  {
+    "no": 310,
+    "word": "メッセージ",
+    "meaning": "သတင်းစကား",
+    "meaningEn": "message",
+    "exampleJp": "寝る前に、国の家族からメッセージが届いた。"
+  },
+  {
+    "no": 311,
+    "word": "炊事する",
+    "meaning": "ချက်ပြုတ်သည်",
+    "meaningEn": "cooking",
+    "exampleJp": "家事の中で炊事が一番好きだ。"
+  },
+  {
+    "no": 312,
+    "word": "献立",
+    "meaning": "ဟင်းလျာစာရင်း",
+    "meaningEn": "menu",
+    "exampleJp": "毎日献立を考えるのは大変だ。"
+  },
+  {
+    "no": 313,
+    "word": "リクエスト",
+    "meaning": "တောင်းဆိုချက်၊ တောင်းဆိုမှု",
+    "meaningEn": "request",
+    "exampleJp": "家族のリクエストで、メニューを決める。"
+  },
+  {
+    "no": 314,
+    "word": "流し",
+    "meaning": "လက်ဆေးကန်၊ ရေစင်",
+    "meaningEn": "sink",
+    "exampleJp": "流しで野菜を洗う。"
+  },
+  {
+    "no": 315,
+    "word": "ちぎる",
+    "meaning": "ဆုတ်သည်၊ ဖဲ့သည်",
+    "meaningEn": "tear",
+    "exampleJp": "キャベツをちぎって、鍋に入れる。"
+  },
+  {
+    "no": 316,
+    "word": "冷ます",
+    "meaning": "အေးစေသည်",
+    "meaningEn": "cool down",
+    "exampleJp": "材料を冷ましてから、野菜で包む。"
+  },
+  {
+    "no": 317,
+    "word": "煮える",
+    "meaning": "ဆူပွက်သည်",
+    "meaningEn": "boil",
+    "exampleJp": "魚が煮えて、いい匂いがする。"
+  },
+  {
+    "no": 318,
+    "word": "味付け",
+    "meaning": "ဟင်းခတ်အမွှေးအကြိုင်",
+    "meaningEn": "seasoning",
+    "exampleJp": "我が家の味付けは、ちょっと薄い。"
+  },
+  {
+    "no": 319,
+    "word": "薄める",
+    "meaning": "အရသာပေါ့အောင်လုပ်သည်၊ ပျော့အောင်လုပ်သည်",
+    "meaningEn": "dilute",
+    "exampleJp": "味が少し濃いので、水で薄めた。"
+  },
+  {
+    "no": 320,
+    "word": "甘み",
+    "meaning": "အချိုအရသာ",
+    "meaningEn": "sweetness",
+    "exampleJp": "ケーキをよく作るが、甘みは控えている。"
+  },
+  {
+    "no": 321,
+    "word": "工夫",
+    "meaning": "ကောင်းအောင်တီထွင်ခြင်း၊ ကောင်းသောနည်းလမ်းကို ရှာကြံစဉ်းစားခြင်း",
+    "meaningEn": "device, solving ingeniously",
+    "exampleJp": "安い材料でも、工夫すれば、おいしくなる。"
+  },
+  {
+    "no": 322,
+    "word": "添える",
+    "meaning": "ပူးတွဲသည်",
+    "meaningEn": "garnish",
+    "exampleJp": "ハンバーグに、にんじんを添える。"
+  },
+  {
+    "no": 323,
+    "word": "挟む",
+    "meaning": "ညှပ်ထည့်သည်",
+    "meaningEn": "insert, interpose",
+    "exampleJp": "パンに、いろいろな材料を挟む。"
+  },
+  {
+    "no": 324,
+    "word": "加減",
+    "meaning": "အနေတော်ဖြစ်အောင်လုပ်ခြင်း၊ အပေါင်းအနုတ်၊ ညှိခြင်း",
+    "meaningEn": "degree, just the right amount of",
+    "exampleJp": "この料理は調味料の加減が、ちょうどいい。"
+  },
+  {
+    "no": 325,
+    "word": "固まる",
+    "meaning": "ခဲသည်၊ မာလာသည်",
+    "meaningEn": "harden, become firm",
+    "exampleJp": "冷蔵庫に入れておいたゼリーが固まった。"
+  },
+  {
+    "no": 326,
+    "word": "なめる",
+    "meaning": "လျက်သည်",
+    "meaningEn": "lick",
+    "exampleJp": "ソースを作りながら、少しなめて、味を確かめる。"
+  },
+  {
+    "no": 327,
+    "word": "臭い",
+    "meaning": "နံသော",
+    "meaningEn": "smell",
+    "exampleJp": "魚が焦げて、台所が臭い。"
+  },
+  {
+    "no": 328,
+    "word": "冷める",
+    "meaning": "အေးသွားသည်",
+    "meaningEn": "become cold",
+    "exampleJp": "スープが冷めたので、食事の前に温めた。"
+  },
+  {
+    "no": 329,
+    "word": "余分な",
+    "meaning": "ပိုလျှံသော",
+    "meaningEn": "extra",
+    "exampleJp": "少し余分にカレーを作って、冷凍しておく。"
+  },
+  {
+    "no": 330,
+    "word": "容器",
+    "meaning": "ထည့်စရာခွက်",
+    "meaningEn": "container",
+    "exampleJp": "この容器は料理を冷凍するのに便利だ。"
+  },
+  {
+    "no": 331,
+    "word": "賞味期限",
+    "meaning": "ကုန်ဆုံးနေ့ရက်",
+    "meaningEn": "expiration date",
+    "exampleJp": "この缶詰は賞味期限が切れている。"
+  },
+  {
+    "no": 332,
+    "word": "手作り",
+    "meaning": "လက်ဖြင့်ပြုလုပ်ခြင်း",
+    "meaningEn": "handmade",
+    "exampleJp": "姉の手作りケーキはプロのような味だ。"
+  },
+  {
+    "no": 333,
+    "word": "もてなす",
+    "meaning": "ဧည့်ဝတ်ပြုသည်",
+    "meaningEn": "entertain",
+    "exampleJp": "先日、手料理でお客様をもてなした。"
+  },
+  {
+    "no": 334,
+    "word": "もれる",
+    "meaning": "ယိုသည်၊ ဖောက်ချသည်၊ ပေါက်သည်",
+    "meaningEn": "leak",
+    "exampleJp": "①洗濯機のホースが壊れて、水がもれてしまった。②いつの間にか、私の秘密がもれてしまった。"
+  },
+  {
+    "no": 335,
+    "word": "ごちゃごちゃ",
+    "meaning": "ရှုပ်ပွနေသော၊ ရှုပ်ပွနေသည်",
+    "meaningEn": "messy/messily",
+    "exampleJp": "彼の机の引き出しの中は、いつもごちゃごちゃだ。"
+  },
+  {
+    "no": 336,
+    "word": "元",
+    "meaning": "အရင်နေရာ၊ မူလအတိုင်း",
+    "meaningEn": "original, origin",
+    "exampleJp": "①使ったものは元の場所に戻してください。②元は、ここも海だった。"
+  },
+  {
+    "no": 337,
+    "word": "自動的な",
+    "meaning": "အလိုအလျောက်အားဖြင့်",
+    "meaningEn": "automatically",
+    "exampleJp": "この掃除機は自動的に部屋をきれいにしてくれる。"
+  },
+  {
+    "no": 338,
+    "word": "さっと",
+    "meaning": "မြန်ခနဲ",
+    "meaningEn": "quickly",
+    "exampleJp": "人が来たので、洗濯物をさっと隠した。"
+  },
+  {
+    "no": 339,
+    "word": "清掃する",
+    "meaning": "သန့်ရှင်းရေးလုပ်သည်",
+    "meaningEn": "clean-up",
+    "exampleJp": "年末の掃除は清掃会社に依頼する。"
+  },
+  {
+    "no": 340,
+    "word": "取り除く",
+    "meaning": "ဖယ်ရှားသည်",
+    "meaningEn": "remove",
+    "exampleJp": "掃除機のごみを取り除く。"
+  },
+  {
+    "no": 341,
+    "word": "素材",
+    "meaning": "ပါဝင်ပစ္စည်း၊ ကုန်ကြမ်း",
+    "meaningEn": "material",
+    "exampleJp": "洗濯の前に服の素材をチェックする。"
+  },
+  {
+    "no": 342,
+    "word": "表示",
+    "meaning": "ဖော်ပြသည်၊ တံဆိပ်",
+    "meaningEn": "label",
+    "exampleJp": "この服には素材の表示がない。"
+  },
+  {
+    "no": 343,
+    "word": "分類する",
+    "meaning": "အမျိုးအစားခွဲသည်",
+    "meaningEn": "category",
+    "exampleJp": "表示を見ながら、洗濯物を分類する。"
+  },
+  {
+    "no": 344,
+    "word": "すすぐ",
+    "meaning": "ဆေးကြောသည်၊ ရေဆေးသည်",
+    "meaningEn": "rinse",
+    "exampleJp": "①洗濯機で洗濯物をすすぐ。②歯医者に行く前に、口をすすぐ。"
+  },
+  {
+    "no": 345,
+    "word": "ネット",
+    "meaning": "ပိုက်ကွန်",
+    "meaningEn": "net",
+    "exampleJp": "これはネットに入れて洗った方がいい。"
+  },
+  {
+    "no": 346,
+    "word": "吸収する",
+    "meaning": "စုတ်ယူသည်",
+    "meaningEn": "absorption",
+    "exampleJp": "このタオルは水分をよく吸収するが、乾きやすい。"
+  },
+  {
+    "no": 347,
+    "word": "泥",
+    "meaning": "ရွှံ့",
+    "meaningEn": "mud",
+    "exampleJp": "靴についた泥が、なかなか落ちない。"
+  },
+  {
+    "no": 348,
+    "word": "知恵",
+    "meaning": "အသိပညာ",
+    "meaningEn": "wisdom",
+    "exampleJp": "家事には昔の人の知恵が生きている。"
+  },
+  {
+    "no": 349,
+    "word": "可燃ごみ",
+    "meaning": "မီးလောင်လွယ်တဲ့အမှိုက်",
+    "meaningEn": "combustible waste",
+    "exampleJp": "ここでは火曜日と金曜日が可燃ごみの日だ。"
+  },
+  {
+    "no": 350,
+    "word": "資源ごみ",
+    "meaning": "ပြန်လည်အသုံးပြုလို့ရတဲ့အမှိုက်",
+    "meaningEn": "recyclable waste",
+    "exampleJp": "資源ごみはリサイクルできるごみのことだ。"
+  },
+  {
+    "no": 351,
+    "word": "粗大ごみ",
+    "meaning": "ကြီးမားသောအမှိုက်",
+    "meaningEn": "oversized trash",
+    "exampleJp": "粗大ごみを捨てるときは有料だ。"
+  },
+  {
+    "no": 352,
+    "word": "古新聞",
+    "meaning": "သတင်းစာအဟောင်း",
+    "meaningEn": "old newspapers",
+    "exampleJp": "古新聞が、たくさんたまっている。"
+  },
+  {
+    "no": 353,
+    "word": "分別する",
+    "meaning": "ခွဲခြားသည်",
+    "meaningEn": "sort",
+    "exampleJp": "日本は、ごみの分別がとても大変だ。"
+  },
+  {
+    "no": 354,
+    "word": "ごみ袋",
+    "meaning": "အမှိုက်အိတ်",
+    "meaningEn": "garbage bag",
+    "exampleJp": "スーパーでごみ袋を買う。"
+  },
+  {
+    "no": 355,
+    "word": "生臭い",
+    "meaning": "ပုပ်သိုးသောအနံ့",
+    "meaningEn": "smell fishy",
+    "exampleJp": "台所のごみが生臭い。"
+  },
+  {
+    "no": 356,
+    "word": "大小",
+    "meaning": "အကြီးအသေး",
+    "meaningEn": "large and small",
+    "exampleJp": "テレビは大小に関係なく、ごみに出せない。"
+  },
+  {
+    "no": 357,
+    "word": "しゃぶる",
+    "meaning": "စုတ်ယူသည်",
+    "meaningEn": "suck on",
+    "exampleJp": "この子はまだ指をしゃぶっている。"
+  },
+  {
+    "no": 358,
+    "word": "おむつ",
+    "meaning": "ကလေးဒိုက်ပါ",
+    "meaningEn": "diaper",
+    "exampleJp": "そろそろおむつを取り替える時間だ。"
+  },
+  {
+    "no": 359,
+    "word": "双子",
+    "meaning": "အမွှာ",
+    "meaningEn": "twins",
+    "exampleJp": "双子が生まれると、育児も2倍大変だ。"
+  },
+  {
+    "no": 360,
+    "word": "衣類",
+    "meaning": "အဝတ်အစား",
+    "meaningEn": "clothes",
+    "exampleJp": "暑くなってきたので、夏の衣類を出そう。"
+  },
+  {
+    "no": 361,
+    "word": "入れ替える",
+    "meaning": "ဖလှယ်သည်၊ လဲလှယ်သည်",
+    "meaningEn": "interchange, replace",
+    "exampleJp": "年に2回、夏物と冬物を入れ替える。"
+  },
+  {
+    "no": 362,
+    "word": "狂う",
+    "meaning": "ရူးသည်၊ မှားသည်၊ လွဲချော်သည်",
+    "meaningEn": "go crazy/fall apart",
+    "exampleJp": "①最近忙しすぎて、気が狂いそうだ。②時間が足りなくなって、予定が狂った。"
+  },
+  {
+    "no": 363,
+    "word": "処分する",
+    "meaning": "ဖယ်ရှားသည်",
+    "meaningEn": "dispose/penalized",
+    "exampleJp": "①壊れたコピー機を処分した。②学校の規則を破ったので、処分を受けた。"
+  },
+  {
+    "no": 364,
+    "word": "不用品",
+    "meaning": "အသုံးမလိုသောပစ္စည်း",
+    "meaningEn": "useless things",
+    "exampleJp": "不用品はリサイクルショップに売ろう。"
+  },
+  {
+    "no": 365,
+    "word": "はがす",
+    "meaning": "ခွာသည်",
+    "meaningEn": "peel",
+    "exampleJp": "ポスターを壁からきれいにはがす。"
+  },
+  {
+    "no": 366,
+    "word": "束",
+    "meaning": "အစည်း၊ အထုံး",
+    "meaningEn": "bundle",
+    "exampleJp": "本は束にして、ひもでしばる。"
+  },
+  {
+    "no": 367,
+    "word": "しばる",
+    "meaning": "ချည်နှောင်သည်",
+    "meaningEn": "tie",
+    "exampleJp": "荷物のひもを、きちんとしばって運ぶ。"
+  },
+  {
+    "no": 368,
+    "word": "段ボール",
+    "meaning": "စက္ကူဖာ၊ စက္ကူပုံး",
+    "meaningEn": "carton",
+    "exampleJp": "本を段ボールに入れて、トラックに積む。"
+  },
+  {
+    "no": 369,
+    "word": "ガムテープ",
+    "meaning": "ထုပ်ပိုးတိပ်",
+    "meaningEn": "packing tape",
+    "exampleJp": "段ボールのふたをガムテープで留める。"
+  },
+  {
+    "no": 370,
+    "word": "押し込む",
+    "meaning": "ထည့်သွင်းသည်",
+    "meaningEn": "push in",
+    "exampleJp": "段ボールに洋服を押し込んだ。"
+  },
+  {
+    "no": 371,
+    "word": "リスト",
+    "meaning": "စာရင်း",
+    "meaningEn": "list",
+    "exampleJp": "引っ越しのときに、することをリストに書く。"
+  },
+  {
+    "no": 372,
+    "word": "引っ掛かる",
+    "meaning": "ငြိတွယ်သည်၊ ညှပ်သည်",
+    "meaningEn": "get stuck/tricked",
+    "exampleJp": "①机の脚が引っ掛かって、部屋に入らない。②あんな話に引っ掛かってしまうなんて。"
+  },
+  {
+    "no": 373,
+    "word": "持ち上げる",
+    "meaning": "မတင်သည်",
+    "meaningEn": "lift",
+    "exampleJp": "ベッドを持ち上げて、掃除機をかける。"
+  },
+  {
+    "no": 374,
+    "word": "担ぐ",
+    "meaning": "ထမ်းသည်",
+    "meaningEn": "carry",
+    "exampleJp": "隣のアパートに引っ越したので、荷物は担いで運んだ。"
+  },
+  {
+    "no": 375,
+    "word": "くたびれる",
+    "meaning": "မောပန်းသည်၊ ဟောင်းနွမ်းသည်",
+    "meaningEn": "get tired/worn out",
+    "exampleJp": "①くたびれたので、少し休もう。②このコートは10年着たので、くたびれている。"
+  },
+  {
+    "no": 376,
+    "word": "すき間",
+    "meaning": "ကြား၊ ဟနေသောအပိုင်း",
+    "meaningEn": "gap, crack",
+    "exampleJp": "家具のすき間にたまったほこりを掃く。"
+  },
+  {
+    "no": 377,
+    "word": "中身",
+    "meaning": "အတွင်းသား",
+    "meaningEn": "inside",
+    "exampleJp": "段ボールから中身を出して、引き出しに入れる。"
+  },
+  {
+    "no": 378,
+    "word": "さっさと",
+    "meaning": "ခပ်သုတ်သုတ်",
+    "meaningEn": "quickly",
+    "exampleJp": "さっさと荷物を片付けて、のんびりしたい。"
+  },
+  {
+    "no": 379,
+    "word": "つるす",
+    "meaning": "ချိတ်ဆွဲသည်",
+    "meaningEn": "hang",
+    "exampleJp": "クローゼットに服をつるす。"
+  },
+  {
+    "no": 380,
+    "word": "まさに",
+    "meaning": "အမှန်စင်စစ်၊ အမှန်တကယ်",
+    "meaningEn": "truly",
+    "exampleJp": "①この部屋は駅が近いし家賃も安い。まさに理想的だ。②まさに家を出ようとしていたとき、地震が起きた。"
+  },
+  {
+    "no": 381,
+    "word": "居心地",
+    "meaning": "နေထိုင်မှုအဆင်ပြေခြင်း",
+    "meaningEn": "comfortableness",
+    "exampleJp": "今度の部屋は、とても居心地がいい。"
+  },
+  {
+    "no": 382,
+    "word": "一変",
+    "meaning": "အလုံးစုံပြောင်းလဲခြင်း",
+    "meaningEn": "completely changed",
+    "exampleJp": "日本で暮らし始めた日から、生活が一変した。"
+  },
+  {
+    "no": 383,
+    "word": "アンテナ",
+    "meaning": "အင်တင်နာ",
+    "meaningEn": "antenna",
+    "exampleJp": "①テレビのアンテナが古かったので、取り替えた。②彼女は好奇心旺盛で、いつもアンテナを張っている。"
+  },
+  {
+    "no": 384,
+    "word": "いっそ",
+    "meaning": "တစ်ခါတည်း၊ ဖြစ်နိုင်တာက",
+    "meaningEn": "rather, preferably",
+    "exampleJp": "また海に行ったの？いっそ沖縄で暮らしたら？"
+  },
+  {
+    "no": 385,
+    "word": "街",
+    "meaning": "မြို့",
+    "meaningEn": "town",
+    "exampleJp": "午後から街にショッピングに出かけた。"
+  },
+  {
+    "no": 386,
+    "word": "都市",
+    "meaning": "မြို့တော်",
+    "meaningEn": "city",
+    "exampleJp": "この町は人口も増えて、立派な都市になった。"
+  },
+  {
+    "no": 387,
+    "word": "下町",
+    "meaning": "မြို့လယ်ကောင်",
+    "meaningEn": "downtown",
+    "exampleJp": "私は東京の下町生まれだ。"
+  },
+  {
+    "no": 388,
+    "word": "土地",
+    "meaning": "မြေကွက်၊ မြေနေရာ",
+    "meaningEn": "land",
+    "exampleJp": "東京は土地の値段がとても高い。"
+  },
+  {
+    "no": 389,
+    "word": "活気",
+    "meaning": "စည် (သက်ဝင်လှုပ်ရှားမှု)",
+    "meaningEn": "liveliness",
+    "exampleJp": "若者が多い町は活気がある。"
+  },
+  {
+    "no": 390,
+    "word": "人通り",
+    "meaning": "လူသွားလူလာ",
+    "meaningEn": "pedestrian traffic",
+    "exampleJp": "商店街は人通りが多くて、にぎやかだ。"
+  },
+  {
+    "no": 391,
+    "word": "絶える",
+    "meaning": "ပြတ်တောက်သည်၊ ရပ်တန့်သွားသည်",
+    "meaningEn": "die off",
+    "exampleJp": "電車が出発すると、駅前の人通りが絶えた。"
+  },
+  {
+    "no": 392,
+    "word": "坂",
+    "meaning": "တောင်ကုန်း",
+    "meaningEn": "hill",
+    "exampleJp": "ここは坂の多い町として知られている。"
+  },
+  {
+    "no": 393,
+    "word": "辺り",
+    "meaning": "အနီးတဝိုက်",
+    "meaningEn": "around",
+    "exampleJp": "この辺りは公園が多く、散歩にぴったりだ。"
+  },
+  {
+    "no": 394,
+    "word": "付近",
+    "meaning": "အနီးအနား",
+    "meaningEn": "nearby",
+    "exampleJp": "公園の付近に桜が咲いている。"
+  },
+  {
+    "no": 395,
+    "word": "住宅",
+    "meaning": "အိမ်ရာ",
+    "meaningEn": "house",
+    "exampleJp": "この辺りは高級な住宅が多い。"
+  },
+  {
+    "no": 396,
+    "word": "地区",
+    "meaning": "အရပ် / ဒေသ",
+    "meaningEn": "district",
+    "exampleJp": "ここは学校や幼稚園が多い地区だ。"
+  },
+  {
+    "no": 397,
+    "word": "エリア",
+    "meaning": "ဧရိယာ",
+    "meaningEn": "area",
+    "exampleJp": "公園の中に入ってはいけないエリアがある。"
+  },
+  {
+    "no": 398,
+    "word": "中間",
+    "meaning": "အလယ်",
+    "meaningEn": "half-way, middle",
+    "exampleJp": "家と駅の中間に、おしゃれなカフェがある。"
+  },
+  {
+    "no": 399,
+    "word": "境",
+    "meaning": "နယ်နိမိတ်",
+    "meaningEn": "border",
+    "exampleJp": "隣の町との境に川が流れている。"
+  },
+  {
+    "no": 400,
+    "word": "斜め",
+    "meaning": "မျက်စောင်းထိုး",
+    "meaningEn": "diagonal/diagonally",
+    "exampleJp": "郵便局の斜め前に新しいコンビニができた。"
+  },
+  {
+    "no": 401,
+    "word": "抽選",
+    "meaning": "မဲပေါက်သည်",
+    "meaningEn": "drawing",
+    "exampleJp": "商店街の抽選で温泉旅行が当たった。"
+  },
+  {
+    "no": 402,
+    "word": "避難する",
+    "meaning": "ခိုလှုံမှု၊ ဘေးအန္တရာယ်ရှောင်ခြင်း",
+    "meaningEn": "evacuate",
+    "exampleJp": "地震のときは、近くの公園に避難する。"
+  },
+  {
+    "no": 403,
+    "word": "訓練",
+    "meaning": "လေ့ကျင့်မှု",
+    "meaningEn": "drill",
+    "exampleJp": "この町では一年に一回、避難訓練を行う。"
+  },
+  {
+    "no": 404,
+    "word": "見回る",
+    "meaning": "လှည့်လည်ကြည့်ရှုသည်",
+    "meaningEn": "patrol",
+    "exampleJp": "毎晩パトカーが住宅地を見回っている。"
+  },
+  {
+    "no": 405,
+    "word": "築く",
+    "meaning": "တည်ဆောက်သည်",
+    "meaningEn": "build",
+    "exampleJp": "ここでは住民同士がいい関係を築いている。"
+  },
+  {
+    "no": 406,
+    "word": "見当",
+    "meaning": "မှန်းဆခြင်း / တွေးဆခြင်း",
+    "meaningEn": "guess",
+    "exampleJp": "この町が20年後にどうなっているか、見当がつかない。"
+  },
+  {
+    "no": 407,
+    "word": "落書きする",
+    "meaning": "လျှောက်ခြစ်သည်",
+    "meaningEn": "sketching, graffiti",
+    "exampleJp": "近所で何軒かの家が壁に落書きされた。"
+  },
+  {
+    "no": 408,
+    "word": "強化する",
+    "meaning": "ကြံ့ခိုင်စေခြင်း၊ သန်မာစေခြင်း",
+    "meaningEn": "strengthen",
+    "exampleJp": "最近犯罪が多いので、住民が見回りを強化している。"
+  },
+  {
+    "no": 409,
+    "word": "自治体",
+    "meaning": "ကိုယ်ပိုင်အုပ်ချုပ်ရေးအဖွဲ့",
+    "meaningEn": "municipality",
+    "exampleJp": "日本には都道府県、市町村などの自治体がある。"
+  },
+  {
+    "no": 410,
+    "word": "知事",
+    "meaning": "ခရိုင်ဝန်",
+    "meaningEn": "governor",
+    "exampleJp": "新しい知事が福祉を充実させた。"
+  },
+  {
+    "no": 411,
+    "word": "応える",
+    "meaning": "တုံ့ပြန်သည်",
+    "meaningEn": "respond",
+    "exampleJp": "今度の知事は住民の期待に応えるだろう。"
+  },
+  {
+    "no": 412,
+    "word": "住民",
+    "meaning": "မြို့သူ / မြို့သား",
+    "meaningEn": "residents",
+    "exampleJp": "新しい施設ができて、住民の生活が変わった。"
+  },
+  {
+    "no": 413,
+    "word": "身分証明書",
+    "meaning": "နိုင်ငံသားကဒ်ပြား / သက်သေခံကဒ်ပြား",
+    "meaningEn": "identification",
+    "exampleJp": "図書館でカードを作る際は、身分証明書が必要だ。"
+  },
+  {
+    "no": 414,
+    "word": "生年月日",
+    "meaning": "မွေးနေ့ရက်",
+    "meaningEn": "birth date",
+    "exampleJp": "ここに生年月日を書いてください。"
+  },
+  {
+    "no": 415,
+    "word": "署名",
+    "meaning": "လက်မှတ်၊ လက်မှတ်ထိုးသည်",
+    "meaningEn": "signature",
+    "exampleJp": "こちらに、ご署名をお願いいたします。"
+  },
+  {
+    "no": 416,
+    "word": "修正する",
+    "meaning": "အမှန်ပြုပြင်သည်",
+    "meaningEn": "correction, fix",
+    "exampleJp": "住所が間違っているので、修正してください。"
+  },
+  {
+    "no": 417,
+    "word": "年金",
+    "meaning": "ပင်စင်",
+    "meaningEn": "pension",
+    "exampleJp": "国民は国に年金保険料を納めている。"
+  },
+  {
+    "no": 418,
+    "word": "施設",
+    "meaning": "ကူညီစောင့်ရှောက်တဲ့အဖွဲ့အစည်း",
+    "meaningEn": "facility",
+    "exampleJp": "市の新しい施設が、もうすぐできる。"
+  },
+  {
+    "no": 419,
+    "word": "ロッカー",
+    "meaning": "ပစ္စည်းသိမ်းဗီရို (သော့ခတ်ဗီရို)",
+    "meaningEn": "locker",
+    "exampleJp": "市のプールには無料で使えるロッカーがある。"
+  },
+  {
+    "no": 420,
+    "word": "建築",
+    "meaning": "ဆောက်လုပ်ရေး",
+    "meaningEn": "construction",
+    "exampleJp": "5年後に新しい区役所の建築が予定されている。"
+  },
+  {
+    "no": 421,
+    "word": "リニューアルする",
+    "meaning": "ပြန်လည်ပြင်ဆင်မွမ်းမံသည်",
+    "meaningEn": "renovation",
+    "exampleJp": "市民ホールがリニューアルされた。"
+  },
+  {
+    "no": 422,
+    "word": "近づける",
+    "meaning": "နီးကပ်အောင်လုပ်သည်",
+    "meaningEn": "get close",
+    "exampleJp": "ここは危ないので、子どもを近づけないでください。"
+  },
+  {
+    "no": 423,
+    "word": "福祉",
+    "meaning": "လူမှုဖူလုံခြင်း",
+    "meaningEn": "welfare",
+    "exampleJp": "この町は福祉が充実している。"
+  },
+  {
+    "no": 424,
+    "word": "年度",
+    "meaning": "ဘဏ္ဍာရေးနှစ်",
+    "meaningEn": "fiscal year",
+    "exampleJp": "4月から新しい年度が始まる。"
+  },
+  {
+    "no": 425,
+    "word": "交替",
+    "meaning": "အလှည့်ကျလဲလှယ်ခြင်း",
+    "meaningEn": "altered",
+    "exampleJp": "市役所の福祉の担当者が交替した。"
+  },
+  {
+    "no": 426,
+    "word": "収集",
+    "meaning": "စုဆောင်းခြင်း",
+    "meaningEn": "collection",
+    "exampleJp": "ごみ収集のルールを町のホームページで調べる。"
+  },
+  {
+    "no": 427,
+    "word": "配布",
+    "meaning": "ဝေငှခြင်း၊ ဖြန့်ဖြူးခြင်း",
+    "meaningEn": "handout",
+    "exampleJp": "区役所はごみ出しのルールのパンフレットを配布している。"
+  },
+  {
+    "no": 428,
+    "word": "処理する",
+    "meaning": "စီမံသည်",
+    "meaningEn": "manage",
+    "exampleJp": "自治体がこの地域のごみを処理している。"
+  },
+  {
+    "no": 429,
+    "word": "需要",
+    "meaning": "တောင်းဆိုမှု",
+    "meaningEn": "demand",
+    "exampleJp": "自治体は老人ホームの需要に応えられない。"
+  },
+  {
+    "no": 430,
+    "word": "提供する",
+    "meaning": "ထောက်ပံ့သည်",
+    "meaningEn": "provide",
+    "exampleJp": "役所は生活に必要な情報を提供している。"
+  },
+  {
+    "no": 431,
+    "word": "用途",
+    "meaning": "သုံးစွဲမှု",
+    "meaningEn": "usage",
+    "exampleJp": "役所では用途のわからない支出は認められない。"
+  },
+  {
+    "no": 432,
+    "word": "故郷",
+    "meaning": "မွေးရပ်မြေ",
+    "meaningEn": "hometown",
+    "exampleJp": "故郷の母から荷物が届いた。"
+  },
+  {
+    "no": 433,
+    "word": "地元",
+    "meaning": "① ယခင်ကနေခဲ့တဲ့နေရာ ② ဒေသခံ",
+    "meaningEn": "hometown/local area",
+    "exampleJp": "①帰省して、地元の友達と会うのが楽しみだ。②食料品は地元のスーパーで買う。"
+  },
+  {
+    "no": 434,
+    "word": "離れる",
+    "meaning": "ထွက်ခွာသည်",
+    "meaningEn": "leave/far apart",
+    "exampleJp": "①ふるさとを離れて、もう10年になる。②駅と商店街は、かなり離れている。"
+  },
+  {
+    "no": 435,
+    "word": "つかむ",
+    "meaning": "ဖမ်းဆုပ်သည်",
+    "meaningEn": "grasp/grab",
+    "exampleJp": "①日本でチャンスをつかんで、親に家を買いたい。②バスで隣にいた赤ちゃんが、私の腕をつかんだ。"
+  },
+  {
+    "no": 436,
+    "word": "帰省する",
+    "meaning": "အိမ်ပြန်သည်",
+    "meaningEn": "returning home",
+    "exampleJp": "夏休みと年末の年2回は帰省する。"
+  },
+  {
+    "no": 437,
+    "word": "アクセス",
+    "meaning": "သွားလာဆက်သွယ်မှု၊ ဝင်ရောက်အသုံးပြုခြင်း",
+    "meaningEn": "access/access",
+    "exampleJp": "①この地域は東京からのアクセスが悪い。②市のホームページにアクセスする。"
+  },
+  {
+    "no": 438,
+    "word": "改善",
+    "meaning": "တိုးတက်ကောင်းမွန်ခြင်း",
+    "meaningEn": "improvement",
+    "exampleJp": "子どもやお年寄りのために、町の交通が改善された。"
+  },
+  {
+    "no": 439,
+    "word": "行事",
+    "meaning": "အခမ်းအနားပွဲ၊ လုပ်ငန်းဆောင်တာ",
+    "meaningEn": "event",
+    "exampleJp": "私の国には、いろいろな行事がある。"
+  },
+  {
+    "no": 440,
+    "word": "はるか",
+    "meaning": "ဝေးလံသော",
+    "meaningEn": "distant/far away",
+    "exampleJp": "この地方の祭りははるか昔から続いている。"
+  },
+  {
+    "no": 441,
+    "word": "誇り",
+    "meaning": "ဂုဏ်၊ ပီတိဖြစ်ခြင်း",
+    "meaningEn": "pride",
+    "exampleJp": "自分のふるさとを誇りに思っている。"
+  },
+  {
+    "no": 442,
+    "word": "載る",
+    "meaning": "ပါဝင်လာသည်၊ ထည့်သွင်းသည် (သတင်းစာစသည်တို့တွင် ပါဝင်သည်)",
+    "meaningEn": "run, be posted in/on something",
+    "exampleJp": "新聞に私の国の記事が載っていて、うれしかった。"
+  },
+  {
+    "no": 443,
+    "word": "宣伝",
+    "meaning": "ကြော်ငြာစာ၊ ကြော်ငြာခြင်း",
+    "meaningEn": "advertisement",
+    "exampleJp": "ふるさとの良さを、もっと宣伝したい。"
+  },
+  {
+    "no": 444,
+    "word": "作成する",
+    "meaning": "ရေးဆွဲပြုလုပ်သည်၊ စီမံကိန်းရေးဆွဲသည်",
+    "meaningEn": "draft, making",
+    "exampleJp": "国の文化を紹介するポスターを作成した。"
+  },
+  {
+    "no": 445,
+    "word": "見慣れる",
+    "meaning": "မြင်ဖူးနေသည်",
+    "meaningEn": "be familiar with, get used to seeing",
+    "exampleJp": "国に帰ると、見慣れた景色が変わっていた。"
+  },
+  {
+    "no": 446,
+    "word": "近郊",
+    "meaning": "ဆင်ခြေဖုံးရပ်ကွက်",
+    "meaningEn": "suburb",
+    "exampleJp": "実家は東京の近郊にある。"
+  },
+  {
+    "no": 447,
+    "word": "描く",
+    "meaning": "① မြင်ယောင်သည် ② ပုံရေးဆွဲသည်",
+    "meaningEn": "portray/draw",
+    "exampleJp": "①国で日本の留学生活を夢に描いていた。②妹がふるさとの風景を描いて、送ってくれた。"
+  },
+  {
+    "no": 448,
+    "word": "若者",
+    "meaning": "လူငယ်",
+    "meaningEn": "young people",
+    "exampleJp": "私の故郷では若者が減少している。"
+  },
+  {
+    "no": 449,
+    "word": "Uターンする",
+    "meaning": "ပြန်လှည့်သည်",
+    "meaningEn": "U-turn/U-turn",
+    "exampleJp": "①大学を卒業して、Uターン就職した。②渋滞だ。次の角でUターンしよう。"
+  },
+  {
+    "no": 450,
+    "word": "行き来する",
+    "meaning": "သွားလိုက်လာလိုက်လုပ်သည်",
+    "meaningEn": "go back and forth",
+    "exampleJp": "月に数回、故郷と東京を行き来している。"
+  },
+  {
+    "no": 451,
+    "word": "担う",
+    "meaning": "တာဝန်ထမ်းဆောင်သည်",
+    "meaningEn": "to shoulder",
+    "exampleJp": "国の将来を担うために、日本に留学した。"
+  },
+  {
+    "no": 452,
+    "word": "行き先",
+    "meaning": "သွားရမည့်နေရာ",
+    "meaningEn": "destination",
+    "exampleJp": "ホームで電車の行き先を確認する。"
+  },
+  {
+    "no": 453,
+    "word": "方面",
+    "meaning": "ဘက်၊ ဦးတည်ရာဘက်",
+    "meaningEn": "direction",
+    "exampleJp": "東京方面の電車が止まっているそうだ。"
+  },
+  {
+    "no": 454,
+    "word": "行き帰り",
+    "meaning": "အသွားအပြန်",
+    "meaningEn": "going to and from",
+    "exampleJp": "学校への行き帰りはバスを利用している。"
+  },
+  {
+    "no": 455,
+    "word": "横断する",
+    "meaning": "ဖြတ်ကူးခြင်း",
+    "meaningEn": "cross",
+    "exampleJp": "車が行き来する道を横断するときは注意しよう。"
+  },
+  {
+    "no": 456,
+    "word": "通行する",
+    "meaning": "ဖြတ်သွားသည်",
+    "meaningEn": "pass",
+    "exampleJp": "この道は車は通行できない。"
+  },
+  {
+    "no": 457,
+    "word": "歩行者",
+    "meaning": "လမ်းလျှောက်သူ၊ ခြေကျင်လျှောက်သူ",
+    "meaningEn": "pedestrian",
+    "exampleJp": "歩行者がトラックにひかれた。"
+  },
+  {
+    "no": 458,
+    "word": "絶えず",
+    "meaning": "အဆက်မပြတ်",
+    "meaningEn": "constantly",
+    "exampleJp": "この道路は絶えず車が通っている。"
+  },
+  {
+    "no": 459,
+    "word": "手段",
+    "meaning": "နည်းလမ်း",
+    "meaningEn": "method",
+    "exampleJp": "ここへ行くには、どの交通手段が一番早いですか。"
+  },
+  {
+    "no": 460,
+    "word": "公共",
+    "meaning": "အများပြည်သူ",
+    "meaningEn": "public",
+    "exampleJp": "バスも電車も公共の交通手段だ。"
+  },
+  {
+    "no": 461,
+    "word": "運賃",
+    "meaning": "ယာဉ်စီးခ၊ ပို့ဆောင်ခ",
+    "meaningEn": "transportation fare",
+    "exampleJp": "日本は物だけでなく、運賃も高い。"
+  },
+  {
+    "no": 462,
+    "word": "つかまる",
+    "meaning": "ဖမ်းဆုပ်သည်",
+    "meaningEn": "hold on",
+    "exampleJp": "電車がゆれるので、つり革につかまった。"
+  },
+  {
+    "no": 463,
+    "word": "アナウンス",
+    "meaning": "ထုတ်ပြန်ကြေညာသည်",
+    "meaningEn": "announcement",
+    "exampleJp": "駅のアナウンスで事故を知った。"
+  },
+  {
+    "no": 464,
+    "word": "見合わせる",
+    "meaning": "ရွှေ့ဆိုင်းသည်၊ ဆိုင်းငံ့သည်",
+    "meaningEn": "postpone, suspend operations",
+    "exampleJp": "今、電車が運転を見合わせている。"
+  },
+  {
+    "no": 465,
+    "word": "乱れる",
+    "meaning": "ဖရိုဖရဲဖြစ်သည်",
+    "meaningEn": "fall into disorder",
+    "exampleJp": "①電車の到着時間がかなり乱れている。②最近、若者の日本語が乱れてきた。"
+  },
+  {
+    "no": 466,
+    "word": "再開する",
+    "meaning": "ပြန်လည်လုပ်ဆောင်သည်",
+    "meaningEn": "restart, resume",
+    "exampleJp": "しばらくして、運転が再開された。"
+  },
+  {
+    "no": 467,
+    "word": "ICカード",
+    "meaning": "အိုင်စီကတ် (သယ်ယူပို့ဆောင်ရေးကတ်)",
+    "meaningEn": "IC card",
+    "exampleJp": "電車でもバスでもICカードが便利だ。"
+  },
+  {
+    "no": 468,
+    "word": "免許",
+    "meaning": "လိုင်စင်",
+    "meaningEn": "license",
+    "exampleJp": "二十歳で車の運転免許を取った。"
+  },
+  {
+    "no": 469,
+    "word": "左右",
+    "meaning": "ဘယ်ညာ",
+    "meaningEn": "left and right",
+    "exampleJp": "自転車に乗ったら、左右をしっかり見て、交差点を曲がる。"
+  },
+  {
+    "no": 470,
+    "word": "直線",
+    "meaning": "လမ်းဖြောင့်၊ တဖြောင့်တည်း",
+    "meaningEn": "straight line",
+    "exampleJp": "直線の道では車がスピードを出しがちだ。"
+  },
+  {
+    "no": 471,
+    "word": "なだらかな",
+    "meaning": "ပြေပြစ်ချောမွေ့သော",
+    "meaningEn": "smooth, fluent",
+    "exampleJp": "事故現場はなだらかなカーブだった。"
+  },
+  {
+    "no": 472,
+    "word": "間隔",
+    "meaning": "ခြားထားသည့်အကွာအဝေး",
+    "meaningEn": "space",
+    "exampleJp": "高速道路では前の車と間隔をあけて走る。"
+  },
+  {
+    "no": 473,
+    "word": "スムーズな",
+    "meaning": "ချောမောသော",
+    "meaningEn": "smooth",
+    "exampleJp": "今日は渋滞もなく、車はスムーズに進んでいる。"
+  },
+  {
+    "no": 474,
+    "word": "指す",
+    "meaning": "ညွှန်ပြသည်",
+    "meaningEn": "point",
+    "exampleJp": "スピードメーターの針が120キロを指している。"
+  },
+  {
+    "no": 475,
+    "word": "のろのろ",
+    "meaning": "နှေးတိနှေးကွေး၊ နှေးသော",
+    "meaningEn": "slow/slowly",
+    "exampleJp": "前の車がのろのろ走っている。"
+  },
+  {
+    "no": 476,
+    "word": "ぐるぐる",
+    "meaning": "တပတ်ပြီးတပတ် (လည်ပတ်)၊ တရစ်ပြီးတရစ် (ချည်နှောင်)",
+    "meaningEn": "around and around",
+    "exampleJp": "道に迷って、同じ道をぐるぐる回った。"
+  },
+  {
+    "no": 477,
+    "word": "パンク",
+    "meaning": "ဘီးပေါက်ခြင်း",
+    "meaningEn": "flat tire",
+    "exampleJp": "高速道路でパンクしてしまった。"
+  },
+  {
+    "no": 478,
+    "word": "慎重な",
+    "meaning": "သတိကြီးသော",
+    "meaningEn": "cautiously",
+    "exampleJp": "車は慎重に運転するべきだ。"
+  },
+  {
+    "no": 479,
+    "word": "気を抜く",
+    "meaning": "အာရုံမစိုက်ခြင်း",
+    "meaningEn": "relax one's attention",
+    "exampleJp": "道がすいていても、気を抜いてはいけない。"
+  },
+  {
+    "no": 480,
+    "word": "生産",
+    "meaning": "ထုတ်လုပ်ခြင်း",
+    "meaningEn": "production",
+    "exampleJp": "私の田舎では米の生産が盛んだ。"
+  },
+  {
+    "no": 481,
+    "word": "供給",
+    "meaning": "ထောက်ပံ့မှု",
+    "meaningEn": "provision",
+    "exampleJp": "需要と供給のバランスは重要だ。"
+  },
+  {
+    "no": 482,
+    "word": "栽培",
+    "meaning": "စိုက်ပျိုးခြင်း",
+    "meaningEn": "cultivation",
+    "exampleJp": "この地域では、いちごを栽培している。"
+  },
+  {
+    "no": 483,
+    "word": "農家",
+    "meaning": "လယ်သမား",
+    "meaningEn": "farmer",
+    "exampleJp": "野菜は知り合いの農家から直接買っている。"
+  },
+  {
+    "no": 484,
+    "word": "作物",
+    "meaning": "ကောက်ပဲသီးနှံ၊ စိုက်ပျိုးသီးနှံ",
+    "meaningEn": "produce",
+    "exampleJp": "農家の人達は愛情を込めて作物を育てている。"
+  },
+  {
+    "no": 485,
+    "word": "漁業",
+    "meaning": "ငါးဖမ်းလုပ်ငန်း",
+    "meaningEn": "fishery",
+    "exampleJp": "父は漁業で一家を支えている。"
+  },
+  {
+    "no": 486,
+    "word": "栄える",
+    "meaning": "ဖွံ့ဖြိုးတိုးတက်သည်၊ ကြီးပွားသည်",
+    "meaningEn": "prosper",
+    "exampleJp": "この島は漁業で栄えている。"
+  },
+  {
+    "no": 487,
+    "word": "普及",
+    "meaning": "ကျယ်ပြန့်လာခြင်း",
+    "meaningEn": "proliferation",
+    "exampleJp": "コンピューターの普及で、IT産業は成長した。"
+  },
+  {
+    "no": 488,
+    "word": "急増する",
+    "meaning": "ရုတ်တရက်တိုးတက်လာသည်",
+    "meaningEn": "rapid increase",
+    "exampleJp": "この辺りは最近観光客が急増している。"
+  },
+  {
+    "no": 489,
+    "word": "情緒",
+    "meaning": "စိတ်ခံစားမှု",
+    "meaningEn": "atmosphere",
+    "exampleJp": "この町は情緒があるので、観光客が多く訪れる。"
+  },
+  {
+    "no": 490,
+    "word": "向上する",
+    "meaning": "တိုးတက်သည်",
+    "meaningEn": "improvement",
+    "exampleJp": "新しい技術で、この工場の生産性が向上した。"
+  },
+  {
+    "no": 491,
+    "word": "構成する",
+    "meaning": "ဖွဲ့စည်းတည်ဆောက်သည်",
+    "meaningEn": "structure",
+    "exampleJp": "地元の商品を開発するため、チームが構成された。"
+  },
+  {
+    "no": 492,
+    "word": "重視",
+    "meaning": "အလေးထားခြင်း",
+    "meaningEn": "emphasis, consideration",
+    "exampleJp": "A国では観光やサービス産業を重視している。"
+  },
+  {
+    "no": 493,
+    "word": "提案",
+    "meaning": "ဆင်ခြေသုံးသပ်ခြင်း",
+    "meaningEn": "suggestion",
+    "exampleJp": "地元の産業を生かした商品を提案する。"
+  },
+  {
+    "no": 494,
+    "word": "検討",
+    "meaning": "သုံးသပ်ခြင်း",
+    "meaningEn": "consideration",
+    "exampleJp": "私の会社では新しい工場の建設を検討している。"
+  },
+  {
+    "no": 495,
+    "word": "不可欠な",
+    "meaning": "မရှိမဖြစ်သော",
+    "meaningEn": "indispensable",
+    "exampleJp": "この国には新しい産業が不可欠だ。"
+  },
+  {
+    "no": 496,
+    "word": "妨げる",
+    "meaning": "နှောင့်ယှက်သည်၊ တားဆီးသည်",
+    "meaningEn": "prevent",
+    "exampleJp": "古いルールが新しい産業の発展を妨げている。"
+  },
+  {
+    "no": 497,
+    "word": "生える",
+    "meaning": "ပေါက်ရောက်ကြီးထွားသည်",
+    "meaningEn": "grow",
+    "exampleJp": "春になって、畑に雑草が生えてきた。"
+  },
+  {
+    "no": 498,
+    "word": "著しい",
+    "meaning": "ထူးကဲသော၊ ထင်ရှားပေါ်လွင်သော",
+    "meaningEn": "drastic",
+    "exampleJp": "1960年代の頃から機械工業が著しく進歩した。"
+  },
+  {
+    "no": 499,
+    "word": "参考",
+    "meaning": "မှီငြမ်းကိုးကားခြင်း",
+    "meaningEn": "reference",
+    "exampleJp": "このロボットは人間や動物の動きを参考にしている。"
+  },
+  {
+    "no": 500,
+    "word": "リスク",
+    "meaning": "နစ်နာဆုံးရှုံးမှု",
+    "meaningEn": "risk",
+    "exampleJp": "農業には常に自然災害というリスクがある。"
+  },
+  {
+    "no": 501,
+    "word": "現地",
+    "meaning": "အရပ်ဒေသ",
+    "meaningEn": "site",
+    "exampleJp": "A社は現地を調査して、新しい工場を建てた。"
+  }
+]

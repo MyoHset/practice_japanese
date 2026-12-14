@@ -118,6 +118,8 @@ class LibraryRepository {
             v.reading AS item_secondary,
             v.meaning_my AS item_meaning,
             NULL AS item_connection,
+            v.example_jp AS item_example_jp,
+            v.example_my AS item_example_my,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked
@@ -234,6 +236,8 @@ class LibraryRepository {
             v.reading AS item_secondary,
             v.meaning_my AS item_meaning,
             NULL AS item_connection,
+            v.example_jp AS item_example_jp,
+            v.example_my AS item_example_my,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked

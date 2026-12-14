@@ -1,0 +1,1934 @@
+[
+  {
+    "no": 502,
+    "word": "教わる",
+    "meaning": "သင်ယူသည်",
+    "meaningEn": "learn",
+    "exampleJp": "この学校で日本語だけでなく文化や習慣も教わった。"
+  },
+  {
+    "no": 503,
+    "word": "願書",
+    "meaning": "လျှောက်လွှာ",
+    "meaningEn": "application",
+    "exampleJp": "大学の願書を締め切りまでに提出する。"
+  },
+  {
+    "no": 504,
+    "word": "推薦する",
+    "meaning": "ထောက်ခံပေးသည်",
+    "meaningEn": "recommendation",
+    "exampleJp": "高校から大学に推薦してもらえることになった。"
+  },
+  {
+    "no": 505,
+    "word": "狙う",
+    "meaning": "ရည်မှန်းသည်၊ ရွယ်သည်",
+    "meaningEn": "aim for",
+    "exampleJp": "彼は有名な私立大学を狙っている。"
+  },
+  {
+    "no": 506,
+    "word": "意志",
+    "meaning": "စိတ်ဆန္ဒ",
+    "meaningEn": "will",
+    "exampleJp": "弟は強い意志で留学を決めた。"
+  },
+  {
+    "no": 507,
+    "word": "開始する",
+    "meaning": "စတင်သည်",
+    "meaningEn": "start",
+    "exampleJp": "この学校は9時に授業を開始する。"
+  },
+  {
+    "no": 508,
+    "word": "通常",
+    "meaning": "သာမန်အားဖြင့်",
+    "meaningEn": "usual/usually",
+    "exampleJp": "学校は通常、土日と祝日が休みだ。（副）"
+  },
+  {
+    "no": 509,
+    "word": "担任",
+    "meaning": "အတန်းပိုင်",
+    "meaningEn": "homeroom teacher",
+    "exampleJp": "私のクラスの担任は小林先生だ。"
+  },
+  {
+    "no": 510,
+    "word": "受け持つ",
+    "meaning": "တာဝန်ယူသည်",
+    "meaningEn": "in charge of",
+    "exampleJp": "田中先生は上級クラスを受け持っている。"
+  },
+  {
+    "no": 511,
+    "word": "委員",
+    "meaning": "ကိုယ်စားပြုခြင်း၊ ကော်မတီဝင်",
+    "meaningEn": "representative, officer",
+    "exampleJp": "今年はクラス委員になった。"
+  },
+  {
+    "no": 512,
+    "word": "なじむ",
+    "meaning": "ရင်းနှီးကျွမ်းဝင်လာသည်",
+    "meaningEn": "get used to",
+    "exampleJp": "学校生活に、やっとなじんできた。"
+  },
+  {
+    "no": 513,
+    "word": "充実",
+    "meaning": "ပြည့်စုံခြင်း",
+    "meaningEn": "fulfilling",
+    "exampleJp": "日本に留学して以来、毎日が充実している。"
+  },
+  {
+    "no": 514,
+    "word": "高等な",
+    "meaning": "အထက်တန်း၊ မြင့်သော",
+    "meaningEn": "superior/advanced",
+    "exampleJp": "日本で高等な技術を学びたい。（ナ形）"
+  },
+  {
+    "no": 515,
+    "word": "ステップ",
+    "meaning": "ခြေလှမ်း",
+    "meaningEn": "step/step",
+    "exampleJp": "①進学は夢へのステップだ。\n②バスのステップが低いと、高齢者が乗りやすい。"
+  },
+  {
+    "no": 516,
+    "word": "過程",
+    "meaning": "ဖြစ်စဉ်၊ လုပ်နည်းလုပ်ဟန်",
+    "meaningEn": "process",
+    "exampleJp": "仕事の過程を上司に報告する。"
+  },
+  {
+    "no": 517,
+    "word": "取り上げる",
+    "meaning": "တင်ပြသည်၊ ကောက်ယူသည်",
+    "meaningEn": "take up/take away",
+    "exampleJp": "①授業で日本の若者文化を取り上げた。\n②子どもからゲームを取り上げた。"
+  },
+  {
+    "no": 518,
+    "word": "欠ける",
+    "meaning": "ကျိုးပဲ့သည်၊ လိုအပ်သည်",
+    "meaningEn": "miss/chip/lack",
+    "exampleJp": "①彼が欠けたら、大会に出られない。\n②固いものを食べたら、歯が欠けた。\n③無断で休むなんて、常識に欠ける。"
+  },
+  {
+    "no": 519,
+    "word": "優秀な",
+    "meaning": "ထူးချွန်သော",
+    "meaningEn": "highly capable",
+    "exampleJp": "このクラスには優秀な学生が多い。"
+  },
+  {
+    "no": 520,
+    "word": "修了する",
+    "meaning": "ပြီးစီးသည်",
+    "meaningEn": "completion",
+    "exampleJp": "3月で日本語学校を修了する。"
+  },
+  {
+    "no": 521,
+    "word": "ふさわしい",
+    "meaning": "သင့်လျော်သော",
+    "meaningEn": "suitable, fitting, appropriate",
+    "exampleJp": "卒業式にふさわしい服装で出席する。"
+  },
+  {
+    "no": 522,
+    "word": "認識",
+    "meaning": "အသိစိတ်၊ အသိအမှတ်ပြုခြင်း",
+    "meaningEn": "realization",
+    "exampleJp": "学校では規則を守るように生徒に認識させる。"
+  },
+  {
+    "no": 523,
+    "word": "語学学校",
+    "meaning": "ဘာသာစကားကျောင်း",
+    "meaningEn": "language school",
+    "exampleJp": "東京の語学学校で勉強している。"
+  },
+  {
+    "no": 524,
+    "word": "学ぶ",
+    "meaning": "သင်ယူသည်",
+    "meaningEn": "learn",
+    "exampleJp": "日本で日本語と文化を学びたい。"
+  },
+  {
+    "no": 525,
+    "word": "学習",
+    "meaning": "သင်ယူခြင်း",
+    "meaningEn": "learning",
+    "exampleJp": "一日の学習時間は8時間くらいだ。"
+  },
+  {
+    "no": 526,
+    "word": "学力",
+    "meaning": "လေ့လာနိုင်သောအစွမ်း",
+    "meaningEn": "academic ability",
+    "exampleJp": "大学に進学できる学力をつけたい。"
+  },
+  {
+    "no": 527,
+    "word": "教養",
+    "meaning": "ပညာရေး",
+    "meaningEn": "education",
+    "exampleJp": "人には教養が必要だ。"
+  },
+  {
+    "no": 528,
+    "word": "参考書",
+    "meaning": "မှီငြမ်းကိုးကားရန်စာအုပ်",
+    "meaningEn": "reference book",
+    "exampleJp": "どの参考書がいいか、先生に教えていただいた。"
+  },
+  {
+    "no": 529,
+    "word": "書き込む",
+    "meaning": "ရေးချမှတ်သည်",
+    "meaningEn": "write down",
+    "exampleJp": "教科書に授業のメモを書き込む。"
+  },
+  {
+    "no": 530,
+    "word": "書き取る",
+    "meaning": "ရေးမှတ်သည်",
+    "meaningEn": "transcribe",
+    "exampleJp": "会話問題を聞いて書き取る。"
+  },
+  {
+    "no": 531,
+    "word": "記号",
+    "meaning": "သင်္ကေတ",
+    "meaningEn": "symbol",
+    "exampleJp": "記号の「※」は「こめじるし」と読む。"
+  },
+  {
+    "no": 532,
+    "word": "図",
+    "meaning": "ရုပ်ပုံ၊ ပုံ",
+    "meaningEn": "diagram",
+    "exampleJp": "遠藤先生は絵と図で、わかりやすく説明する。"
+  },
+  {
+    "no": 533,
+    "word": "下線",
+    "meaning": "အောက်လိုင်း",
+    "meaningEn": "underline",
+    "exampleJp": "教科書のキーワードに下線を引く。"
+  },
+  {
+    "no": 534,
+    "word": "法則",
+    "meaning": "ဥပဒေသ၊ နိယာမတရား",
+    "meaningEn": "law, rule",
+    "exampleJp": "インターネットで引力の法則について調べる。"
+  },
+  {
+    "no": 535,
+    "word": "志す",
+    "meaning": "စိတ်ဆုံးဖြတ်သည်၊ ရည်မှန်းသည်",
+    "meaningEn": "aspire",
+    "exampleJp": "学者を志して、努力を続ける。"
+  },
+  {
+    "no": 536,
+    "word": "徹夜",
+    "meaning": "ညလုံးပေါက်လုပ်ခြင်း",
+    "meaningEn": "all night",
+    "exampleJp": "昨日徹夜したので、今日はとても眠い。"
+  },
+  {
+    "no": 537,
+    "word": "上達する",
+    "meaning": "တိုးတက်သည်",
+    "meaningEn": "improvement",
+    "exampleJp": "半年で会話力が、かなり上達した。"
+  },
+  {
+    "no": 538,
+    "word": "こつこつと",
+    "meaning": "ကြိုးကြိုးစားစား၊ ဝီရိယရှိရှိ",
+    "meaningEn": "diligently",
+    "exampleJp": "①毎日こつこつと勉強を続けている。\n②靴の音がこつこつと響く。"
+  },
+  {
+    "no": 539,
+    "word": "地道な",
+    "meaning": "ပုံမှန်၊ တည်ငြိမ်သော",
+    "meaningEn": "steady, honest",
+    "exampleJp": "毎日、地道に日本語を勉強している。"
+  },
+  {
+    "no": 540,
+    "word": "根気",
+    "meaning": "ဇွဲလုံ့လစိတ်ရှည်ခြင်း",
+    "meaningEn": "patience",
+    "exampleJp": "単語は根気よく覚えよう。"
+  },
+  {
+    "no": 541,
+    "word": "効率的な",
+    "meaning": "စွမ်းရည်ရှိသော၊ ကျွမ်းကျင်သော၊ စွမ်းဆောင်နိုင်သော",
+    "meaningEn": "effective",
+    "exampleJp": "時間を上手に使って、効率的に勉強する。"
+  },
+  {
+    "no": 542,
+    "word": "旺盛な",
+    "meaning": "အားမာန်ပါသော၊ တက်ကြွသော",
+    "meaningEn": "heartily",
+    "exampleJp": "好奇心旺盛に新しいことを学ぶ。"
+  },
+  {
+    "no": 543,
+    "word": "基礎",
+    "meaning": "အခြေခံ",
+    "meaningEn": "basics",
+    "exampleJp": "日本語の基礎を、しっかり学びたい。"
+  },
+  {
+    "no": 544,
+    "word": "基本",
+    "meaning": "အခြေခံ",
+    "meaningEn": "fundamentals",
+    "exampleJp": "文法の基本を学んでから、会話を勉強する。"
+  },
+  {
+    "no": 545,
+    "word": "除く",
+    "meaning": "ဖယ်ရှားသည်",
+    "meaningEn": "aside from, excluding",
+    "exampleJp": "漢字を除けば、日本語の勉強は特に難しくない。"
+  },
+  {
+    "no": 546,
+    "word": "現状",
+    "meaning": "လက်ရှိအခြေအနေ",
+    "meaningEn": "current situation",
+    "exampleJp": "先生に、現状では希望の大学は難しいと言われた。"
+  },
+  {
+    "no": 547,
+    "word": "おろそかな",
+    "meaning": "ပျက်ကွက်သော၊ ပေါ့ဆသော၊ လျစ်လျူရှုသော",
+    "meaningEn": "neglecting",
+    "exampleJp": "学生は勉強をおろそかにしてはいけない。"
+  },
+  {
+    "no": 548,
+    "word": "可能な",
+    "meaning": "ဖြစ်နိုင်ခြင်း၊ ဖြစ်နိုင်သော",
+    "meaningEn": "possibility/possible",
+    "exampleJp": "努力すれば、不可能が可能になる。（名）\n頑張れば、何だって可能だ。（ナ形）"
+  },
+  {
+    "no": 549,
+    "word": "実現",
+    "meaning": "အကောင်အထည်ဖော်ခြင်း",
+    "meaningEn": "realization",
+    "exampleJp": "夢を実現するためには努力が必要だ。"
+  },
+  {
+    "no": 550,
+    "word": "混同",
+    "meaning": "ရောနှောခြင်း",
+    "meaningEn": "confusion",
+    "exampleJp": "似ている副詞は混同しやすい。"
+  },
+  {
+    "no": 551,
+    "word": "複数",
+    "meaning": "အများကြီး၊ ဗဟုဝုစ်ကိန်း",
+    "meaningEn": "several",
+    "exampleJp": "日本語の名詞には単数形も複数形もない。"
+  },
+  {
+    "no": 552,
+    "word": "活用",
+    "meaning": "အသုံးချခြင်း",
+    "meaningEn": "take advantage of",
+    "exampleJp": "言葉を調べるときは、スマホを活用している。"
+  },
+  {
+    "no": 553,
+    "word": "挑戦",
+    "meaning": "စိန်ခေါ်ခြင်း",
+    "meaningEn": "challenge",
+    "exampleJp": "今年、N2の試験に挑戦することにした。"
+  },
+  {
+    "no": 554,
+    "word": "範囲",
+    "meaning": "နယ်ပယ်၊ အတိုင်းအတာ",
+    "meaningEn": "area",
+    "exampleJp": "次の試験の範囲は広い。"
+  },
+  {
+    "no": 555,
+    "word": "パターン",
+    "meaning": "ပုံစံ၊ နည်းစနစ်",
+    "meaningEn": "pattern",
+    "exampleJp": "文法の問題には、いろいろなパターンがある。"
+  },
+  {
+    "no": 556,
+    "word": "あらゆる",
+    "meaning": "အမျိုးမျိုး၊ အားလုံး၊ အလုံးစုံ",
+    "meaningEn": "various",
+    "exampleJp": "試験前にあらゆるパターンの問題をやってみた。"
+  },
+  {
+    "no": 557,
+    "word": "課題",
+    "meaning": "ခေါင်းစဉ်၊ အကြောင်းအရာ",
+    "meaningEn": "topic/issue",
+    "exampleJp": "①小論文の課題は地球温暖化についてだった。\n②日本には改善すべき課題が多くある。"
+  },
+  {
+    "no": 558,
+    "word": "段落",
+    "meaning": "စာပိုဒ်",
+    "meaningEn": "paragraph",
+    "exampleJp": "最後の段落に重要なことが書かれている。"
+  },
+  {
+    "no": 559,
+    "word": "箇所",
+    "meaning": "နေရာ၊ အပိုင်း၊ အချက်",
+    "meaningEn": "place",
+    "exampleJp": "問題に訂正箇所があった。"
+  },
+  {
+    "no": 560,
+    "word": "用紙",
+    "meaning": "စာရွက်",
+    "meaningEn": "sheet",
+    "exampleJp": "問題と解答、2種類の用紙が配られた。"
+  },
+  {
+    "no": 561,
+    "word": "応用",
+    "meaning": "ထည့်သွင်းခြင်း",
+    "meaningEn": "application",
+    "exampleJp": "この問題は前に勉強した式を応用すれば、解ける。"
+  },
+  {
+    "no": 562,
+    "word": "選択",
+    "meaning": "ရွေးချယ်ခြင်း",
+    "meaningEn": "selection",
+    "exampleJp": "4つの中から一つを選択して、答えましょう。"
+  },
+  {
+    "no": 563,
+    "word": "当てはまる",
+    "meaning": "အကျုံးဝင်သည်၊ အံဝင်ခွင်ကျသည်၊ သင့်လျော်သည်",
+    "meaningEn": "fit",
+    "exampleJp": "次の言葉の中から当てはまるものを選びましょう。"
+  },
+  {
+    "no": 564,
+    "word": "述べる",
+    "meaning": "ဖော်ပြသည်",
+    "meaningEn": "say",
+    "exampleJp": "この段落で筆者が意見を述べている。"
+  },
+  {
+    "no": 565,
+    "word": "言い換える",
+    "meaning": "ပြန်ပြောင်းပြောသည်",
+    "meaningEn": "say differently",
+    "exampleJp": "次の言葉を別の言葉に言い換えましょう。"
+  },
+  {
+    "no": 566,
+    "word": "考え込む",
+    "meaning": "ချင့်ချိန်တွေးတောသည်",
+    "meaningEn": "get caught up in one's thoughts",
+    "exampleJp": "問題が難しくて、考え込んでしまった。"
+  },
+  {
+    "no": 567,
+    "word": "限る",
+    "meaning": "ကန့်သတ်သည်၊ အကောင်းဆုံးဖြစ်သည်",
+    "meaningEn": "limit",
+    "exampleJp": "①問題を解く時間は限られている。\n②夏はビールに限る。"
+  },
+  {
+    "no": 568,
+    "word": "紛らわしい",
+    "meaning": "ဆင်တူယိုးမှားဖြစ်သော",
+    "meaningEn": "confusing",
+    "exampleJp": "N2になると、紛らわしい選択肢も増えてくる。"
+  },
+  {
+    "no": 569,
+    "word": "さっぱり",
+    "meaning": "လုံးလုံး၊ လုံးဝ (...ဘူး)",
+    "meaningEn": "at all",
+    "exampleJp": "この問題は、いくら考えてもさっぱりわからない。"
+  },
+  {
+    "no": 570,
+    "word": "勘",
+    "meaning": "ဖြတ်ထိုးဉာဏ်",
+    "meaningEn": "hunch",
+    "exampleJp": "わからない問題は勘を働かせて答える。"
+  },
+  {
+    "no": 571,
+    "word": "本番",
+    "meaning": "တကယ့်အချိန်",
+    "meaningEn": "real stage, real part",
+    "exampleJp": "試験の本番が近づいてきて、緊張している。"
+  },
+  {
+    "no": 572,
+    "word": "迫る",
+    "meaning": "ချဉ်းကပ်သည်၊ နီးကပ်သည်",
+    "meaningEn": "approach",
+    "exampleJp": "①試験の日が迫ってきた。\n②彼に危険が迫っている。"
+  },
+  {
+    "no": 573,
+    "word": "必死な",
+    "meaning": "အစွမ်းကုန်၊ သဲသဲမဲမဲ",
+    "meaningEn": "desperate",
+    "exampleJp": "合格を目指して、必死に頑張った。"
+  },
+  {
+    "no": 574,
+    "word": "いっせいに",
+    "meaning": "တစ်ပြိုင်တည်း၊ ပြိုင်တူ၊ တစ်ချိန်တည်းမှာ",
+    "meaningEn": "all at once",
+    "exampleJp": "受験生はいっせいに問題を読み始めた。"
+  },
+  {
+    "no": 575,
+    "word": "終了",
+    "meaning": "ပြီးဆုံးခြင်း",
+    "meaningEn": "finished",
+    "exampleJp": "「終わりです」という声で、試験が終了した。"
+  },
+  {
+    "no": 576,
+    "word": "回収する",
+    "meaning": "ပြန်သိမ်းယူသည်",
+    "meaningEn": "retrieve, collect",
+    "exampleJp": "試験終了後、問題用紙と解答用紙が回収された。"
+  },
+  {
+    "no": 577,
+    "word": "採点",
+    "meaning": "အမှတ်ပေးခြင်း",
+    "meaningEn": "grade",
+    "exampleJp": "採点はコンピューターで行われる。"
+  },
+  {
+    "no": 578,
+    "word": "確実な",
+    "meaning": "သေချာသော",
+    "meaningEn": "definitely",
+    "exampleJp": "彼なら、合格は確実だと思う。"
+  },
+  {
+    "no": 579,
+    "word": "受講する",
+    "meaning": "အတန်းတက်ရောက်သည်",
+    "meaningEn": "attending the lecture",
+    "exampleJp": "田中教授の講義を受講することにした。"
+  },
+  {
+    "no": 580,
+    "word": "書き留める",
+    "meaning": "ချရေးသည်",
+    "meaningEn": "write down",
+    "exampleJp": "講義の内容を、しっかり書き留める。"
+  },
+  {
+    "no": 581,
+    "word": "目標",
+    "meaning": "ဦးတည်ချက်၊ ပန်းတိုင်",
+    "meaningEn": "goal, target",
+    "exampleJp": "経営学を学び、会社を経営するのが私の目標だ。"
+  },
+  {
+    "no": 582,
+    "word": "心構え",
+    "meaning": "စိတ်ကိုပြင်ဆင်ထားခြင်း",
+    "meaningEn": "frame of mind",
+    "exampleJp": "大学では積極的に学ぼうとする心構えが必要だ。"
+  },
+  {
+    "no": 583,
+    "word": "学問",
+    "meaning": "သင်ယူလေ့လာခြင်း",
+    "meaningEn": "learning, study",
+    "exampleJp": "大学は学問の場である。"
+  },
+  {
+    "no": 584,
+    "word": "分野",
+    "meaning": "ပညာရေးနယ်ပယ်",
+    "meaningEn": "field",
+    "exampleJp": "この大学は科学の分野で知られている。"
+  },
+  {
+    "no": 585,
+    "word": "取り組む",
+    "meaning": "ထိတွေ့သည်၊ အာရုံစိုက်သည်",
+    "meaningEn": "engage",
+    "exampleJp": "来年は新しい研究に取り組みたい。"
+  },
+  {
+    "no": 586,
+    "word": "意欲",
+    "meaning": "လုပ်ချင်တဲ့စိတ်",
+    "meaningEn": "enthusiasm",
+    "exampleJp": "この大学には意欲がある学生が多い。"
+  },
+  {
+    "no": 587,
+    "word": "思いつく",
+    "meaning": "အကြံရသည်",
+    "meaningEn": "come up with",
+    "exampleJp": "セミナーに参加して、論文のテーマを思いついた。"
+  },
+  {
+    "no": 588,
+    "word": "発明",
+    "meaning": "တီထွင်ခြင်း",
+    "meaningEn": "invention",
+    "exampleJp": "社会に役立つ機械を発明したい。"
+  },
+  {
+    "no": 589,
+    "word": "分析",
+    "meaning": "ခွဲခြမ်းစိတ်ဖြာခြင်း",
+    "meaningEn": "analysis",
+    "exampleJp": "データを分析して、結果をレポートにまとめる。"
+  },
+  {
+    "no": 590,
+    "word": "継続",
+    "meaning": "ဆက်လက်လုပ်ဆောင်ခြင်း",
+    "meaningEn": "continuity",
+    "exampleJp": "この研究は継続する価値がある。"
+  },
+  {
+    "no": 591,
+    "word": "ほんの",
+    "meaning": "အနည်းငယ်မျှသာ၊ မဆိုစလောက်",
+    "meaningEn": "just",
+    "exampleJp": "前回はほんの少し点が足らず、不合格だった。"
+  },
+  {
+    "no": 592,
+    "word": "受け入れる",
+    "meaning": "လက်ခံခြင်း",
+    "meaningEn": "accept",
+    "exampleJp": "最近では、ほとんどの大学で留学生を受け入れている。"
+  },
+  {
+    "no": 593,
+    "word": "キャンパス",
+    "meaning": "တက္ကသိုလ်ကျောင်းဝင်း",
+    "meaningEn": "campus",
+    "exampleJp": "この大学のキャンパスは、とても活気がある。"
+  },
+  {
+    "no": 594,
+    "word": "休講",
+    "meaning": "အတန်းပိတ်/ဖျက်ခြင်း",
+    "meaningEn": "canceled class",
+    "exampleJp": "先生の都合で今日は休講になった。"
+  },
+  {
+    "no": 595,
+    "word": "講師",
+    "meaning": "သင်ကြားပို့ချသူ",
+    "meaningEn": "lecturer",
+    "exampleJp": "大学には個性的な講師も多い。"
+  },
+  {
+    "no": 596,
+    "word": "学会",
+    "meaning": "ပညာရေးဆွေးနွေးပွဲ",
+    "meaningEn": "academic conference",
+    "exampleJp": "先週、日本語の学会に出席した。"
+  },
+  {
+    "no": 597,
+    "word": "わずか",
+    "meaning": "အနည်းငယ်မျှသာဖြစ်သော",
+    "meaningEn": "few/only little bit",
+    "exampleJp": "このゼミに入れる学生は、ごくわずかだ。（ナ形）"
+  },
+  {
+    "no": 598,
+    "word": "論理的な",
+    "meaning": "အကျိုးအကြောင်းသင့်လျော်သော",
+    "meaningEn": "logical",
+    "exampleJp": "日本語で論理的な文を書くのは大変だ。"
+  },
+  {
+    "no": 599,
+    "word": "論じる",
+    "meaning": "ဝေဖန်ပြောဆိုသည်၊ ငြင်းခုံသည်",
+    "meaningEn": "argue, reason",
+    "exampleJp": "経済問題に関する意見を論じる。"
+  },
+  {
+    "no": 600,
+    "word": "引用",
+    "meaning": "အကိုးအကား",
+    "meaningEn": "quote",
+    "exampleJp": "他人の論文を引用するときにはルールがある。"
+  },
+  {
+    "no": 601,
+    "word": "訳す",
+    "meaning": "ဘာသာပြန်သည်",
+    "meaningEn": "translate",
+    "exampleJp": "論文を英語に訳して、雑誌で発表する。"
+  },
+  {
+    "no": 602,
+    "word": "編集する",
+    "meaning": "တည်းဖြတ်သည်",
+    "meaningEn": "edit",
+    "exampleJp": "この文は少し編集が必要だ。"
+  },
+  {
+    "no": 603,
+    "word": "要旨",
+    "meaning": "အကျဉ်းချုပ်",
+    "meaningEn": "summary",
+    "exampleJp": "レポートの要旨を800字程度にまとめた。"
+  },
+  {
+    "no": 604,
+    "word": "明確な",
+    "meaning": "ပြတ်သားတိကျသော",
+    "meaningEn": "clear",
+    "exampleJp": "論文では言いたいことを明確にすることが重要だ。"
+  },
+  {
+    "no": 605,
+    "word": "挙げる",
+    "meaning": "နမူနာပြသည်၊ တင်ပြသည်",
+    "meaningEn": "raise, name",
+    "exampleJp": "具体的な例を挙げて、論文の主張をサポートする。"
+  },
+  {
+    "no": 606,
+    "word": "用いる",
+    "meaning": "အသုံးပြုသည်",
+    "meaningEn": "use",
+    "exampleJp": "データを用いて、問題を分析する。"
+  },
+  {
+    "no": 607,
+    "word": "手書き",
+    "meaning": "လက်ရေး",
+    "meaningEn": "handwritten",
+    "exampleJp": "手書きのレポートは受け付けません。"
+  },
+  {
+    "no": 608,
+    "word": "一気に",
+    "meaning": "တချက်တည်း၊ တပြိုင်တည်း",
+    "meaningEn": "all at once",
+    "exampleJp": "レポートを二日で一気に書いた。"
+  },
+  {
+    "no": 609,
+    "word": "完成",
+    "meaning": "ပြီးမြောက်ခြင်း",
+    "meaningEn": "completion",
+    "exampleJp": "何度も書き直して、やっとレポートが完成した。"
+  },
+  {
+    "no": 610,
+    "word": "起動する",
+    "meaning": "စတင်လုပ်ဆောင်သည်",
+    "meaningEn": "start",
+    "exampleJp": "パソコンを起動する。"
+  },
+  {
+    "no": 611,
+    "word": "本体",
+    "meaning": "ပင်မစက်ကိုယ်ထည်",
+    "meaningEn": "main unit",
+    "exampleJp": "このパソコンの本体は日本製だ。"
+  },
+  {
+    "no": 612,
+    "word": "キーボード",
+    "meaning": "ကီးဘုတ်",
+    "meaningEn": "keyboard",
+    "exampleJp": "彼はキーボードを見ずに入力できる。"
+  },
+  {
+    "no": 613,
+    "word": "ディスプレイ",
+    "meaning": "ဖန်သားပြင် (မော်နီတာ)",
+    "meaningEn": "display",
+    "exampleJp": "大きなディスプレイだと、画面が見やすい。"
+  },
+  {
+    "no": 614,
+    "word": "接続する",
+    "meaning": "ချိတ်ဆက်သည်",
+    "meaningEn": "connection",
+    "exampleJp": "インターネットに接続して、検索する。"
+  },
+  {
+    "no": 615,
+    "word": "検索する",
+    "meaning": "ရှာဖွေသည်",
+    "meaningEn": "search",
+    "exampleJp": "日本語研究の論文を検索する。"
+  },
+  {
+    "no": 616,
+    "word": "転送する",
+    "meaning": "တဆင့်ပြန်ပို့သည်",
+    "meaningEn": "forward",
+    "exampleJp": "役に立ちそうな情報を友人に転送した。"
+  },
+  {
+    "no": 617,
+    "word": "文書",
+    "meaning": "စာပိုဒ်၊ စာကြောင်း",
+    "meaningEn": "sentence",
+    "exampleJp": "パソコンで文書を作る。"
+  },
+  {
+    "no": 618,
+    "word": "設定する",
+    "meaning": "ဆက်တင်လုပ်သည် (Setting လုပ်သည်)",
+    "meaningEn": "setup",
+    "exampleJp": "文字の設定を、もう少し大きくする。"
+  },
+  {
+    "no": 619,
+    "word": "余白",
+    "meaning": "အလွတ်နေရာ",
+    "meaningEn": "margin",
+    "exampleJp": "上下の余白を2センチにする。"
+  },
+  {
+    "no": 620,
+    "word": "フォント",
+    "meaning": "ဖောင့် (စာလုံးပုံစံ)",
+    "meaningEn": "font",
+    "exampleJp": "細いフォントを選んで、メールを書く。"
+  },
+  {
+    "no": 621,
+    "word": "カーソル",
+    "meaning": "ကာဆာ (မောက်စ်မြား)",
+    "meaningEn": "cursor",
+    "exampleJp": "カーソルが、うまく動かない。"
+  },
+  {
+    "no": 622,
+    "word": "改行",
+    "meaning": "တစ်ကြောင်းခြားခြင်း",
+    "meaningEn": "new sentence",
+    "exampleJp": "文章が読みやすいように改行する。"
+  },
+  {
+    "no": 623,
+    "word": "区切る",
+    "meaning": "ခွဲခြားသည်",
+    "meaningEn": "separate",
+    "exampleJp": "段落を区切るときには、改行して1字下げる。"
+  },
+  {
+    "no": 624,
+    "word": "貼り付ける",
+    "meaning": "ကူးထည့်သည် (Paste လုပ်သည်)",
+    "meaningEn": "paste",
+    "exampleJp": "画像をコピーして、新規ファイルに貼り付ける。"
+  },
+  {
+    "no": 625,
+    "word": "強調",
+    "meaning": "အလေးအနက်ပြုခြင်း",
+    "meaningEn": "emphasize",
+    "exampleJp": "文章の中で強調したい文字を太くする。"
+  },
+  {
+    "no": 626,
+    "word": "拡大",
+    "meaning": "အကြီးတိုးချဲ့ခြင်း",
+    "meaningEn": "enlarge",
+    "exampleJp": "写真を少し拡大して、保存する。"
+  },
+  {
+    "no": 627,
+    "word": "消去",
+    "meaning": "ဖျက်ပစ်ခြင်း (delete လုပ်ခြင်း)",
+    "meaningEn": "delete",
+    "exampleJp": "過去のメールを消去した。"
+  },
+  {
+    "no": 628,
+    "word": "上書き保存",
+    "meaning": "ထပ်ရေးသိမ်းဆည်းခြင်း (overwrite လုပ်ခြင်း)",
+    "meaningEn": "overwrite save",
+    "exampleJp": "作った文書を上書き保存した。"
+  },
+  {
+    "no": 629,
+    "word": "順序",
+    "meaning": "အစဉ်လိုက်",
+    "meaningEn": "order",
+    "exampleJp": "スマホのアイコンの順序を並び替える。"
+  },
+  {
+    "no": 630,
+    "word": "印刷",
+    "meaning": "ပရင့်ထုတ်ခြင်း (print ထုတ်ခြင်း)",
+    "meaningEn": "print",
+    "exampleJp": "完成した文書を印刷する。"
+  },
+  {
+    "no": 631,
+    "word": "プリンター",
+    "meaning": "ပရင်တာ",
+    "meaningEn": "printer",
+    "exampleJp": "最近、プリンターの調子が悪い。"
+  },
+  {
+    "no": 632,
+    "word": "インク",
+    "meaning": "မင်",
+    "meaningEn": "ink",
+    "exampleJp": "インクが少なくなってきたので、買っておこう。"
+  },
+  {
+    "no": 633,
+    "word": "求人",
+    "meaning": "အလုပ်ခေါ်ခြင်း",
+    "meaningEn": "employment offers",
+    "exampleJp": "求人のサイトをチェックする。"
+  },
+  {
+    "no": 634,
+    "word": "志望",
+    "meaning": "မျှော်လင့်ချက်၊ ဆန္ဒ",
+    "meaningEn": "desire",
+    "exampleJp": "A社の営業を志望している。"
+  },
+  {
+    "no": 635,
+    "word": "エントリー",
+    "meaning": "လျှောက်ထားခြင်း",
+    "meaningEn": "apply",
+    "exampleJp": "いくつかの企業にエントリーした。"
+  },
+  {
+    "no": 636,
+    "word": "携わる",
+    "meaning": "ပါဝင်သည်၊ ပတ်သက်သည်",
+    "meaningEn": "take part, be involved",
+    "exampleJp": "福祉の仕事に携わりたい。"
+  },
+  {
+    "no": 637,
+    "word": "生かす",
+    "meaning": "အသက်ရှင်စေသည်၊ လက်တွေ့အသုံးချသည်",
+    "meaningEn": "take advantage of",
+    "exampleJp": "専門が生かせる仕事をしたい。"
+  },
+  {
+    "no": 638,
+    "word": "貴社",
+    "meaning": "သင့်ကုမ္ပဏီ",
+    "meaningEn": "your esteemed company",
+    "exampleJp": "ぜひ、貴社で働かせていただきたいです。"
+  },
+  {
+    "no": 639,
+    "word": "御中",
+    "meaning": "ကုမ္ပဏီ/အဖွဲ့အစည်းသို့ (ယဉ်ကျေးစွာလိပ်မူရာတွင်သုံးသော အသုံးအနှုန်း)",
+    "meaningEn": "and Company; Messrs; for the attention of ...",
+    "exampleJp": "会社への手紙には会社名の後に「御中」と書く。"
+  },
+  {
+    "no": 640,
+    "word": "動機",
+    "meaning": "အကြောင်းအရင်း၊ ရည်ရွယ်ချက်",
+    "meaningEn": "motive",
+    "exampleJp": "面接で志望の動機をうまく伝える。"
+  },
+  {
+    "no": 641,
+    "word": "熱意",
+    "meaning": "စိတ်အားထက်သန်မှု",
+    "meaningEn": "enthusiasm",
+    "exampleJp": "面接では入社したいという熱意を見せた。"
+  },
+  {
+    "no": 642,
+    "word": "学歴",
+    "meaning": "ပညာရေးရာဇဝင်",
+    "meaningEn": "academic background",
+    "exampleJp": "履歴書に学歴や資格を書く。"
+  },
+  {
+    "no": 643,
+    "word": "不問",
+    "meaning": "မဖော်ပြခြင်း၊ မလိုအပ်ခြင်း၊ ကိစ္စမရှိခြင်း",
+    "meaningEn": "unmentioned",
+    "exampleJp": "求人広告に経験不問と書いてある。"
+  },
+  {
+    "no": 644,
+    "word": "制限する",
+    "meaning": "သတ်မှတ်သည်၊ ကန့်သတ်သည်",
+    "meaningEn": "limit",
+    "exampleJp": "求人広告に年齢の制限は書いていない。"
+  },
+  {
+    "no": 645,
+    "word": "特技",
+    "meaning": "အထူးအရည်အချင်း၊ အားသာချက်",
+    "meaningEn": "one's strong point, special ability",
+    "exampleJp": "私の趣味・特技は、テニスと料理です。"
+  },
+  {
+    "no": 646,
+    "word": "協調",
+    "meaning": "ပူးပေါင်းလုပ်ဆောင်ခြင်း၊ တက်ညီလက်ညီလုပ်ခြင်း",
+    "meaningEn": "cooperation",
+    "exampleJp": "面接では、同僚と協調できるかをチェックされる。"
+  },
+  {
+    "no": 647,
+    "word": "肝心な",
+    "meaning": "အဓိကကျသော၊ အရေးပါသော",
+    "meaningEn": "vital",
+    "exampleJp": "日本の会社では協調性が肝心だ。"
+  },
+  {
+    "no": 648,
+    "word": "精一杯",
+    "meaning": "အစွမ်းကုန်",
+    "meaningEn": "to the best of my ability",
+    "exampleJp": "志望の会社に採用されたら、精一杯頑張りたい。"
+  },
+  {
+    "no": 649,
+    "word": "アピールする",
+    "meaning": "ခိုင်မာထုတ်ဖော်ပြောသည်",
+    "meaningEn": "appeal",
+    "exampleJp": "面接で上手に自分をアピールできるか心配だ。"
+  },
+  {
+    "no": 650,
+    "word": "対応",
+    "meaning": "အဖြေပေးခြင်း၊ တုံ့ပြန်ခြင်း",
+    "meaningEn": "respond",
+    "exampleJp": "面接の質問に、しっかり対応できたと思う。"
+  },
+  {
+    "no": 651,
+    "word": "合同",
+    "meaning": "ပူးပေါင်းမှု၊ စုပေါင်းစည်းခြင်း",
+    "meaningEn": "joint",
+    "exampleJp": "いろいろな企業の合同説明会に参加した。"
+  },
+  {
+    "no": 652,
+    "word": "望ましい",
+    "meaning": "လိုလားသော၊ သင့်လျော်သော",
+    "meaningEn": "desirable",
+    "exampleJp": "この会社では語学のできる人が望ましいそうだ。"
+  },
+  {
+    "no": 653,
+    "word": "好ましい",
+    "meaning": "နှစ်လိုဖွယ်ကောင်းသော၊ သင့်တော်သော",
+    "meaningEn": "preferable",
+    "exampleJp": "面接には黒か紺のスーツが好ましい。"
+  },
+  {
+    "no": 654,
+    "word": "公平",
+    "meaning": "တရားမျှတသော",
+    "meaningEn": "fair/fair",
+    "exampleJp": "この会社の採用は公平に決められる。"
+  },
+  {
+    "no": 655,
+    "word": "せめて",
+    "meaning": "အနည်းဆုံးတော့",
+    "meaningEn": "at least",
+    "exampleJp": "せめて、一社だけでも内定が欲しい。"
+  },
+  {
+    "no": 656,
+    "word": "受け取る",
+    "meaning": "လက်ခံသည်",
+    "meaningEn": "receive",
+    "exampleJp": "第一志望だった企業から、通知を受け取った。"
+  },
+  {
+    "no": 657,
+    "word": "内定する",
+    "meaning": "အလုပ်ခန့်သည်",
+    "meaningEn": "official job offer",
+    "exampleJp": "三つの会社から内定をもらった。"
+  },
+  {
+    "no": 658,
+    "word": "辞退",
+    "meaning": "ရပိုင်ခွင့်ကိုငြင်းပယ်ခြင်း၊ စွန့်လွှတ်ခြင်း",
+    "meaningEn": "decline",
+    "exampleJp": "第一志望の会社以外は、すぐに辞退した。"
+  },
+  {
+    "no": 659,
+    "word": "契約",
+    "meaning": "စာချုပ်ချုပ်ဆိုခြင်း",
+    "meaningEn": "contract",
+    "exampleJp": "希望していた会社と契約できて、うれしい。"
+  },
+  {
+    "no": 660,
+    "word": "入社",
+    "meaning": "အလုပ်ဝင်ခြင်း",
+    "meaningEn": "joining the company",
+    "exampleJp": "4月の入社が、とても楽しみだ。"
+  },
+  {
+    "no": 661,
+    "word": "心得る",
+    "meaning": "နားလည်သဘောပေါက်သည်၊ တာဝန်ကိုလက်ခံသည်",
+    "meaningEn": "be aware of",
+    "exampleJp": "社会人と学生との違いを心得ておく。"
+  },
+  {
+    "no": 662,
+    "word": "社会人",
+    "meaning": "ကိုယ်ပိုင်ရပ်တည်နေသောသူ",
+    "meaningEn": "an adult, a full-fledged member of society",
+    "exampleJp": "先輩から社会人としての心得を教わる。"
+  },
+  {
+    "no": 663,
+    "word": "自覚",
+    "meaning": "ကိုယ့်ဟာကိုယ်သိခြင်း",
+    "meaningEn": "self-awareness",
+    "exampleJp": "就職後は社会人としての自覚を持とう。"
+  },
+  {
+    "no": 664,
+    "word": "いよいよ",
+    "meaning": "မကြာခင်အတောအတွင်းမှာ၊ နောက်ဆုံးတော့",
+    "meaningEn": "finally",
+    "exampleJp": "いよいよ、春から社会人だ。"
+  },
+  {
+    "no": 665,
+    "word": "大企業",
+    "meaning": "ကုမ္ပဏီကြီးများ",
+    "meaningEn": "large companies",
+    "exampleJp": "日本の企業のうち、大企業は0.3パーセントだ。"
+  },
+  {
+    "no": 666,
+    "word": "大手",
+    "meaning": "အရေးပါခြင်း၊ ကုမ္ပဏီကြီး",
+    "meaningEn": "major",
+    "exampleJp": "A社は大手ではないが、有名な会社だ。"
+  },
+  {
+    "no": 667,
+    "word": "代表",
+    "meaning": "ကိုယ်စားလှယ်",
+    "meaningEn": "representative",
+    "exampleJp": "私の会社は日本を代表するメーカーの一つだ。"
+  },
+  {
+    "no": 668,
+    "word": "民間",
+    "meaning": "ပုဂ္ဂလိက",
+    "meaningEn": "private sector",
+    "exampleJp": "公務員ではなく、民間の企業で働きたい。"
+  },
+  {
+    "no": 669,
+    "word": "組織",
+    "meaning": "အဖွဲ့အစည်း",
+    "meaningEn": "organization",
+    "exampleJp": "大企業は多くの組織で構成されている。"
+  },
+  {
+    "no": 670,
+    "word": "従業員",
+    "meaning": "အလုပ်သမား",
+    "meaningEn": "employee",
+    "exampleJp": "この会社の従業員は約1,000人だ。"
+  },
+  {
+    "no": 671,
+    "word": "新入社員",
+    "meaning": "ဝန်ထမ်းအသစ်",
+    "meaningEn": "new employee",
+    "exampleJp": "4月には新入社員の研修が行われる。"
+  },
+  {
+    "no": 672,
+    "word": "派遣社員",
+    "meaning": "ယာယီဝန်ထမ်း",
+    "meaningEn": "temporary employee",
+    "exampleJp": "A社は派遣社員ではなく、正社員を希望している。"
+  },
+  {
+    "no": 673,
+    "word": "オーナー",
+    "meaning": "ပိုင်ရှင်",
+    "meaningEn": "owner",
+    "exampleJp": "彼は社長でもあり、オーナーでもある。"
+  },
+  {
+    "no": 674,
+    "word": "重役",
+    "meaning": "အရေးကြီးအမှုဆောင်အရာရှိ၊ ကုမ္ပဏီဒါရိုက်တာများ",
+    "meaningEn": "executive",
+    "exampleJp": "新入社員なので、なかなか重役と会う機会がない。"
+  },
+  {
+    "no": 675,
+    "word": "オフィス",
+    "meaning": "ရုံး၊ ရုံးခန်း",
+    "meaningEn": "office",
+    "exampleJp": "オフィスが郊外に移転した。"
+  },
+  {
+    "no": 676,
+    "word": "支給する",
+    "meaning": "လစာပေးသည်၊ ပေးကမ်းသည်",
+    "meaningEn": "provision",
+    "exampleJp": "給料は月末に支給される。"
+  },
+  {
+    "no": 677,
+    "word": "出世",
+    "meaning": "အောင်မြင်မှု၊ ရာထူးတက်ခြင်း",
+    "meaningEn": "climbing the corporate ladder",
+    "exampleJp": "出世して、社長になりたい。"
+  },
+  {
+    "no": 678,
+    "word": "昇進",
+    "meaning": "ရာထူးတက်ခြင်း",
+    "meaningEn": "promotion",
+    "exampleJp": "課長が部長に昇進した。"
+  },
+  {
+    "no": 679,
+    "word": "転勤",
+    "meaning": "တာဝန်ကျနေရာပြောင်းခြင်း",
+    "meaningEn": "relocation",
+    "exampleJp": "うちの会社は転勤が多い。"
+  },
+  {
+    "no": 680,
+    "word": "赴任",
+    "meaning": "သွားရောက်တာဝန်ထမ်းဆောင်ခြင်း",
+    "meaningEn": "take up the post",
+    "exampleJp": "家族を残して、大阪支社へ赴任する。"
+  },
+  {
+    "no": 681,
+    "word": "有給休暇",
+    "meaning": "လစာမဖြတ်သောနားခွင့်၊ လစာပြည့်နားခွင့်",
+    "meaningEn": "paid leave",
+    "exampleJp": "この会社は有給休暇が取りやすい。"
+  },
+  {
+    "no": 682,
+    "word": "人事",
+    "meaning": "ဝန်ထမ်းရေးရာကိစ္စ",
+    "meaningEn": "personnel",
+    "exampleJp": "ある日、人事の担当者に呼ばれた。"
+  },
+  {
+    "no": 683,
+    "word": "人材",
+    "meaning": "ပါရမီရှိသူ၊ ကျွမ်းကျင်သူ",
+    "meaningEn": "talented persons",
+    "exampleJp": "A社には今年も優秀な人材が集まった。"
+  },
+  {
+    "no": 684,
+    "word": "人手",
+    "meaning": "လူအင်အား",
+    "meaningEn": "manpower",
+    "exampleJp": "会社が忙しくなり、人手が足りない。"
+  },
+  {
+    "no": 685,
+    "word": "モニター",
+    "meaning": "စမ်းသပ်သုံးသပ်သူ၊ စောင့်ကြည့်စစ်ဆေးခြင်း",
+    "meaningEn": "monitor",
+    "exampleJp": "お店や商品のモニターをして、ポイントをもらった。"
+  },
+  {
+    "no": 686,
+    "word": "業績",
+    "meaning": "အကျိုးဖြစ်ထွန်းမှု (စီးပွားရေးလုပ်ငန်းတွင်)",
+    "meaningEn": "business results",
+    "exampleJp": "彼の会社は毎年業績が伸びている。"
+  },
+  {
+    "no": 687,
+    "word": "資本",
+    "meaning": "ရင်းနှီးငွေ",
+    "meaningEn": "capital",
+    "exampleJp": "①ビジネスマンは体が資本だ。\n②会社が資本金を増やした。"
+  },
+  {
+    "no": 688,
+    "word": "方針",
+    "meaning": "မူဝါဒ၊ လမ်းစဉ်",
+    "meaningEn": "policy",
+    "exampleJp": "社長が今後の方針を述べた。"
+  },
+  {
+    "no": 689,
+    "word": "我々",
+    "meaning": "ကျွန်တော်/ကျွန်မတို့",
+    "meaningEn": "our",
+    "exampleJp": "社会に貢献する企業になること、これが我々の方針だ。"
+  },
+  {
+    "no": 690,
+    "word": "製品",
+    "meaning": "ထုတ်ကုန်ပစ္စည်း",
+    "meaningEn": "product",
+    "exampleJp": "あの企業は時代に合った製品を開発している。"
+  },
+  {
+    "no": 691,
+    "word": "売れ行き",
+    "meaning": "ရောင်းရသွက်ခြင်း",
+    "meaningEn": "sales demand",
+    "exampleJp": "この商品は売れ行きがいいそうだ。"
+  },
+  {
+    "no": 692,
+    "word": "売り上げ",
+    "meaning": "ရောင်းချခြင်း",
+    "meaningEn": "sales",
+    "exampleJp": "商品がヒットして、売り上げが伸びた。"
+  },
+  {
+    "no": 693,
+    "word": "コスト",
+    "meaning": "ကုန်ကျစရိတ်",
+    "meaningEn": "cost",
+    "exampleJp": "この製品には予想以上にコストがかかりそうだ。"
+  },
+  {
+    "no": 694,
+    "word": "果たす",
+    "meaning": "ကျေပွန်သည်၊ ပြီးမြောက်သည်",
+    "meaningEn": "fulfill",
+    "exampleJp": "大きな仕事が終わり、責任を果たした。"
+  },
+  {
+    "no": 695,
+    "word": "得る",
+    "meaning": "ရရှိသည်၊ လုပ်နိုင်သည်",
+    "meaningEn": "receive",
+    "exampleJp": "上司の許可を得て、休暇を取った。"
+  },
+  {
+    "no": 696,
+    "word": "認める",
+    "meaning": "အသိအမှတ်ပြုသည်",
+    "meaningEn": "allow/acknowledge/acknowledge",
+    "exampleJp": "①上司は部下の休暇を認めた。\n②自分の間違いを認めることが、成長につながる。\n③この画家は世界に才能を認められた。"
+  },
+  {
+    "no": 697,
+    "word": "ビジネス",
+    "meaning": "စီးပွားရေးလုပ်ငန်း",
+    "meaningEn": "business",
+    "exampleJp": "日本でビジネスチャンスをつかみたい。"
+  },
+  {
+    "no": 698,
+    "word": "就く",
+    "meaning": "အလုပ်ရယူသည်",
+    "meaningEn": "take up a job",
+    "exampleJp": "希望していた仕事に就くことができた。"
+  },
+  {
+    "no": 699,
+    "word": "生きがい",
+    "meaning": "အသက်ရှင်ရကျိုးနပ်ခြင်း",
+    "meaningEn": "purpose of living",
+    "exampleJp": "仕事に生きがいを感じている。"
+  },
+  {
+    "no": 700,
+    "word": "やりがい",
+    "meaning": "လုပ်ရကျိုးနပ်ခြင်း",
+    "meaningEn": "rewarding",
+    "exampleJp": "給料よりやりがいが大切だ。"
+  },
+  {
+    "no": 701,
+    "word": "抱く",
+    "meaning": "ပွေ့ပိုက်သည်၊ ဆန္ဒကိုပွေ့ပိုက်သည်",
+    "meaningEn": "hold",
+    "exampleJp": "夢を抱いて、日本で働いている。"
+  },
+  {
+    "no": 702,
+    "word": "打ち合わせ",
+    "meaning": "ကြိုတင်ညှိနှိုင်းခြင်း",
+    "meaningEn": "meeting",
+    "exampleJp": "今日は3時から打ち合わせがある。"
+  },
+  {
+    "no": 703,
+    "word": "アポイント",
+    "meaning": "ချိန်းဆိုမှု",
+    "meaningEn": "appointment",
+    "exampleJp": "メールで打ち合わせのアポイントを取った。"
+  },
+  {
+    "no": 704,
+    "word": "応対",
+    "meaning": "ဧည့်သည်လိုအပ်ချက်အတိုင်း ဆောင်ရွက်ပေးခြင်း",
+    "meaningEn": "handling, responding",
+    "exampleJp": "今日は朝から電話の応対で忙しい。"
+  },
+  {
+    "no": 705,
+    "word": "伝言",
+    "meaning": "သတင်းစကား၊ မှာကြားချက်",
+    "meaningEn": "message",
+    "exampleJp": "部長に伝言をお願いできますか。"
+  },
+  {
+    "no": 706,
+    "word": "改めて",
+    "meaning": "ထပ်မံ၊ တဖန်၊ အသစ်တဖန်၊ နောက်တကြိမ်",
+    "meaningEn": "again, once again, formally",
+    "exampleJp": "改めてこちらからご連絡します。"
+  },
+  {
+    "no": 707,
+    "word": "じかに",
+    "meaning": "တိုက်ရိုက်",
+    "meaningEn": "directly",
+    "exampleJp": "この件は上司にじかに報告した方がいい。"
+  },
+  {
+    "no": 708,
+    "word": "プロジェクト",
+    "meaning": "စီမံကိန်း၊ ပရောဂျက်",
+    "meaningEn": "project",
+    "exampleJp": "大きなプロジェクトが、もうすぐ始まる。"
+  },
+  {
+    "no": 709,
+    "word": "意図",
+    "meaning": "ရည်ရွယ်ချက်၊ အကြံအစည်",
+    "meaningEn": "intention",
+    "exampleJp": "プロジェクトが意図した通りに進まない。"
+  },
+  {
+    "no": 710,
+    "word": "新たな",
+    "meaning": "အသစ်",
+    "meaningEn": "new",
+    "exampleJp": "新たなプロジェクトが進んでいる。"
+  },
+  {
+    "no": 711,
+    "word": "組む",
+    "meaning": "တွဲချိတ်သည်",
+    "meaningEn": "join",
+    "exampleJp": "先輩とチームを組んで、新しい企画を立ち上げる。"
+  },
+  {
+    "no": 712,
+    "word": "取り引きする",
+    "meaning": "အရောင်းအဝယ်လုပ်သည်",
+    "meaningEn": "deal",
+    "exampleJp": "うちの会社は一流企業と取り引きがある。"
+  },
+  {
+    "no": 713,
+    "word": "依頼する",
+    "meaning": "တောင်းဆိုသည်",
+    "meaningEn": "request",
+    "exampleJp": "デザイナーにパンフレットのデザインを依頼する。"
+  },
+  {
+    "no": 714,
+    "word": "任せる",
+    "meaning": "တာဝန်ကိုလွှဲအပ်သည်",
+    "meaningEn": "put in charge",
+    "exampleJp": "次のプロジェクトを任された。"
+  },
+  {
+    "no": 715,
+    "word": "引き受ける",
+    "meaning": "လက်ခံသည်",
+    "meaningEn": "accept",
+    "exampleJp": "仕事の依頼を引き受けた。"
+  },
+  {
+    "no": 716,
+    "word": "こなす",
+    "meaning": "ကျွမ်းကျင်ပိုင်နိုင်စွာလုပ်သည်",
+    "meaningEn": "manage, cope with",
+    "exampleJp": "彼女はいつもスマートに仕事をこなす。"
+  },
+  {
+    "no": 717,
+    "word": "成果",
+    "meaning": "အကျိုးသက်ရောက်မှု၊ အောင်မြင်မှုရလဒ်",
+    "meaningEn": "achievement",
+    "exampleJp": "上司に仕事の成果をほめられた。"
+  },
+  {
+    "no": 718,
+    "word": "達成",
+    "meaning": "အောင်မြင်မှု",
+    "meaningEn": "achievement",
+    "exampleJp": "売り上げ目標を達成するために努力している。"
+  },
+  {
+    "no": 719,
+    "word": "作業",
+    "meaning": "အလုပ်၊ လုပ်ငန်း",
+    "meaningEn": "work",
+    "exampleJp": "彼は、いつも効率よく作業を進める。"
+  },
+  {
+    "no": 720,
+    "word": "保留する",
+    "meaning": "ထိမ်ချန်သည်",
+    "meaningEn": "withhold, on hold",
+    "exampleJp": "この件は、しばらく保留させてください。"
+  },
+  {
+    "no": 721,
+    "word": "やり直す",
+    "meaning": "ပြန်လည်ပြုလုပ်ဆောင်ရွက်သည်",
+    "meaningEn": "redo",
+    "exampleJp": "ミスが見つかったので、もう一度やり直した。"
+  },
+  {
+    "no": 722,
+    "word": "件",
+    "meaning": "ဖြစ်ရပ်",
+    "meaningEn": "case",
+    "exampleJp": "先日の件、お返事が遅れ、申し訳ございませんでした。"
+  },
+  {
+    "no": 723,
+    "word": "急用",
+    "meaning": "အရေးပေါ်",
+    "meaningEn": "emergency",
+    "exampleJp": "急用ができ、午後の会議に出られなくなった。"
+  },
+  {
+    "no": 724,
+    "word": "至急",
+    "meaning": "အလောတကြီး၊ အရေးတကြီး",
+    "meaningEn": "urgently",
+    "exampleJp": "至急、この資料をコピーしてください。"
+  },
+  {
+    "no": 725,
+    "word": "手順",
+    "meaning": "လုပ်ငန်းစဉ်",
+    "meaningEn": "process",
+    "exampleJp": "仕事の手順を早く覚えたい。"
+  },
+  {
+    "no": 726,
+    "word": "移動",
+    "meaning": "ရွှေ့ပြောင်းခြင်း",
+    "meaningEn": "moving",
+    "exampleJp": "今移動中なので、後で連絡します。"
+  },
+  {
+    "no": 727,
+    "word": "大工",
+    "meaning": "လက်သမား",
+    "meaningEn": "carpenter",
+    "exampleJp": "大工になって、自分の家を建てたい。"
+  },
+  {
+    "no": 728,
+    "word": "ガードマン",
+    "meaning": "လုံခြုံရေးဝန်ထမ်း",
+    "meaningEn": "security guard",
+    "exampleJp": "身分証明書を忘れて、ガードマンに止められた。"
+  },
+  {
+    "no": 729,
+    "word": "地位",
+    "meaning": "ရာထူး၊ နေရာ",
+    "meaningEn": "position",
+    "exampleJp": "地位の高い人とは少し話しにくい。"
+  },
+  {
+    "no": 730,
+    "word": "目上",
+    "meaning": "အထက်လူကြီး",
+    "meaningEn": "someone who is your senior",
+    "exampleJp": "目上の人には敬語を使わないと失礼だ。"
+  },
+  {
+    "no": 731,
+    "word": "敬意",
+    "meaning": "ရိုသေလေးစားမှု",
+    "meaningEn": "sense of respect",
+    "exampleJp": "あの若者はお年寄りに敬意を持って話す。"
+  },
+  {
+    "no": 732,
+    "word": "敬う",
+    "meaning": "ကြည်ညိုသည်၊ လေးစားသည်",
+    "meaningEn": "respect",
+    "exampleJp": "目上の人を心から敬う。"
+  },
+  {
+    "no": 733,
+    "word": "的確な",
+    "meaning": "မှန်ကန်တိကျသော",
+    "meaningEn": "accurate",
+    "exampleJp": "先輩の的確なアドバイスは、ありがたい。"
+  },
+  {
+    "no": 734,
+    "word": "忠告",
+    "meaning": "သတိပေးခြင်း",
+    "meaningEn": "warning",
+    "exampleJp": "祖父の忠告は今も役に立っている。"
+  },
+  {
+    "no": 735,
+    "word": "サポートする",
+    "meaning": "အကူအညီပေးသည်",
+    "meaningEn": "support",
+    "exampleJp": "新入社員は先輩達にサポートしてもらう。"
+  },
+  {
+    "no": 736,
+    "word": "いばる",
+    "meaning": "ကြွားဝါသည်",
+    "meaningEn": "be bossy",
+    "exampleJp": "部下に対していばる上司には、なりたくない。"
+  },
+  {
+    "no": 737,
+    "word": "押し付ける",
+    "meaning": "ဖိအားပေးသည်၊ အတင်းအကျပ်ခိုင်းသည်",
+    "meaningEn": "press",
+    "exampleJp": "先輩に仕事を押し付けられた。"
+  },
+  {
+    "no": 738,
+    "word": "ご無沙汰",
+    "meaning": "မတွေ့ရတာကြာ",
+    "meaningEn": "not in contact for a long time",
+    "exampleJp": "先生、久しくご無沙汰しております。"
+  },
+  {
+    "no": 739,
+    "word": "恐縮する",
+    "meaning": "အားနာသည်",
+    "meaningEn": "feel ashamed, feel humbled, feel obliged",
+    "exampleJp": "ご無沙汰している先生から連絡があり、恐縮した。"
+  },
+  {
+    "no": 740,
+    "word": "信頼",
+    "meaning": "ယုံကြည်မှု",
+    "meaningEn": "trust",
+    "exampleJp": "あの先輩は信頼できる人だと思う。"
+  },
+  {
+    "no": 741,
+    "word": "従う",
+    "meaning": "လိုက်နာသည်",
+    "meaningEn": "follow",
+    "exampleJp": "社員は会社の規則に従わなければならない。"
+  },
+  {
+    "no": 742,
+    "word": "うなずく",
+    "meaning": "ခေါင်းညိတ်သည်",
+    "meaningEn": "nod",
+    "exampleJp": "上司は私の話を、いつもうなずきながら聞いてくれる。"
+  },
+  {
+    "no": 743,
+    "word": "反論",
+    "meaning": "ချေပခြင်း၊ ကန့်ကွက်ခြင်း",
+    "meaningEn": "argue",
+    "exampleJp": "会社のために上司の意見に反論した。"
+  },
+  {
+    "no": 744,
+    "word": "わびる",
+    "meaning": "တောင်းပန်သည်",
+    "meaningEn": "apologize",
+    "exampleJp": "仕事のミスを上司にわびた。"
+  },
+  {
+    "no": 745,
+    "word": "やる気",
+    "meaning": "လုပ်ချင်စိတ်ရှိခြင်း",
+    "meaningEn": "eagerness",
+    "exampleJp": "上司にやる気をアピールして、プロジェクトに参加した。"
+  },
+  {
+    "no": 746,
+    "word": "お世辞",
+    "meaning": "မြှောက်ပင့်စကား",
+    "meaningEn": "flattery",
+    "exampleJp": "あの人はお世辞がうまい。"
+  },
+  {
+    "no": 747,
+    "word": "ごまをする",
+    "meaning": "ဖားခြင်း",
+    "meaningEn": "flatter",
+    "exampleJp": "上司にごまをするなんて嫌だ。"
+  },
+  {
+    "no": 748,
+    "word": "上等な",
+    "meaning": "အထက်တန်းကျသော၊ ကောင်းမွန်သော",
+    "meaningEn": "good quality",
+    "exampleJp": "夏と冬に、クライアントに上等なワインを贈る。"
+  },
+  {
+    "no": 749,
+    "word": "苦痛",
+    "meaning": "ဝေဒနာ၊ ပူပင်သောကများခြင်း",
+    "meaningEn": "pain",
+    "exampleJp": "残業が毎日続くのは苦痛だ。"
+  },
+  {
+    "no": 750,
+    "word": "夫人",
+    "meaning": "~ရဲ့ အမျိုးသမီး (ဇနီး)",
+    "meaningEn": "wife of, Mrs.",
+    "exampleJp": "今日、部長夫人に初めてお会いした。"
+  },
+  {
+    "no": 751,
+    "word": "ベテラン",
+    "meaning": "ဝါရင့်",
+    "meaningEn": "veteran",
+    "exampleJp": "ベテランの上司にクライアントの情報を教えてもらう。"
+  },
+  {
+    "no": 752,
+    "word": "平社員",
+    "meaning": "တောက်တိုမယ်ရဝန်ထမ်း",
+    "meaningEn": "employee with no title",
+    "exampleJp": "入社5年だが、まだ平社員だ。"
+  },
+  {
+    "no": 753,
+    "word": "退職",
+    "meaning": "အလုပ်ထွက်ခြင်း",
+    "meaningEn": "resignation",
+    "exampleJp": "来月で今の会社を退職する。"
+  },
+  {
+    "no": 754,
+    "word": "転職",
+    "meaning": "အလုပ်ပြောင်းခြင်း",
+    "meaningEn": "changing jobs",
+    "exampleJp": "もっとかせげる会社に転職したい。"
+  },
+  {
+    "no": 755,
+    "word": "首になる",
+    "meaning": "အလုပ်ပြုတ်သည်",
+    "meaningEn": "be fired, get sacked",
+    "exampleJp": "先週、会社を首になってしまった。"
+  },
+  {
+    "no": 756,
+    "word": "リストラする",
+    "meaning": "အလုပ်ထုတ်သည်",
+    "meaningEn": "layoff",
+    "exampleJp": "会社の売り上げが下がり、リストラされた。"
+  },
+  {
+    "no": 757,
+    "word": "独立する",
+    "meaning": "ကိုယ်ပိုင်လုပ်ငန်း၊ ကိုယ်ပိုင်ခြေထောက်ကိုယ်ရပ်တည်သည်",
+    "meaningEn": "starting one's own business",
+    "exampleJp": "いつか独立して、自分の会社を持ちたい。"
+  },
+  {
+    "no": 758,
+    "word": "着々と",
+    "meaning": "ပုံမှန်၊ ချောမောစွာ",
+    "meaningEn": "steadily",
+    "exampleJp": "独立する準備を着々と進めている。"
+  },
+  {
+    "no": 759,
+    "word": "フリー",
+    "meaning": "လွတ်လပ်သော၊ အခမဲ့",
+    "meaningEn": "free/freely",
+    "exampleJp": "①今はフリーで仕事をしている。（名）\n②この雑誌はフリーです。ご自由にどうぞ。（ナ形）"
+  },
+  {
+    "no": 760,
+    "word": "不平",
+    "meaning": "မကျေနပ်မှု၊ အလိုမကျမှု",
+    "meaningEn": "complaint, gripes",
+    "exampleJp": "彼は会社への不平を並べた末、辞めた。"
+  },
+  {
+    "no": 761,
+    "word": "満足",
+    "meaning": "စိတ်ကျေနပ်သော",
+    "meaningEn": "satisfaction/satisfied",
+    "exampleJp": "今の仕事に満足していないので、転職したい。"
+  },
+  {
+    "no": 762,
+    "word": "辛抱",
+    "meaning": "သည်းခံခြင်း",
+    "meaningEn": "perseverance",
+    "exampleJp": "あと3年は、この会社で辛抱するつもりだ。"
+  },
+  {
+    "no": 763,
+    "word": "ぐっと",
+    "meaning": "အရင်ကထက်ပိုပြီး၊ အစွမ်းကုန်အားထည့်ပြီး",
+    "meaningEn": "with a gulp",
+    "exampleJp": "嫌なことがあっても、辞めずにぐっと我慢する。"
+  },
+  {
+    "no": 764,
+    "word": "負う",
+    "meaning": "ထမ်းဆောင်သည်၊ တာဝန်ယူသည်",
+    "meaningEn": "shoulder (the blame/responsibility)",
+    "exampleJp": "彼は仕事のミスの責任を負って、退職した。"
+  },
+  {
+    "no": 765,
+    "word": "溶け込む",
+    "meaning": "လိုက်ဖက်သည်၊ အဆင်ပြေသည်",
+    "meaningEn": "blend in",
+    "exampleJp": "会社の雰囲気に溶け込めず、転職した。"
+  },
+  {
+    "no": 766,
+    "word": "やむを得ず",
+    "meaning": "မလွှဲမရှောင်သာ",
+    "meaningEn": "out of necessity",
+    "exampleJp": "やむを得ず、あと半年会社に残ることにした。"
+  },
+  {
+    "no": 767,
+    "word": "立ち上げる",
+    "meaning": "① စတင်တည်ထောင်သည် ② စတင်မောင်းနှင်သည်",
+    "meaningEn": "start up/boot up",
+    "exampleJp": "①退職して、自分の会社を立ち上げた。\n②パソコンを立ち上げる。"
+  },
+  {
+    "no": 768,
+    "word": "試みる",
+    "meaning": "စမ်းသပ်သည်",
+    "meaningEn": "attempt",
+    "exampleJp": "来年、独立を試みるつもりだ。"
+  },
+  {
+    "no": 769,
+    "word": "専念する",
+    "meaning": "အာရုံစိုက်သည်",
+    "meaningEn": "concentrate",
+    "exampleJp": "しばらく会社を休んで、育児に専念しようと思う。"
+  },
+  {
+    "no": 770,
+    "word": "悔やむ",
+    "meaning": "နောင်တရသည်",
+    "meaningEn": "regret",
+    "exampleJp": "前の会社を辞めたことを悔やんでいる。"
+  },
+  {
+    "no": 771,
+    "word": "見送る",
+    "meaning": "ဆိုင်းငံ့သည်၊ လိုက်ပို့နှုတ်ဆက်သည်",
+    "meaningEn": "forego/sent off",
+    "exampleJp": "①退職は、しばらく見送ることにした。\n②友達を見送りに空港まで行った。"
+  },
+  {
+    "no": 772,
+    "word": "逃す",
+    "meaning": "လွတ်မြောက်စေသည်၊ လွဲချော်သည်",
+    "meaningEn": "miss",
+    "exampleJp": "この転職のチャンスを逃したくない。"
+  },
+  {
+    "no": 773,
+    "word": "重なる",
+    "meaning": "စုပုံသည်၊ ထပ်သည်",
+    "meaningEn": "pile up",
+    "exampleJp": "仕事でミスが重なり、自信を失った。"
+  },
+  {
+    "no": 774,
+    "word": "引き止める",
+    "meaning": "ထိန်းသိမ်းသည်၊ တားဆီးသည်",
+    "meaningEn": "restrain, detain",
+    "exampleJp": "退職したかったが、上司に引き止められた。"
+  },
+  {
+    "no": 775,
+    "word": "特殊",
+    "meaning": "ထူးခြားသော၊ အထူးတလည်ဖြစ်သော",
+    "meaningEn": "unique/special",
+    "exampleJp": "この仕事には特殊な能力が必要だ。"
+  },
+  {
+    "no": 776,
+    "word": "身の回り",
+    "meaning": "ကိုယ့်ပတ်ဝန်းကျင်",
+    "meaningEn": "belongings",
+    "exampleJp": "明日退職するので、身の回りの物を片付ける。"
+  },
+  {
+    "no": 777,
+    "word": "状況",
+    "meaning": "အခြေအနေ",
+    "meaningEn": "circumstances",
+    "exampleJp": "会社の状況を見て、退職届を出すつもりだ。"
+  }
+]

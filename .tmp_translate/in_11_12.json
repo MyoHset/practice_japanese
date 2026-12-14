@@ -1,0 +1,1542 @@
+[
+  {
+    "no": 1327,
+    "word": "人柄",
+    "meaning": "စိတ်နေသဘောထား",
+    "meaningEn": "personality",
+    "exampleJp": "彼は人柄がよく、友達がとても多い。"
+  },
+  {
+    "no": 1328,
+    "word": "性質",
+    "meaning": "ပင်ကိုယ်စရိုက်၊ ဂုဏ်သတ္တိ",
+    "meaningEn": "disposition/property, characteristic",
+    "exampleJp": "①彼は穏やかな性質の持ち主だ。\n②この家は燃えにくい性質の材料で建てられている。"
+  },
+  {
+    "no": 1329,
+    "word": "向く",
+    "meaning": "မျက်နှာမူသည်၊ သင့်တော်သည်",
+    "meaningEn": "be fit/face",
+    "exampleJp": "①私は性格的に教師に向いていると思う。\n②名前を呼ばれたので、声がする方を向いた。"
+  },
+  {
+    "no": 1330,
+    "word": "温厚な",
+    "meaning": "နူးညံ့သိမ်မွေ့သော၊ နွေးထွေးပျူငှာစိတ်ရှိသော",
+    "meaningEn": "mild-mannered",
+    "exampleJp": "兄は昔から温厚な人柄で、誰からも好かれている。"
+  },
+  {
+    "no": 1331,
+    "word": "社交的な",
+    "meaning": "ဆက်ဆံရေးပြေလည်သော",
+    "meaningEn": "outgoing",
+    "exampleJp": "妹は人見知りな私と違って、とても社交的だ。"
+  },
+  {
+    "no": 1332,
+    "word": "活発な",
+    "meaning": "သက်ဝင်လှုပ်ရှားမှုရှိသော",
+    "meaningEn": "active",
+    "exampleJp": "あの姉妹の姉はおとなしく、妹は活発だ。"
+  },
+  {
+    "no": 1333,
+    "word": "頑固な",
+    "meaning": "ခေါင်းမာသော",
+    "meaningEn": "stubbornness/stubborn",
+    "exampleJp": "私の頑固な性格は父の遺伝だ。（ナ形）"
+  },
+  {
+    "no": 1334,
+    "word": "素朴な",
+    "meaning": "ရိုးသားသော၊ ရိုးဖြောင့်သော",
+    "meaningEn": "simple",
+    "exampleJp": "彼は昔から派手なことが嫌いで、素朴な性格だ。"
+  },
+  {
+    "no": 1335,
+    "word": "無邪気な",
+    "meaning": "အပြစ်ကင်းသော",
+    "meaningEn": "naïve/innocent",
+    "exampleJp": "彼女は子どものように無邪気な性格だ。（ナ形）"
+  },
+  {
+    "no": 1336,
+    "word": "謙虚な",
+    "meaning": "ကျိုးနွံသော၊ ရိုကျိုးသော",
+    "meaningEn": "humble",
+    "exampleJp": "私の上司は誰に対しても謙虚だ。"
+  },
+  {
+    "no": 1337,
+    "word": "無口な",
+    "meaning": "စကားနည်းသော",
+    "meaningEn": "reticence/quiet",
+    "exampleJp": "私はおしゃべりなので、無口な人が好きだ。（ナ形）"
+  },
+  {
+    "no": 1338,
+    "word": "人見知りする",
+    "meaning": "လူစိမ်းကြောက်သည်၊ လူစိမ်းကြောက်တတ်သည်",
+    "meaningEn": "shy",
+    "exampleJp": "人見知りする性格なので、友達が少ない。"
+  },
+  {
+    "no": 1339,
+    "word": "おく病な",
+    "meaning": "သူရဲဘောကြောင်သော",
+    "meaningEn": "coward/cowardly",
+    "exampleJp": "おく病な性格を変えて、いろいろなことに挑戦したい。（ナ形）"
+  },
+  {
+    "no": 1340,
+    "word": "大胆な",
+    "meaning": "ရဲစွမ်းသတ္တိရှိသော",
+    "meaningEn": "daring",
+    "exampleJp": "おく病な性格なので、大胆な人がうらやましい。"
+  },
+  {
+    "no": 1341,
+    "word": "なれなれしい",
+    "meaning": "ရင်းရင်းနှီးနှီးပြုသော၊ အရောဝင်လွန်းသော",
+    "meaningEn": "over-familiar",
+    "exampleJp": "彼は初めて会ったのに、なれなれしい人だ。"
+  },
+  {
+    "no": 1342,
+    "word": "厚かましい",
+    "meaning": "အရှက်မဲ့သော",
+    "meaningEn": "brazen",
+    "exampleJp": "彼女が、あんなに厚かましい人とは知らなかった。"
+  },
+  {
+    "no": 1343,
+    "word": "欲張りな",
+    "meaning": "လောဘကြီးသော",
+    "meaningEn": "greed/greedy",
+    "exampleJp": "妹は欲張りで、何でも欲しがる。（ナ形）"
+  },
+  {
+    "no": 1344,
+    "word": "ねばり強い",
+    "meaning": "လုံ့လစိုက်ထုတ်ကြိုးစားသော၊ ဇွဲကြီးသော",
+    "meaningEn": "persistently, tenaciously",
+    "exampleJp": "あきらめず、ねばり強く頑張ろう。"
+  },
+  {
+    "no": 1345,
+    "word": "大ざっぱな",
+    "meaning": "လက်ဖွာသော၊ ဖြစ်ကတတ်ဆန်းဖြစ်သော၊ အသေးစိတ်ဂရုမစိုက်သော",
+    "meaningEn": "rough, not particular",
+    "exampleJp": "彼は大ざっぱな性格だが、お金についてはけちだ。"
+  },
+  {
+    "no": 1346,
+    "word": "だらしない",
+    "meaning": "မသပ်မရပ်ဖြစ်သော",
+    "meaningEn": "sloppy, weak",
+    "exampleJp": "①あの人の服装は、いつもだらしない。\n②部下に注意できないなんて、部長はだらしない。"
+  },
+  {
+    "no": 1347,
+    "word": "ルーズな",
+    "meaning": "ပေါ့ဆသော၊ ရော့ရဲသော",
+    "meaningEn": "loose",
+    "exampleJp": "彼は時間にルーズで、いつも人を待たせる。"
+  },
+  {
+    "no": 1348,
+    "word": "短気な",
+    "meaning": "စိတ်တိုသော",
+    "meaningEn": "short-tempered/short-tempered",
+    "exampleJp": "すぐに怒る短気な人とは付き合えない。（ナ形）"
+  },
+  {
+    "no": 1349,
+    "word": "ひきょうな",
+    "meaning": "စိတ်ညံ့ဖျင်းသော၊ စိတ်ယုတ်မာသော",
+    "meaningEn": "cowardice/unmanly",
+    "exampleJp": "彼のやり方はひきょうだ。（ナ形）"
+  },
+  {
+    "no": 1350,
+    "word": "プライド",
+    "meaning": "မာန",
+    "meaningEn": "pride",
+    "exampleJp": "妹は、かなりプライドが高い。"
+  },
+  {
+    "no": 1351,
+    "word": "典型的な",
+    "meaning": "စံနမူနာဖြစ်သော၊ ကိုယ်စားပြုသော",
+    "meaningEn": "typical",
+    "exampleJp": "彼はまじめで時間に厳しい。典型的な日本人だ。"
+  },
+  {
+    "no": 1352,
+    "word": "要領",
+    "meaning": "လုပ်နည်းကိုင်နည်း",
+    "meaningEn": "be to the point",
+    "exampleJp": "今年の新入社員は要領がいい。"
+  },
+  {
+    "no": 1353,
+    "word": "乗り",
+    "meaning": "တက်ကြွပျော်ရွှင်မှု၊ အပေါင်းအသင်းဝင်ဆံ့မှု",
+    "meaningEn": "upbeat",
+    "exampleJp": "彼女は乗りがいいので、すぐ友達ができる。"
+  },
+  {
+    "no": 1354,
+    "word": "物事",
+    "meaning": "အကြောင်းအရာ၊ ကိစ္စ",
+    "meaningEn": "things",
+    "exampleJp": "彼は物事をじっくりと観察して、判断する。"
+  },
+  {
+    "no": 1355,
+    "word": "反面",
+    "meaning": "တစ်ဖက်မှာတော့၊ ဆန့်ကျင်ဘက်",
+    "meaningEn": "other side",
+    "exampleJp": "彼女は温厚な反面、冷たいところもある。"
+  },
+  {
+    "no": 1356,
+    "word": "快適な",
+    "meaning": "သက်တောင့်သက်သာဖြစ်သော၊ သာယာသော",
+    "meaningEn": "comfortable",
+    "exampleJp": "このホテルは、とても快適だ。"
+  },
+  {
+    "no": 1357,
+    "word": "快い",
+    "meaning": "စိတ်ကြည်နူးသော",
+    "meaningEn": "pleasant",
+    "exampleJp": "この音楽は快い気分にさせてくれる。"
+  },
+  {
+    "no": 1358,
+    "word": "心地よい",
+    "meaning": "သက်တောင့်သက်သာဖြစ်သော",
+    "meaningEn": "comfortable",
+    "exampleJp": "窓から心地よい風が入ってきた。"
+  },
+  {
+    "no": 1359,
+    "word": "すがすがしい",
+    "meaning": "လန်းဆန်းသော",
+    "meaningEn": "refreshing",
+    "exampleJp": "試験が終わって、すがすがしい気分だ。"
+  },
+  {
+    "no": 1360,
+    "word": "リフレッシュする",
+    "meaning": "စိတ်ကိုလန်းဆန်းစေသည်",
+    "meaningEn": "refreshed",
+    "exampleJp": "週末はテニスをして、リフレッシュする。"
+  },
+  {
+    "no": 1361,
+    "word": "穏やかな",
+    "meaning": "သိမ်မွေ့သော၊ တည်ငြိမ်သော၊ တိတ်ဆိတ်သော",
+    "meaningEn": "calm",
+    "exampleJp": "いつも穏やかな気持ちでいたい。"
+  },
+  {
+    "no": 1362,
+    "word": "心強い",
+    "meaning": "စိတ်အားထက်သန်သော၊ အားရှိသော",
+    "meaningEn": "encouraging",
+    "exampleJp": "彼がいてくれると、とても心強い。"
+  },
+  {
+    "no": 1363,
+    "word": "恋しい",
+    "meaning": "လွမ်းစရာကောင်းသော၊ တမ်းတသော၊ သတိရသော",
+    "meaningEn": "long for, miss",
+    "exampleJp": "さっきまで会っていたのに、彼女が恋しい。"
+  },
+  {
+    "no": 1364,
+    "word": "前向き",
+    "meaning": "အကောင်းမြင်စိတ်ရှိခြင်း၊ ရှေ့သို့ဦးတည်ခြင်း (တိုးတက်စေမည့်အရာကို တွေးပြီး ရှေ့ဆက်ခြင်း)",
+    "meaningEn": "positive",
+    "exampleJp": "彼はいつでも前向きに努力する。"
+  },
+  {
+    "no": 1365,
+    "word": "めでたい",
+    "meaning": "မင်္ဂလာရှိသော၊ ဝမ်းမြောက်ဖွယ်ကောင်းသော",
+    "meaningEn": "happy",
+    "exampleJp": "最近、家族にめでたいことが続いている。"
+  },
+  {
+    "no": 1366,
+    "word": "ラッキーな",
+    "meaning": "ကံကောင်းသော",
+    "meaningEn": "lucky",
+    "exampleJp": "今日は何だかラッキーな日だ。"
+  },
+  {
+    "no": 1367,
+    "word": "幸福な",
+    "meaning": "စိတ်ချမ်းသာသော",
+    "meaningEn": "happiness/happy",
+    "exampleJp": "彼女と出会ってから、穏やかで幸福な毎日だ。（ナ形）"
+  },
+  {
+    "no": 1368,
+    "word": "張り切る",
+    "meaning": "စိတ်အားထက်သန်သည်",
+    "meaningEn": "enthusiastic",
+    "exampleJp": "彼は入社後、張り切って仕事に取り組んでいる。"
+  },
+  {
+    "no": 1369,
+    "word": "わくわくする",
+    "meaning": "ရင်တလှပ်လှပ်ဖြစ်သည် (ပျော်ရွှင်မှု)",
+    "meaningEn": "exciting",
+    "exampleJp": "もうすぐ夏休みだ。わくわくする。"
+  },
+  {
+    "no": 1370,
+    "word": "そわそわと",
+    "meaning": "စိတ်မငြိမ်မသက်ဖြစ်သော၊ ဂနာမငြိမ်ဖြစ်သော",
+    "meaningEn": "nervous",
+    "exampleJp": "デートの日の朝はそわそわと落ち着かない。"
+  },
+  {
+    "no": 1371,
+    "word": "うっとりと",
+    "meaning": "ပီတိဖြာသော၊ စိတ်ငြိမ်သက်စွဲလမ်းသော",
+    "meaningEn": "spellbound",
+    "exampleJp": "好きな歌手のコンサートで、うっとりした気分になる。"
+  },
+  {
+    "no": 1372,
+    "word": "すっとする",
+    "meaning": "စိတ်ပေါ့ပါးလာသည်၊ ပေါ့ပါးလန်းဆန်းသွားသည်",
+    "meaningEn": "feel refreshed",
+    "exampleJp": "言いたいことを全部言って、胸がすっとした。"
+  },
+  {
+    "no": 1373,
+    "word": "気分転換",
+    "meaning": "စိတ်ခံစားချက်ပြောင်းလဲခြင်း",
+    "meaningEn": "change of pace",
+    "exampleJp": "カラオケで気分転換して、すっきりした。"
+  },
+  {
+    "no": 1374,
+    "word": "ゆううつな",
+    "meaning": "စိတ်သောကရှိသော",
+    "meaningEn": "depression/feel depressed",
+    "exampleJp": "一日中雨だと、ゆううつになる。（ナ形）"
+  },
+  {
+    "no": 1375,
+    "word": "みじめな",
+    "meaning": "သနားစရာကောင်းသော၊ စိတ်ဆင်းရဲသော",
+    "meaningEn": "miserable",
+    "exampleJp": "今のみじめな生活を早く終わらせたい。"
+  },
+  {
+    "no": 1376,
+    "word": "つらい",
+    "meaning": "စိတ်ပင်ပန်းသော၊ စိတ်ဆင်းရဲသော",
+    "meaningEn": "painful, depressing",
+    "exampleJp": "親友が病気になってしまい、とてもつらい。"
+  },
+  {
+    "no": 1377,
+    "word": "心細い",
+    "meaning": "စိတ်အားငယ်သော",
+    "meaningEn": "lonely",
+    "exampleJp": "日本へ来たばかりの頃は、とても心細かった。"
+  },
+  {
+    "no": 1378,
+    "word": "弱気な",
+    "meaning": "အားငယ်တတ်သောစိတ်၊ စိတ်အားငယ်တတ်ခြင်း",
+    "meaningEn": "weakness/hesitance, timidness",
+    "exampleJp": "いつもは強気な彼が、今日はなぜか弱気だ。（ナ形）"
+  },
+  {
+    "no": 1379,
+    "word": "落ち込む",
+    "meaning": "စိတ်ဓာတ်ကျသည်",
+    "meaningEn": "depressed",
+    "exampleJp": "彼女にふられて、落ち込んでいる。"
+  },
+  {
+    "no": 1380,
+    "word": "失望",
+    "meaning": "စိတ်ပျက်ခြင်း",
+    "meaningEn": "disappointment",
+    "exampleJp": "友達のひきょうなやり方に心から失望した。"
+  },
+  {
+    "no": 1381,
+    "word": "絶望",
+    "meaning": "စိတ်ပျက်မှု၊ စိတ်ဓာတ်ကျခြင်း၊ မျှော်လင့်ချက်ကင်းမဲ့မှု",
+    "meaningEn": "no hope",
+    "exampleJp": "何をやってもうまくいかない。人生に絶望してしまいそうだ。"
+  },
+  {
+    "no": 1382,
+    "word": "傷つく",
+    "meaning": "ဒဏ်ရာရသည်၊ စိတ်ဒဏ်ရာရသည်",
+    "meaningEn": "be hurt",
+    "exampleJp": "弟は、すぐに傷つくタイプだ。"
+  },
+  {
+    "no": 1383,
+    "word": "わずらわしい",
+    "meaning": "ရှုပ်ထွေးသော၊ အလုပ်ရှုပ်သော",
+    "meaningEn": "a pain",
+    "exampleJp": "ときどき、人間関係がわずらわしくなる。"
+  },
+  {
+    "no": 1384,
+    "word": "うんざり",
+    "meaning": "ကြည့်မရဘူး၊ မျက်စိနောက်သည်၊ ငြီးငွေ့စိတ်ပျက်သည်",
+    "meaningEn": "sick of",
+    "exampleJp": "彼の言い訳には、もううんざりだ。"
+  },
+  {
+    "no": 1385,
+    "word": "戸惑う",
+    "meaning": "ကြောင်တောင်တောင်ဖြစ်သည်",
+    "meaningEn": "perplexed",
+    "exampleJp": "初めての仕事で戸惑ってしまった。"
+  },
+  {
+    "no": 1386,
+    "word": "ためらう",
+    "meaning": "စိတ်ထင့်သည်၊ တွန့်ဆုတ်သည်၊ ဆိုင်းငံ့သည်",
+    "meaningEn": "reluctant",
+    "exampleJp": "街で部長に会ったが、声をかけるのをためらった。"
+  },
+  {
+    "no": 1387,
+    "word": "申し訳ない",
+    "meaning": "အားနာစရာကောင်းသော",
+    "meaningEn": "feel bad, feel apologetic",
+    "exampleJp": "去年は帰国せず、両親には申し訳ないことをした。"
+  },
+  {
+    "no": 1388,
+    "word": "すまない",
+    "meaning": "အားနာသော",
+    "meaningEn": "sorry",
+    "exampleJp": "長い間苦労をかけて、すまなかったね。"
+  },
+  {
+    "no": 1389,
+    "word": "仕方がない",
+    "meaning": "မလွဲသာသော၊ မတတ်နိုင်ဘူး",
+    "meaningEn": "cannot be helped",
+    "exampleJp": "私がうそをついたのだから、彼が怒っても仕方ない。"
+  },
+  {
+    "no": 1390,
+    "word": "しまった",
+    "meaning": "သွားပြီ",
+    "meaningEn": "oh dear",
+    "exampleJp": "しまった！宿題、忘れた！"
+  },
+  {
+    "no": 1391,
+    "word": "恐れる",
+    "meaning": "ကြောက်ရွံ့သည်၊ စိုးရိမ်သည်",
+    "meaningEn": "fear",
+    "exampleJp": "私は、いつも失敗を恐れている。"
+  },
+  {
+    "no": 1392,
+    "word": "情けない",
+    "meaning": "ရှက်စရာကောင်းသော၊ မရှုမလှဖြစ်သော၊ ကြည့်ရဆိုးသော",
+    "meaningEn": "pitiful",
+    "exampleJp": "テストで0点を取るなんて、情けない。"
+  },
+  {
+    "no": 1393,
+    "word": "恥",
+    "meaning": "အရှက်",
+    "meaningEn": "embarrassment",
+    "exampleJp": "駅の階段で転んで、恥をかいた。"
+  },
+  {
+    "no": 1394,
+    "word": "別に（〜ない）",
+    "meaning": "တသီးတခြား၊ အထူးတလည် (မရှိ/မဟုတ်)",
+    "meaningEn": "not particularly",
+    "exampleJp": "今、別に悩みはない。"
+  },
+  {
+    "no": 1395,
+    "word": "構わない",
+    "meaning": "ဂရုမစိုက်ဘူး၊ ကိစ္စမရှိဘူး",
+    "meaningEn": "do not care",
+    "exampleJp": "あんな人に何を言われても、構わない。"
+  },
+  {
+    "no": 1396,
+    "word": "はきはき",
+    "meaning": "ပွင့်ပွင့်လင်းလင်း၊ ပြတ်ပြတ်သားသား",
+    "meaningEn": "clearly",
+    "exampleJp": "生徒は先生の質問にはきはき答えた。"
+  },
+  {
+    "no": 1397,
+    "word": "清潔な",
+    "meaning": "သန့်ရှင်းစင်ကြယ်သော",
+    "meaningEn": "clean",
+    "exampleJp": "このデパートはトイレを清潔に保っている。"
+  },
+  {
+    "no": 1398,
+    "word": "客観的な",
+    "meaning": "ဓမ္မဓိဋ္ဌာန်ကျသော၊ အများအမြင်နှင့်ဆိုင်သော",
+    "meaningEn": "objective",
+    "exampleJp": "社長の意見は、いつも客観的だ。"
+  },
+  {
+    "no": 1399,
+    "word": "冷静な",
+    "meaning": "တည်ငြိမ်သော",
+    "meaningEn": "calm",
+    "exampleJp": "彼女は何があっても、冷静に対応する。"
+  },
+  {
+    "no": 1400,
+    "word": "もっともな",
+    "meaning": "နားလည်နိုင်သော၊ သဘောပေါက်နိုင်သော",
+    "meaningEn": "understandable",
+    "exampleJp": "彼女が怒るのはもっともだと思う。"
+  },
+  {
+    "no": 1401,
+    "word": "謙そん",
+    "meaning": "မိမိကိုယ်ကို နှိမ့်ချခြင်း",
+    "meaningEn": "humble",
+    "exampleJp": "日本には謙そんの文化がある。"
+  },
+  {
+    "no": 1402,
+    "word": "若々しい",
+    "meaning": "အရွယ်တင်သော",
+    "meaningEn": "young",
+    "exampleJp": "私の祖母は外見も気持ちも若々しい。"
+  },
+  {
+    "no": 1403,
+    "word": "ユニークな",
+    "meaning": "ထူးဆန်းသော",
+    "meaningEn": "unique",
+    "exampleJp": "ユニークな建築物を見るのが好きだ。"
+  },
+  {
+    "no": 1404,
+    "word": "唯一",
+    "meaning": "တစ်ခုတည်း",
+    "meaningEn": "only",
+    "exampleJp": "彼は唯一信頼できる人だ。"
+  },
+  {
+    "no": 1405,
+    "word": "洗練",
+    "meaning": "ခေတ်မီဆန်းသစ်သော",
+    "meaningEn": "finess",
+    "exampleJp": "彼の小説は文章が洗練されている。"
+  },
+  {
+    "no": 1406,
+    "word": "品",
+    "meaning": "ကျက်သရေ",
+    "meaningEn": "elegance",
+    "exampleJp": "彼女の言葉づかいは、とても品がある。"
+  },
+  {
+    "no": 1407,
+    "word": "広々と",
+    "meaning": "ကျယ်ပြန့်သော၊ ကျယ်ဝန်းသော",
+    "meaningEn": "spacious",
+    "exampleJp": "広々としたキッチンは、とても使いやすい。"
+  },
+  {
+    "no": 1408,
+    "word": "ふわふわ",
+    "meaning": "ပေါ့ပါးနူးညံ့သော၊ ပွပွနူးညံ့သော",
+    "meaningEn": "soft, spongy/softly",
+    "exampleJp": "このパンはふわふわしていて、おいしそうだ。（副）"
+  },
+  {
+    "no": 1409,
+    "word": "断然",
+    "meaning": "ပြတ်ပြတ်သားသား၊ ယတိပြတ်",
+    "meaningEn": "definitely/definitely",
+    "exampleJp": "私は断然こっちの絵が好きだ。（副）"
+  },
+  {
+    "no": 1410,
+    "word": "結構な",
+    "meaning": "ကောင်းသော၊ အဆင်ပြေသော",
+    "meaningEn": "nice/fine",
+    "exampleJp": "①結構な物を、ありがとうございました。\n②十分いただいたので、もう結構です。"
+  },
+  {
+    "no": 1411,
+    "word": "見事な",
+    "meaning": "ပြောင်မြောက်သော",
+    "meaningEn": "stunning",
+    "exampleJp": "彼の作品は、いつも見事だ。"
+  },
+  {
+    "no": 1412,
+    "word": "貴重な",
+    "meaning": "အဖိုးတန်သော",
+    "meaningEn": "precious",
+    "exampleJp": "留学は、とても貴重な経験だ。"
+  },
+  {
+    "no": 1413,
+    "word": "質素な",
+    "meaning": "ရိုးရှင်းသော၊ ခြိုးခြံချွေတာသော",
+    "meaningEn": "frugality/frugal",
+    "exampleJp": "無駄のない、質素な生活を送っている。（ナ形）"
+  },
+  {
+    "no": 1414,
+    "word": "同様な",
+    "meaning": "အလားတူသော",
+    "meaningEn": "same as",
+    "exampleJp": "今までと同様に、これからもよろしくお願いします。"
+  },
+  {
+    "no": 1415,
+    "word": "憎らしい",
+    "meaning": "မုန်းတီးသော",
+    "meaningEn": "exasperating, hateful",
+    "exampleJp": "兄は、いつも憎らしいことを言う。"
+  },
+  {
+    "no": 1416,
+    "word": "強引な",
+    "meaning": "အတင်းအဓမ္မပြုလုပ်သော",
+    "meaningEn": "forceful",
+    "exampleJp": "兄の友人に強引に食事に誘われた。"
+  },
+  {
+    "no": 1417,
+    "word": "うっとうしい",
+    "meaning": "စိတ်မချမ်းမသာဖြစ်သော၊ စိတ်အနှောင့်အယှက်ဖြစ်သော",
+    "meaningEn": "dreary/annoying",
+    "exampleJp": "①梅雨に入って、うっとうしい天気が続く。\n②彼はおしゃべりで、うっとうしい。"
+  },
+  {
+    "no": 1418,
+    "word": "やっかいな",
+    "meaning": "ရှုပ်ထွေးသော၊ အလုပ်ရှုပ်သော",
+    "meaningEn": "troublesome/troublesome",
+    "exampleJp": "やっかいな仕事を引き受けてしまった。（ナ形）"
+  },
+  {
+    "no": 1419,
+    "word": "とんでもない",
+    "meaning": "မယုံကြည်နိုင်စရာကောင်းသော၊ အားလုံးတော့မဟုတ်ဘူး",
+    "meaningEn": "unbelievable/not at all",
+    "exampleJp": "①彼は非常識で、とんでもないやつだ。\n②A「合格できたのは先生のおかげです。」\nB「とんでもない。Aさんの努力の結果ですよ。」"
+  },
+  {
+    "no": 1420,
+    "word": "安易な",
+    "meaning": "ပေါ့ဆသော",
+    "meaningEn": "easy",
+    "exampleJp": "安易に人を信じて、だまされてしまった。"
+  },
+  {
+    "no": 1421,
+    "word": "無難な",
+    "meaning": "ကောင်းလည်းမကောင်း ဆိုးလည်းမဆိုးသော",
+    "meaningEn": "safe, passable",
+    "exampleJp": "彼の答えは、いつも無難だ。"
+  },
+  {
+    "no": 1422,
+    "word": "平凡な",
+    "meaning": "သာမညဖြစ်သော",
+    "meaningEn": "ordinary",
+    "exampleJp": "平凡な毎日で退屈だ。"
+  },
+  {
+    "no": 1423,
+    "word": "みっともない",
+    "meaning": "ကြည့်ရဆိုးသော၊ အမြင်မတော်သော",
+    "meaningEn": "miserable",
+    "exampleJp": "そんなみっともない服装で出かけるの？"
+  },
+  {
+    "no": 1424,
+    "word": "見苦しい",
+    "meaning": "အမြင်မတော်သော",
+    "meaningEn": "ugly",
+    "exampleJp": "彼は負けたくせに怒っている。見苦しい。"
+  },
+  {
+    "no": 1425,
+    "word": "みにくい",
+    "meaning": "ကြည့်ရဆိုးသော",
+    "meaningEn": "ugly",
+    "exampleJp": "兄弟だから、お金のことでみにくい争いをしたくない。"
+  },
+  {
+    "no": 1426,
+    "word": "ぼろぼろな",
+    "meaning": "စုတ်ပြတ်နေသော၊ ပျက်စီးယိုယွင်းနေသော",
+    "meaningEn": "falling apart",
+    "exampleJp": "このコートはぼろぼろだ。もう捨てよう。"
+  },
+  {
+    "no": 1427,
+    "word": "あわれな",
+    "meaning": "သနားစရာကောင်းသော",
+    "meaningEn": "pitiful",
+    "exampleJp": "あわれな子どもの話を聞き、涙が出た。"
+  },
+  {
+    "no": 1428,
+    "word": "乏しい",
+    "meaning": "ရှားပါးသော",
+    "meaningEn": "lacking",
+    "exampleJp": "彼は想像力が乏しく、話していてもつまらない。"
+  },
+  {
+    "no": 1429,
+    "word": "中途半端な",
+    "meaning": "တစ်ဝက်တစ်ပျက်ဖြစ်သော၊ ဆန့်တငံ့ငံ့",
+    "meaningEn": "halfway/half-hearted",
+    "exampleJp": "弟は、することがいつも中途半端だ。（ナ形）"
+  },
+  {
+    "no": 1430,
+    "word": "まごまごする",
+    "meaning": "အယောင်ယောင်အမှားမှားဖြစ်သည်၊ ကြောင်အမ်းအမ်းဖြစ်သည်",
+    "meaningEn": "flustered",
+    "exampleJp": "ATMの操作がわからず、まごまごした。"
+  },
+  {
+    "no": 1431,
+    "word": "矛盾",
+    "meaning": "မဆီမလျော်၊ မတူညီခြင်း၊ ပဋိပက္ခ",
+    "meaningEn": "contradiction",
+    "exampleJp": "彼の話は矛盾している。"
+  },
+  {
+    "no": 1432,
+    "word": "にやにや",
+    "meaning": "စပ်ဖြီးဖြီး",
+    "meaningEn": "grinning",
+    "exampleJp": "人を見て、にやにやするのはやめなさい。"
+  },
+  {
+    "no": 1433,
+    "word": "でこぼこ",
+    "meaning": "မညီမညာဖြစ်ခြင်း",
+    "meaningEn": "bump/bumpy",
+    "exampleJp": "学校の前の道はでこぼこだ。（ナ形）"
+  },
+  {
+    "no": 1434,
+    "word": "それなり",
+    "meaning": "သူ့ဟာနဲ့သူတော့",
+    "meaningEn": "passable",
+    "exampleJp": "このドラマは評判が悪いが、それなりに面白い。"
+  },
+  {
+    "no": 1435,
+    "word": "気が早い",
+    "meaning": "စိတ်စောသော၊ အလောတကြီးဖြစ်သော",
+    "meaningEn": "hasty",
+    "exampleJp": "旅行は来週なのに、もう準備するなんて気が早い。"
+  },
+  {
+    "no": 1436,
+    "word": "気が重い",
+    "meaning": "စိတ်လေးသော၊ စိတ်မောသော",
+    "meaningEn": "dispirited, depressed",
+    "exampleJp": "仕事でミスした翌朝は、とても気が重い。"
+  },
+  {
+    "no": 1437,
+    "word": "気が合う",
+    "meaning": "စိတ်ချင်းတူသည်",
+    "meaningEn": "get along well",
+    "exampleJp": "鈴木さんとは、とても気が合う。"
+  },
+  {
+    "no": 1438,
+    "word": "気が利く",
+    "meaning": "စဉ်းစားတွေးခေါ်တတ်သော၊ အလိုက်သိသော",
+    "meaningEn": "thoughtfuls",
+    "exampleJp": "木村さんは、よく気が利く人だ。"
+  },
+  {
+    "no": 1439,
+    "word": "気がつく",
+    "meaning": "သတိထားမိသည်",
+    "meaningEn": "notice/attentive",
+    "exampleJp": "①駅に着いてから、忘れ物に気がついた。②彼女は、よく気がつく人だ。"
+  },
+  {
+    "no": 1440,
+    "word": "気が強い",
+    "meaning": "စိတ်ဓာတ်ပြင်းထန်သော",
+    "meaningEn": "aggressive",
+    "exampleJp": "妹は気が強いが、そんなところも可愛いと思う。"
+  },
+  {
+    "no": 1441,
+    "word": "気が小さい",
+    "meaning": "သတ္တိနည်းသော၊ ကြောက်တတ်သော",
+    "meaningEn": "timid",
+    "exampleJp": "彼は気が小さいのに、大きなことを言う。"
+  },
+  {
+    "no": 1442,
+    "word": "気を遣う",
+    "meaning": "စိတ်ပူသည်",
+    "meaningEn": "worry about",
+    "exampleJp": "そんなに気を遣わないでください。"
+  },
+  {
+    "no": 1443,
+    "word": "気が進まない",
+    "meaning": "စိတ်မပါသော၊ လုပ်ချင်စိတ်မရှိသော",
+    "meaningEn": "don't feel up to it",
+    "exampleJp": "飲み会に誘われたが、あまり気が進まない。"
+  },
+  {
+    "no": 1444,
+    "word": "気にかかる",
+    "meaning": "စိတ်ပူသည်",
+    "meaningEn": "worry about",
+    "exampleJp": "昨日のテストの結果が気にかかる。"
+  },
+  {
+    "no": 1445,
+    "word": "気にくわない",
+    "meaning": "မကြိုက်ဘူး",
+    "meaningEn": "dislike, unable to stomach",
+    "exampleJp": "あの人の態度は気にくわない。"
+  },
+  {
+    "no": 1446,
+    "word": "心が通う",
+    "meaning": "စိတ်ချင်းဆက်နွှယ်သည်",
+    "meaningEn": "undertand each other",
+    "exampleJp": "二人は言葉はわからなくても、心が通っている。"
+  },
+  {
+    "no": 1447,
+    "word": "心が狭い",
+    "meaning": "စိတ်သဘောထားသေးသိမ်သော",
+    "meaningEn": "petty-minded",
+    "exampleJp": "人のミスが許せないなんて、心が狭い人だ。"
+  },
+  {
+    "no": 1448,
+    "word": "心が動く",
+    "meaning": "စိတ်လှုပ်ရှားသည်",
+    "meaningEn": "moved, tempted",
+    "exampleJp": "試験の前日に飲み会に誘われ、心が動いた。"
+  },
+  {
+    "no": 1449,
+    "word": "心を配る",
+    "meaning": "စာနာထောက်ထားမှုရှိသည်",
+    "meaningEn": "be considerate",
+    "exampleJp": "彼女は常に周囲に心を配っている。"
+  },
+  {
+    "no": 1450,
+    "word": "心を引かれる",
+    "meaning": "စိတ်ဝင်စားသည်",
+    "meaningEn": "attracted",
+    "exampleJp": "日本に来て、茶道に心を引かれた。"
+  },
+  {
+    "no": 1451,
+    "word": "心を許す",
+    "meaning": "ယုံကြည်လက်ခံသည်",
+    "meaningEn": "trust",
+    "exampleJp": "佐藤さんは田中さんにだけ心を許している。"
+  },
+  {
+    "no": 1452,
+    "word": "胸が痛む",
+    "meaning": "ရင်နာသည်",
+    "meaningEn": "pained",
+    "exampleJp": "ニュースで事件を知って、胸が痛んだ。"
+  },
+  {
+    "no": 1453,
+    "word": "胸が一杯になる",
+    "meaning": "ရင်ပြည့်သွားသည် (စိတ်လှုပ်ရှားသည်)",
+    "meaningEn": "have a lump in one's throat",
+    "exampleJp": "両親のやさしい言葉に胸が一杯になった。"
+  },
+  {
+    "no": 1454,
+    "word": "胸をはずませる",
+    "meaning": "ပျော်ရွှင်တဲ့ စိတ်ခံစားချက်၊ ရင်ခုန်သည်",
+    "meaningEn": "heart leaps",
+    "exampleJp": "留学生活を前に胸をはずませている。"
+  },
+  {
+    "no": 1455,
+    "word": "頭が痛い",
+    "meaning": "စိတ်ရှုပ်သော",
+    "meaningEn": "troubled",
+    "exampleJp": "日本は生活費が高いので、頭が痛い。"
+  },
+  {
+    "no": 1456,
+    "word": "頭が固い",
+    "meaning": "ခေါင်းမာသော",
+    "meaningEn": "stubborn",
+    "exampleJp": "父は頭が固くて、話し合いができない。"
+  },
+  {
+    "no": 1457,
+    "word": "頭にくる",
+    "meaning": "စိတ်တိုသည်",
+    "meaningEn": "be mad",
+    "exampleJp": "あの人の態度には本当に頭にくる。"
+  },
+  {
+    "no": 1458,
+    "word": "頭が下がる",
+    "meaning": "အထင်ကြီးလေးစားသည်",
+    "meaningEn": "respect, humbled",
+    "exampleJp": "彼女の努力には頭が下がる。"
+  },
+  {
+    "no": 1459,
+    "word": "顔が広い",
+    "meaning": "လူသိများသော",
+    "meaningEn": "know a lot of people",
+    "exampleJp": "社長は顔が広くて、有名人の知り合いも多い。"
+  },
+  {
+    "no": 1460,
+    "word": "顔を出す",
+    "meaning": "ပါဝင်တက်ရောက်သည်၊ မျက်နှာပြသည်",
+    "meaningEn": "drop by",
+    "exampleJp": "忙しいが、飲み会に少しだけ顔を出した。"
+  },
+  {
+    "no": 1461,
+    "word": "目がない",
+    "meaning": "အရမ်းကြိုက်သော၊ စွဲလမ်းသော",
+    "meaningEn": "love, addicted to",
+    "exampleJp": "私は甘い物に目がない。"
+  },
+  {
+    "no": 1462,
+    "word": "目が離せない",
+    "meaning": "မျက်စိမလွှဲနိုင်သော၊ အကြည့်မခွာနိုင်သော",
+    "meaningEn": "can't take one's eyes off of, can't stop watching",
+    "exampleJp": "好きなドラマから目が離せない。"
+  },
+  {
+    "no": 1463,
+    "word": "目が回る",
+    "meaning": "မျက်စိလည်သည်",
+    "meaningEn": "feel giddy, head is spinning",
+    "exampleJp": "毎日残業で目が回る忙しさだ。"
+  },
+  {
+    "no": 1464,
+    "word": "目に浮かぶ",
+    "meaning": "မြင်ယောင်သည်",
+    "meaningEn": "imagine, think of",
+    "exampleJp": "寂しくなると、国の両親の顔が目に浮かぶ。"
+  },
+  {
+    "no": 1465,
+    "word": "目にする",
+    "meaning": "မြင်တွေ့သည်",
+    "meaningEn": "witness",
+    "exampleJp": "駅のホームで乗客同士のけんかを目にした。"
+  },
+  {
+    "no": 1466,
+    "word": "目に付く",
+    "meaning": "သိသာထင်ရှားသော၊ သတိထားမိသော",
+    "meaningEn": "notice",
+    "exampleJp": "目に付くところにポスターを貼ろう。"
+  },
+  {
+    "no": 1467,
+    "word": "目を疑う",
+    "meaning": "ကိုယ်မြင်ရတာကို မယုံနိုင်ဘဲ သံသယဝင်သည်",
+    "meaningEn": "unable to believe",
+    "exampleJp": "バッグの値段があまりに高くて、目を疑った。"
+  },
+  {
+    "no": 1468,
+    "word": "目を向ける",
+    "meaning": "အာရုံစိုက်ကြည့်သည်",
+    "meaningEn": "be aware, be concious of",
+    "exampleJp": "日本ばかりではなく、世界の出来事にも目を向けよう。"
+  },
+  {
+    "no": 1469,
+    "word": "目を通す",
+    "meaning": "ဖျတ်ခနဲကြည့်သည်",
+    "meaningEn": "glance",
+    "exampleJp": "会議の資料に、ざっと目を通す。"
+  },
+  {
+    "no": 1470,
+    "word": "耳が痛い",
+    "meaning": "နားမခံနိုင်သော",
+    "meaningEn": "be painfully true",
+    "exampleJp": "母から最近の成績について言われ、耳が痛い。"
+  },
+  {
+    "no": 1471,
+    "word": "耳が遠い",
+    "meaning": "နားလေးသော",
+    "meaningEn": "hard of hearing",
+    "exampleJp": "祖父は最近少し耳が遠くなった。"
+  },
+  {
+    "no": 1472,
+    "word": "耳にする",
+    "meaning": "ကြားသည်",
+    "meaningEn": "hear",
+    "exampleJp": "彼について悪いうわさを耳にした。"
+  },
+  {
+    "no": 1473,
+    "word": "耳を傾ける",
+    "meaning": "အာရုံစိုက်ပြီး နားထောင်သည်",
+    "meaningEn": "listen",
+    "exampleJp": "みんなが先生の話に耳を傾けた。"
+  },
+  {
+    "no": 1474,
+    "word": "耳を疑う",
+    "meaning": "ကြားရတာကို သံသယဝင်ခြင်း",
+    "meaningEn": "doubt",
+    "exampleJp": "これまでにない大事件のニュースを聞いて、耳を疑った。"
+  },
+  {
+    "no": 1475,
+    "word": "口がうまい",
+    "meaning": "စကားပြောကောင်းသော",
+    "meaningEn": "glib",
+    "exampleJp": "彼は口がうまいから、気をつけた方がいい。"
+  },
+  {
+    "no": 1476,
+    "word": "口が堅い",
+    "meaning": "နှုတ်လုံသော",
+    "meaningEn": "able to keep a secret",
+    "exampleJp": "親友は口が堅いので、何でも相談できる。"
+  },
+  {
+    "no": 1477,
+    "word": "口が軽い",
+    "meaning": "ပါးစပ်ဖွာသော",
+    "meaningEn": "unable to keep a secret",
+    "exampleJp": "口が軽い人に秘密を話してはいけない。"
+  },
+  {
+    "no": 1478,
+    "word": "口が重い",
+    "meaning": "နှုတ်ဆိတ်သော",
+    "meaningEn": "be incommunicative",
+    "exampleJp": "彼は口が重いから、話が盛り上がらない。"
+  },
+  {
+    "no": 1479,
+    "word": "口が滑る",
+    "meaning": "မမျှော်လင့်ဘဲ ပြောမိသည်",
+    "meaningEn": "make a slip of the tongue",
+    "exampleJp": "つい口が滑って、友達の秘密を話してしまった。"
+  },
+  {
+    "no": 1480,
+    "word": "口が悪い",
+    "meaning": "နှုတ်ကြမ်းသော",
+    "meaningEn": "have a dirty mouth",
+    "exampleJp": "あの人は口が悪いし、不親切だ。"
+  },
+  {
+    "no": 1481,
+    "word": "口にする",
+    "meaning": "စားသည်၊ စကားစသည်",
+    "meaningEn": "mention/eat",
+    "exampleJp": "①自分の意見は、よく考えてから口にしなさい。②どんな料理も口にしてみなければ、おいしいかどうかわからない。"
+  },
+  {
+    "no": 1482,
+    "word": "口に合う",
+    "meaning": "အရသာတွေ့သည်",
+    "meaningEn": "suit someone's taste",
+    "exampleJp": "日本料理は外国からの客の口に合ったようだ。"
+  },
+  {
+    "no": 1483,
+    "word": "口を出す",
+    "meaning": "ကြားဝင်ပြောဆိုသည်၊ ထုတ်ဖော်ပြောဆိုသည်",
+    "meaningEn": "have a say, stick one's nose into",
+    "exampleJp": "あなたは、この件に口を出さないでください。"
+  },
+  {
+    "no": 1484,
+    "word": "手がふさがる",
+    "meaning": "အလုပ်များသည်",
+    "meaningEn": "busy",
+    "exampleJp": "今手がふさがっているので、後でお手伝いします。"
+  },
+  {
+    "no": 1485,
+    "word": "手が空く",
+    "meaning": "အားလပ်သည်",
+    "meaningEn": "free",
+    "exampleJp": "手が空いたので、何かお手伝いしましょうか。"
+  },
+  {
+    "no": 1486,
+    "word": "手がかかる",
+    "meaning": "အလုပ်ရှုပ်သည်၊ လက်ဝင်သည်",
+    "meaningEn": "take a lot of dealing with",
+    "exampleJp": "これは、ずいぶん手がかかる仕事だ。"
+  },
+  {
+    "no": 1487,
+    "word": "手が離せない",
+    "meaning": "လက်မအားသော",
+    "meaningEn": "be in the middle of something",
+    "exampleJp": "すみません。今、手が離せないんですが…。"
+  },
+  {
+    "no": 1488,
+    "word": "手に入れる",
+    "meaning": "လက်ဝယ်ရရှိသည်",
+    "meaningEn": "acquire",
+    "exampleJp": "ずっと欲しかったバッグを手に入れた。"
+  },
+  {
+    "no": 1489,
+    "word": "手にする",
+    "meaning": "ရရှိသည်",
+    "meaningEn": "take hold of, get hold of",
+    "exampleJp": "①デパートの売り場で、きれいなピアスを手にした。②サッカーの大会で優勝を手にした。"
+  },
+  {
+    "no": 1490,
+    "word": "手につかない",
+    "meaning": "အာရုံမရဘူး၊ စိတ်မပါဘူး",
+    "meaningEn": "can't concentrate",
+    "exampleJp": "彼女のことを思うと、勉強が手につかない。"
+  },
+  {
+    "no": 1491,
+    "word": "手をつける",
+    "meaning": "စတင်သည်",
+    "meaningEn": "start working on",
+    "exampleJp": "おとといからゲームに夢中で、宿題に手をつけていない。"
+  },
+  {
+    "no": 1492,
+    "word": "手を貸す",
+    "meaning": "ကူညီပေးသည်",
+    "meaningEn": "give a hand",
+    "exampleJp": "悪いけど、ちょっと手を貸してくれない？"
+  },
+  {
+    "no": 1493,
+    "word": "手を休める",
+    "meaning": "အနားယူသည်",
+    "meaningEn": "take a break",
+    "exampleJp": "仕事の手を休めて、コーヒーを飲んだ。"
+  },
+  {
+    "no": 1494,
+    "word": "手を抜く",
+    "meaning": "ပြီးစလွယ်လုပ်သည်၊ အချောင်ခိုသည်",
+    "meaningEn": "be lazy, slack",
+    "exampleJp": "手を抜かないで、最後まで努力しなさい。"
+  },
+  {
+    "no": 1495,
+    "word": "腕がいい",
+    "meaning": "ကျွမ်းကျင်သော",
+    "meaningEn": "skillful",
+    "exampleJp": "彼は料理の腕がいい。"
+  },
+  {
+    "no": 1496,
+    "word": "腕を磨く",
+    "meaning": "ကျွမ်းကျင်မှုကို မြှင့်တင်သည်၊ လက်ရည်သွေးသည်",
+    "meaningEn": "improve skills",
+    "exampleJp": "料理の腕を磨こうと、教室に通っている。"
+  },
+  {
+    "no": 1497,
+    "word": "腕が上がる",
+    "meaning": "ကျွမ်းကျင်လာသည်",
+    "meaningEn": "skills have improved",
+    "exampleJp": "いつの間にか料理の腕が上がった。"
+  },
+  {
+    "no": 1498,
+    "word": "肩を落とす",
+    "meaning": "စိတ်ပျက်အားလျော့သွားခြင်း၊ စိတ်ဓာတ်ကျသွားခြင်း",
+    "meaningEn": "be discouraged",
+    "exampleJp": "弟はテストで不合格になり、肩を落とした。"
+  },
+  {
+    "no": 1499,
+    "word": "腹が立つ",
+    "meaning": "ဒေါသထွက်သည်",
+    "meaningEn": "get angry",
+    "exampleJp": "兄の言葉に、いちいち腹が立つ。"
+  },
+  {
+    "no": 1500,
+    "word": "腹を抱える",
+    "meaning": "ပြင်းထန်စွာ ရယ်မောသည်",
+    "meaningEn": "laugh hard",
+    "exampleJp": "テレビ番組を見て、腹を抱えて笑った。"
+  },
+  {
+    "no": 1501,
+    "word": "足が出る",
+    "meaning": "ကျော်လွန်သည်",
+    "meaningEn": "go over budget",
+    "exampleJp": "買い物をしすぎて、足が出てしまった。"
+  },
+  {
+    "no": 1502,
+    "word": "足を伸ばす",
+    "meaning": "ခရီးဆန့်သည်",
+    "meaningEn": "go futher to",
+    "exampleJp": "散歩のついでに、美術館まで足を伸ばした。"
+  },
+  {
+    "no": 1503,
+    "word": "足を運ぶ",
+    "meaning": "သွားလာသည်",
+    "meaningEn": "travel to",
+    "exampleJp": "暑い中、足を運んでいただき、申し訳ありません。"
+  },
+  {
+    "no": 1504,
+    "word": "足を引っ張る",
+    "meaning": "အနှောင့်အယှက်ဖြစ်စေသည်၊ ခြေထိုးခံသည်",
+    "meaningEn": "be in the way",
+    "exampleJp": "自分のミスでチームの足を引っ張った。"
+  },
+  {
+    "no": 1505,
+    "word": "何かと",
+    "meaning": "တစ်ခုခုကြုံတိုင်း၊ အကြောင်းအမျိုးမျိုးကြောင့်",
+    "meaningEn": "one way or another",
+    "exampleJp": "最近、何かと忙しい。"
+  },
+  {
+    "no": 1506,
+    "word": "何だかんだ",
+    "meaning": "ဘာညာ",
+    "meaningEn": "one thing or another",
+    "exampleJp": "母は何だかんだとうるさい。"
+  },
+  {
+    "no": 1507,
+    "word": "なぜか",
+    "meaning": "ဘာကြောင့်မှန်းမသိ၊ ဘာလို့လဲဆိုတော့",
+    "meaningEn": "for some reason",
+    "exampleJp": "今日はなぜか食欲がない。"
+  },
+  {
+    "no": 1508,
+    "word": "何だか",
+    "meaning": "ဘာကြောင့်မှန်းမသိ",
+    "meaningEn": "somehow",
+    "exampleJp": "何だか今日は気が重い。"
+  },
+  {
+    "no": 1509,
+    "word": "何しろ",
+    "meaning": "ဘာပဲဖြစ်ဖြစ်၊ အကြောင်းမှာ",
+    "meaningEn": "at any rate",
+    "exampleJp": "最近、疲れ気味だ。何しろ仕事が忙しい。"
+  },
+  {
+    "no": 1510,
+    "word": "何とも（〜ない）",
+    "meaning": "ဘယ်လိုမှ ... ဘူး",
+    "meaningEn": "nothing at all",
+    "exampleJp": "彼のことなんて、もう何とも思っていない。"
+  },
+  {
+    "no": 1511,
+    "word": "どうか",
+    "meaning": "ကျေးဇူးပြုပြီး",
+    "meaningEn": "please",
+    "exampleJp": "この件、どうかよろしくお願いいたします。"
+  },
+  {
+    "no": 1512,
+    "word": "どうにか",
+    "meaning": "တစ်နည်းနည်းနဲ့၊ မဖြစ်ဖြစ်အောင်",
+    "meaningEn": "somehow, in some way",
+    "exampleJp": "ぎりぎりの点だったが、どうにか試験に合格できた。"
+  },
+  {
+    "no": 1513,
+    "word": "どうしても",
+    "meaning": "ဘယ်လိုပဲဖြစ်ဖြစ်၊ တစ်နည်းနည်းနဲ့",
+    "meaningEn": "by all means, inevitably",
+    "exampleJp": "①どうしても志望大学に合格したい。②どうしても論文が書けない。"
+  },
+  {
+    "no": 1514,
+    "word": "どうせ",
+    "meaning": "ဘယ်လိုပဲဖြစ်ဖြစ်",
+    "meaningEn": "anyway",
+    "exampleJp": "うちのチームなんか、どうせ勝てない。"
+  },
+  {
+    "no": 1515,
+    "word": "どうやら",
+    "meaning": "ကြည့်ရတာ၊ ထင်ရတာကတော့",
+    "meaningEn": "evidently",
+    "exampleJp": "どうやら明日は暑くなりそうだ。"
+  },
+  {
+    "no": 1516,
+    "word": "とにかく",
+    "meaning": "ဘာပဲဖြစ်ဖြစ်",
+    "meaningEn": "in any case",
+    "exampleJp": "店は満席かもしれないが、とにかく行ってみよう。"
+  },
+  {
+    "no": 1517,
+    "word": "とても（〜ない）",
+    "meaning": "လုံးဝ (...မဖြစ်နိုင်ဘူး)",
+    "meaningEn": "by any possibility",
+    "exampleJp": "今の日本語力では、とても日本で就職できない。"
+  },
+  {
+    "no": 1518,
+    "word": "より",
+    "meaning": "ထက်ပိုပြီးတော့",
+    "meaningEn": "do more",
+    "exampleJp": "今後はよりいっそう努力するつもりだ。"
+  },
+  {
+    "no": 1519,
+    "word": "いかに",
+    "meaning": "ဘယ်လောက်တောင်၊ ဘယ်လို၊ ဘယ်လောက်များ",
+    "meaningEn": "how",
+    "exampleJp": "日本の技術がいかに進んでいるか、よくわかった。"
+  },
+  {
+    "no": 1520,
+    "word": "いかにも",
+    "meaning": "အမှန်တကယ်...ကဲ့သို့၊ ပြောတဲ့အတိုင်းပဲ သဘောတူသည်",
+    "meaningEn": "indeed",
+    "exampleJp": "あの子はいかにも賢そうだ。"
+  },
+  {
+    "no": 1521,
+    "word": "それで",
+    "meaning": "အဲဒါကြောင့်၊ ဒါကြောင့်",
+    "meaningEn": "and then",
+    "exampleJp": "日本は物価が高い。それで、バイトをしている。"
+  },
+  {
+    "no": 1522,
+    "word": "そこで",
+    "meaning": "ထို့ကြောင့်၊ အဲဒါကြောင့်",
+    "meaningEn": "so, accordingly",
+    "exampleJp": "友達と食事する予定だ。そこで、ネットで評判のいい店を調べた。"
+  },
+  {
+    "no": 1523,
+    "word": "すると",
+    "meaning": "ထိုအခါ၊ အဲဒီမှာ",
+    "meaningEn": "then",
+    "exampleJp": "部下を叱った。すると、彼女は泣き出した。"
+  },
+  {
+    "no": 1524,
+    "word": "なぜなら",
+    "meaning": "ဘာကြောင့်လဲဆိုတော့",
+    "meaningEn": "because",
+    "exampleJp": "彼女は人気がある。なぜなら、気が利くからだ。"
+  },
+  {
+    "no": 1525,
+    "word": "というのも",
+    "meaning": "အကြောင်းရင်းက",
+    "meaningEn": "the reason being",
+    "exampleJp": "最近、少しやせた。というのも、忙しいからだ。"
+  },
+  {
+    "no": 1526,
+    "word": "つまり",
+    "meaning": "တစ်နည်းအားဖြင့်၊ အတိုချုပ်ရရင်",
+    "meaningEn": "in other words",
+    "exampleJp": "明日はテストだが、勉強しない。つまり、あきらめたということだ。"
+  },
+  {
+    "no": 1527,
+    "word": "いわゆる",
+    "meaning": "တစ်နည်းအားဖြင့်ပြောရရင်",
+    "meaningEn": "so-called",
+    "exampleJp": "弟はゲームが大好きで、いわゆるオタクだ。"
+  },
+  {
+    "no": 1528,
+    "word": "その上",
+    "meaning": "ဒီ့အပြင်",
+    "meaningEn": "furthermore",
+    "exampleJp": "この本はわかりやすい。その上、値段も安い。"
+  },
+  {
+    "no": 1529,
+    "word": "そればかりか",
+    "meaning": "ဒါတင်မကဘူး",
+    "meaningEn": "not only that but",
+    "exampleJp": "先輩にごちそうしてもらった。そればかりか、家まで送ってもらった。"
+  },
+  {
+    "no": 1530,
+    "word": "しかも",
+    "meaning": "ထို့အပြင်၊ ထိုသို့ဖြစ်တာတောင်",
+    "meaningEn": "moreover",
+    "exampleJp": "日本の冬は寒い。しかも、雪が降る。"
+  },
+  {
+    "no": 1531,
+    "word": "また",
+    "meaning": "ထပ်ပြီး၊ ထို့အပြင်",
+    "meaningEn": "and",
+    "exampleJp": "彼は留学生だ。また、画家でもある。"
+  },
+  {
+    "no": 1532,
+    "word": "しかし",
+    "meaning": "သို့သော်လည်းပဲ",
+    "meaningEn": "but",
+    "exampleJp": "けんかをして謝った。しかし、彼女は許してくれなかった。"
+  },
+  {
+    "no": 1533,
+    "word": "ところが",
+    "meaning": "သို့သော်လည်း",
+    "meaningEn": "whereas",
+    "exampleJp": "昨日は飲み会だった。ところが、急に中止になった。"
+  },
+  {
+    "no": 1534,
+    "word": "それでも",
+    "meaning": "အဲဒါတောင်မှ",
+    "meaningEn": "even then",
+    "exampleJp": "彼は謝ってきた。それでも、許せなかった。"
+  },
+  {
+    "no": 1535,
+    "word": "（それ）にもかかわらず",
+    "meaning": "သို့ပြုစေကာမူ",
+    "meaningEn": "despite",
+    "exampleJp": "この店のサービスは最悪だ。それにもかかわらず、客は多い。"
+  },
+  {
+    "no": 1536,
+    "word": "そうはいっても",
+    "meaning": "အဲလိုပြောပေမယ့်လည်း၊ သော်ငြားလည်း",
+    "meaningEn": "having said that",
+    "exampleJp": "勉強は嫌いだ。そうはいっても、しないわけにはいかない。"
+  },
+  {
+    "no": 1537,
+    "word": "それにしては",
+    "meaning": "သော်လည်း၊ လျက်၊ ပါလျက်နဲ့၊ ပေမယ့်လည်း",
+    "meaningEn": "considering",
+    "exampleJp": "彼はアメリカに5年も留学していた。それにしては、英語が下手だ。"
+  },
+  {
+    "no": 1538,
+    "word": "一方",
+    "meaning": "တစ်ဖက်မှာတော့",
+    "meaningEn": "meanwhile",
+    "exampleJp": "A大学は東京にある。一方、B大学は地方にある。"
+  },
+  {
+    "no": 1539,
+    "word": "ただ",
+    "meaning": "သို့သော်လည်း၊ သာလျှင်",
+    "meaningEn": "just",
+    "exampleJp": "毎年、海外旅行に行く。ただ、去年は行けなかった。"
+  },
+  {
+    "no": 1540,
+    "word": "ただし",
+    "meaning": "ခြွင်းချက်အနေနဲ့ ပြောရင်၊ မှတ်ချက်အနေနဲ့ ပြောရင်",
+    "meaningEn": "provided, however",
+    "exampleJp": "テストは3時まで。ただし、延長する場合もある。"
+  },
+  {
+    "no": 1541,
+    "word": "なお",
+    "meaning": "ဒါ့ထက်၊ ဒီ့ပြင်",
+    "meaningEn": "in addition, additionally",
+    "exampleJp": "明日は運動会です。なお、昼ご飯はめいめい持ってきてください。"
+  },
+  {
+    "no": 1542,
+    "word": "または",
+    "meaning": "သို့မဟုတ်",
+    "meaningEn": "or",
+    "exampleJp": "お問い合わせは、メールまたはお電話でどうぞ。"
+  },
+  {
+    "no": 1543,
+    "word": "それとも",
+    "meaning": "ဒါမှမဟုတ်ရင်",
+    "meaningEn": "or",
+    "exampleJp": "会議は月曜日がいいですか。それとも、火曜日がいいですか。"
+  },
+  {
+    "no": 1544,
+    "word": "ところで",
+    "meaning": "စကားမစပ်",
+    "meaningEn": "by the way",
+    "exampleJp": "授業を終わります。ところで、マリアさんの欠席理由を誰か知っていますか。"
+  },
+  {
+    "no": 1545,
+    "word": "さて",
+    "meaning": "ကဲ၊ အခုတော့",
+    "meaningEn": "now",
+    "exampleJp": "さて、次の問題に進みましょう。"
+  },
+  {
+    "no": 1546,
+    "word": "それでは",
+    "meaning": "ဒါဆိုရင်",
+    "meaningEn": "well",
+    "exampleJp": "それでは、これで今日の授業を終わります。"
+  }
+]

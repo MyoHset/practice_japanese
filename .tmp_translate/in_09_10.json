@@ -1,0 +1,1955 @@
+[
+  {
+    "no": 1048,
+    "word": "測定",
+    "meaning": "တိုင်းတာခြင်း",
+    "meaningEn": "measurement",
+    "exampleJp": "学校で身長と体重を測定した。"
+  },
+  {
+    "no": 1049,
+    "word": "定期的な",
+    "meaning": "ပုံမှန်ဖြစ်သော၊ အချိန်မှန်ဖြစ်သော",
+    "meaningEn": "periodic",
+    "exampleJp": "定期的に健康診断を受けている。"
+  },
+  {
+    "no": 1050,
+    "word": "血圧",
+    "meaning": "သွေးအား၊ သွေးပေါင်",
+    "meaningEn": "blood pressure",
+    "exampleJp": "最近、血圧が高い。"
+  },
+  {
+    "no": 1051,
+    "word": "体力",
+    "meaning": "ခွန်အား",
+    "meaningEn": "physical strength",
+    "exampleJp": "体力も気力も問題ない。"
+  },
+  {
+    "no": 1052,
+    "word": "心身",
+    "meaning": "စိတ်နှလုံးနှင့် ခန္ဓာကိုယ်၊ ကိုယ်စိတ်နှစ်ပါး",
+    "meaningEn": "body and soul",
+    "exampleJp": "健康のためには心身のバランスが大切だ。"
+  },
+  {
+    "no": 1053,
+    "word": "健やかな",
+    "meaning": "ကျန်းမာသန်စွမ်းသော",
+    "meaningEn": "healthy",
+    "exampleJp": "子ども達はみんな、健やかに成長した。"
+  },
+  {
+    "no": 1054,
+    "word": "かたよる",
+    "meaning": "တစ်ဖက်စောင်းသည်၊ မညီမျှခြင်း",
+    "meaningEn": "unbalanced",
+    "exampleJp": "最近、栄養がかたよっている。"
+  },
+  {
+    "no": 1055,
+    "word": "小柄な",
+    "meaning": "ကိုယ်ခန္ဓာသေးငယ်သော",
+    "meaningEn": "small built",
+    "exampleJp": "彼女は、どちらかと言うと小柄な方だ。"
+  },
+  {
+    "no": 1056,
+    "word": "寿命",
+    "meaning": "သက်တမ်း",
+    "meaningEn": "duration of life",
+    "exampleJp": "日本人女性は世界一寿命が長い。"
+  },
+  {
+    "no": 1057,
+    "word": "一般に",
+    "meaning": "သာမန်အားဖြင့်",
+    "meaningEn": "generally",
+    "exampleJp": "一般に、男性より女性の方が寿命が長い。"
+  },
+  {
+    "no": 1058,
+    "word": "手首",
+    "meaning": "လက်ကောက်ဝတ်",
+    "meaningEn": "wrist",
+    "exampleJp": "毎日、手首で血圧を測っている。"
+  },
+  {
+    "no": 1059,
+    "word": "かかと",
+    "meaning": "ခြေဖနောင့်",
+    "meaningEn": "heel",
+    "exampleJp": "歩きすぎて、かかとが痛む。"
+  },
+  {
+    "no": 1060,
+    "word": "つま先",
+    "meaning": "ခြေဖျား",
+    "meaningEn": "toe",
+    "exampleJp": "靴を脱いで、つま先を伸ばす。"
+  },
+  {
+    "no": 1061,
+    "word": "血管",
+    "meaning": "သွေးကြော",
+    "meaningEn": "blood vessel",
+    "exampleJp": "年とともに血管が弱くなる。"
+  },
+  {
+    "no": 1062,
+    "word": "さらさら",
+    "meaning": "စေးကပ်ခြင်းမရှိဘဲ ချောမွေ့နေခြင်း",
+    "meaningEn": "smooth/smoothly",
+    "exampleJp": "たまねぎを食べると、血液がさらさらになるらしい。"
+  },
+  {
+    "no": 1063,
+    "word": "筋肉",
+    "meaning": "ကြွက်သား",
+    "meaningEn": "muscle",
+    "exampleJp": "毎日、筋肉をトレーニングしている。"
+  },
+  {
+    "no": 1064,
+    "word": "障がい",
+    "meaning": "မသန်စွမ်းမှု",
+    "meaningEn": "disability",
+    "exampleJp": "耳に軽い障がいを持っている。"
+  },
+  {
+    "no": 1065,
+    "word": "乗り越える",
+    "meaning": "အခက်အခဲကို ကျော်လွှားသည်",
+    "meaningEn": "overcome",
+    "exampleJp": "人より努力して、障がいを乗り越えた。"
+  },
+  {
+    "no": 1066,
+    "word": "傷跡",
+    "meaning": "အမာရွတ်",
+    "meaningEn": "scar",
+    "exampleJp": "かいたところに傷跡が残った。"
+  },
+  {
+    "no": 1067,
+    "word": "いびき",
+    "meaning": "ဟောက်သံ",
+    "meaningEn": "snoring",
+    "exampleJp": "自分のいびきの音で目が覚めた。"
+  },
+  {
+    "no": 1068,
+    "word": "体が持つ",
+    "meaning": "ခန္ဓာကိုယ် ခံနိုင်ရည်ရှိသည်၊ အင်အားရှိသည်",
+    "meaningEn": "one's body will last",
+    "exampleJp": "この忙しさでは体が持たない。"
+  },
+  {
+    "no": 1069,
+    "word": "休養",
+    "meaning": "အပန်းဖြေခြင်း",
+    "meaningEn": "rest",
+    "exampleJp": "医者に、少し休養をとった方がいいと言われた。"
+  },
+  {
+    "no": 1070,
+    "word": "疲労",
+    "meaning": "မောပန်းခြင်း",
+    "meaningEn": "fatigue",
+    "exampleJp": "疲労がたまる前に休むようにしている。"
+  },
+  {
+    "no": 1071,
+    "word": "不調",
+    "meaning": "အခြေအနေမကောင်းမှု၊ အခြေအနေမကောင်းသော",
+    "meaningEn": "fail/failing",
+    "exampleJp": "体の不調を感じたら、すぐに病院に行く。"
+  },
+  {
+    "no": 1072,
+    "word": "体調",
+    "meaning": "ခန္ဓာကိုယ်အခြေအနေ",
+    "meaningEn": "body condition",
+    "exampleJp": "体調を崩したので、会社を休んだ。"
+  },
+  {
+    "no": 1073,
+    "word": "やや",
+    "meaning": "အနည်းငယ်",
+    "meaningEn": "a little",
+    "exampleJp": "少し寝たら、体がやや楽になった。"
+  },
+  {
+    "no": 1074,
+    "word": "寝心地",
+    "meaning": "အိပ်လို့အဆင်ပြေခြင်း",
+    "meaningEn": "the feeling in bed",
+    "exampleJp": "寝心地のいい枕を買ったら、よく寝られるようになった。"
+  },
+  {
+    "no": 1075,
+    "word": "大した",
+    "meaning": "ကြီးကျယ်သော၊ အထင်ကြီးစရာကောင်းသော (အငြင်းဝါကျတွင် သိပ်မဟုတ်သော)",
+    "meaningEn": "quite",
+    "exampleJp": "①大したことはないと思っても、病院に行く。②中学生でオリンピック選手とは、大したものだ。"
+  },
+  {
+    "no": 1076,
+    "word": "念のため",
+    "meaning": "ပိုသေချာဖို့အတွက်",
+    "meaningEn": "just in case",
+    "exampleJp": "症状は軽いが、念のため病院で診てもらう。"
+  },
+  {
+    "no": 1077,
+    "word": "通院",
+    "meaning": "ဆေးရုံသို့ ပုံမှန်သွားရောက်ကုသခြင်း",
+    "meaningEn": "visiting the hospital",
+    "exampleJp": "月に1回、検査のために通院している。"
+  },
+  {
+    "no": 1078,
+    "word": "レントゲン",
+    "meaning": "ဓာတ်မှန် (X-ray)",
+    "meaningEn": "X-ray",
+    "exampleJp": "念のため、レントゲンを撮ってもらった。"
+  },
+  {
+    "no": 1079,
+    "word": "さらに",
+    "meaning": "ထပ်ပြီး၊ နောက်ထပ်",
+    "meaningEn": "further/more",
+    "exampleJp": "①一度検査をして、さらに詳しく検査する。②雨はさらに強くなってきた。"
+  },
+  {
+    "no": 1080,
+    "word": "おとろえる",
+    "meaning": "အားနည်းလာသည်၊ ဆုတ်ယုတ်သည်၊ ယိုယွင်းသည်",
+    "meaningEn": "deteriorate",
+    "exampleJp": "筋肉がおとろえないように運動している。"
+  },
+  {
+    "no": 1081,
+    "word": "きたえる",
+    "meaning": "ခိုင်မာအောင်လုပ်သည်၊ သန်မာအောင်လေ့ကျင့်သည်",
+    "meaningEn": "train",
+    "exampleJp": "かぜをひかないように体をきたえる。"
+  },
+  {
+    "no": 1082,
+    "word": "適度な",
+    "meaning": "အသင့်အတင့်ဖြစ်သော",
+    "meaningEn": "moderate",
+    "exampleJp": "健康のために適度な運動が必要だ。"
+  },
+  {
+    "no": 1083,
+    "word": "予防",
+    "meaning": "ကြိုတင်ကာကွယ်မှု",
+    "meaningEn": "prevention",
+    "exampleJp": "クリームで日焼けを予防する。"
+  },
+  {
+    "no": 1084,
+    "word": "補給する",
+    "meaning": "ဖြည့်စွက်သည်၊ ထောက်ပံ့ပေးသည်",
+    "meaningEn": "replenish",
+    "exampleJp": "熱中症を防ぐために水分を補給した。"
+  },
+  {
+    "no": 1085,
+    "word": "不足",
+    "meaning": "မလုံမလောက်ဖြစ်ခြင်း",
+    "meaningEn": "lacking",
+    "exampleJp": "ビタミンが不足しているようだ。"
+  },
+  {
+    "no": 1086,
+    "word": "サプリメント",
+    "meaning": "အာဟာရဖြည့်ဆေး၊ ဖြည့်စွက်စာ",
+    "meaningEn": "supplement",
+    "exampleJp": "毎日、サプリメントをとっている。"
+  },
+  {
+    "no": 1087,
+    "word": "取り戻す",
+    "meaning": "ပြန်ရရှိသည်၊ ပြန်သိမ်းသည်",
+    "meaningEn": "take back",
+    "exampleJp": "規則正しい生活をして、健康を取り戻した。"
+  },
+  {
+    "no": 1088,
+    "word": "ワクチン",
+    "meaning": "ကာကွယ်ဆေး",
+    "meaningEn": "vaccine",
+    "exampleJp": "病院で新しいワクチンを注射してもらった。"
+  },
+  {
+    "no": 1089,
+    "word": "加入する",
+    "meaning": "အသင်းအဖွဲ့သို့ ပါဝင်သည်၊ ဝင်ရောက်သည်",
+    "meaningEn": "join",
+    "exampleJp": "保険に加入して、病気の治療に備えている。"
+  },
+  {
+    "no": 1090,
+    "word": "医師",
+    "meaning": "ဆရာဝန်",
+    "meaningEn": "doctor",
+    "exampleJp": "よい医師がいる病院を探している。"
+  },
+  {
+    "no": 1091,
+    "word": "くれぐれも",
+    "meaning": "အထူးတလည်၊ ထပ်ခါထပ်ခါ (ဂရုစိုက်ရန် မေတ္တာရပ်ခံရာတွင်သုံးသည်)",
+    "meaningEn": "earnestly",
+    "exampleJp": "くれぐれもお体をお大事になさってください。"
+  },
+  {
+    "no": 1092,
+    "word": "具体的な",
+    "meaning": "လက်တွေ့ကျကျ၊ အသေးစိတ်",
+    "meaningEn": "specific",
+    "exampleJp": "今の症状を具体的に教えてください。"
+  },
+  {
+    "no": 1093,
+    "word": "程度",
+    "meaning": "အတိုင်းအတာ",
+    "meaningEn": "degree",
+    "exampleJp": "痛みの程度を人に説明するのは難しい。"
+  },
+  {
+    "no": 1094,
+    "word": "ぼうっと",
+    "meaning": "တွေးဝေငေးငိုင်ခြင်း၊ မှုန်ဝါးဝါးဖြစ်ခြင်း",
+    "meaningEn": "absent-mindedly/faintly",
+    "exampleJp": "①最近、祖父はぼうっとしていることが多い。②向こうにぼうっと山が見える。"
+  },
+  {
+    "no": 1095,
+    "word": "ふらふら",
+    "meaning": "ယောင်ချာချာဖြစ်သော၊ ခေါင်းမူးဝေသော",
+    "meaningEn": "dizzy/staggeringly",
+    "exampleJp": "今朝から頭がふらふらしている。"
+  },
+  {
+    "no": 1096,
+    "word": "意識",
+    "meaning": "သတိစိတ်",
+    "meaningEn": "consciousness",
+    "exampleJp": "頭を打って、意識を失った。"
+  },
+  {
+    "no": 1097,
+    "word": "しゃがむ",
+    "meaning": "ဆောင့်ကြောင့်ထိုင်သည်",
+    "meaningEn": "crouch",
+    "exampleJp": "めまいがして、その場にしゃがんだ。"
+  },
+  {
+    "no": 1098,
+    "word": "視野",
+    "meaning": "မြင်ကွင်း၊ နယ်ပယ်",
+    "meaningEn": "field of view",
+    "exampleJp": "①最近周りが見えにくく、視野が狭くなった。②視野を広げるために留学を決めた。"
+  },
+  {
+    "no": 1099,
+    "word": "呼吸",
+    "meaning": "အသက်ရှူခြင်း၊ ထွက်သက်ဝင်သက်",
+    "meaningEn": "breath",
+    "exampleJp": "寝ている間に呼吸が止まることがあるらしい。"
+  },
+  {
+    "no": 1100,
+    "word": "詰まる",
+    "meaning": "ပိတ်ဆို့သည်၊ ပြည့်ကျပ်သည်",
+    "meaningEn": "stuff/pack",
+    "exampleJp": "①鼻が詰まって、苦しい。②スーツケースにお土産が詰まっている。"
+  },
+  {
+    "no": 1101,
+    "word": "耐える",
+    "meaning": "သည်းညည်းခံသည်",
+    "meaningEn": "bear",
+    "exampleJp": "腹痛がひどく、耐えられない。"
+  },
+  {
+    "no": 1102,
+    "word": "便秘",
+    "meaning": "ဝမ်းချုပ်ခြင်း",
+    "meaningEn": "constipation",
+    "exampleJp": "便秘が続いているので、薬を飲んだ。"
+  },
+  {
+    "no": 1103,
+    "word": "〜気味",
+    "meaning": "〜လိုခံစားခြင်း",
+    "meaningEn": "feeling, a touch of",
+    "exampleJp": "かぜ気味で、気分がすっきりしない。"
+  },
+  {
+    "no": 1104,
+    "word": "寒気",
+    "meaning": "ချမ်းစိမ့်စိမ့်ဖြစ်ခြင်း",
+    "meaningEn": "shivers",
+    "exampleJp": "かぜなのか、寒気がする。"
+  },
+  {
+    "no": 1105,
+    "word": "ねじる",
+    "meaning": "တွန့်လိမ်သည်၊ လိမ်ကောက်သည်",
+    "meaningEn": "sprain",
+    "exampleJp": "転んで、足をねじった。"
+  },
+  {
+    "no": 1106,
+    "word": "しっしん",
+    "meaning": "အပူအပိမ့်ထွက်ခြင်း",
+    "meaningEn": "rash",
+    "exampleJp": "腕のしっしんが、かゆくて寝られない。"
+  },
+  {
+    "no": 1107,
+    "word": "はれる",
+    "meaning": "ရောင်ကိုင်းသည်",
+    "meaningEn": "swell",
+    "exampleJp": "ねじったところが赤くはれてきた。"
+  },
+  {
+    "no": 1108,
+    "word": "しきりに",
+    "meaning": "မကြာမကြာ",
+    "meaningEn": "frequently",
+    "exampleJp": "彼は腕のしっしんをしきりにかいている。"
+  },
+  {
+    "no": 1109,
+    "word": "異常",
+    "meaning": "ထူးကဲသော၊ ပုံမှန်မဟုတ်သော",
+    "meaningEn": "abnormality/abnormal",
+    "exampleJp": "検査で心臓に異常が見つかった。"
+  },
+  {
+    "no": 1110,
+    "word": "伴う",
+    "meaning": "အတူပါလာသည်",
+    "meaningEn": "accompanied by",
+    "exampleJp": "この病気は痛みを伴うようだ。"
+  },
+  {
+    "no": 1111,
+    "word": "単なる",
+    "meaning": "ရိုးရိုးဖြစ်သော၊ သာမန်မျှသာဖြစ်သော",
+    "meaningEn": "just a",
+    "exampleJp": "彼の症状は単なるかぜではないようだ。"
+  },
+  {
+    "no": 1112,
+    "word": "伝染",
+    "meaning": "ကူးစက်ခြင်း",
+    "meaningEn": "contagion",
+    "exampleJp": "この病気は伝染する可能性はないそうだ。"
+  },
+  {
+    "no": 1113,
+    "word": "反応",
+    "meaning": "တုံ့ပြန်မှု",
+    "meaningEn": "response",
+    "exampleJp": "くしゃみや鼻水は、花粉のアレルギー反応の症状だ。"
+  },
+  {
+    "no": 1114,
+    "word": "病む",
+    "meaning": "ရောဂါစွဲသည်",
+    "meaningEn": "ill",
+    "exampleJp": "現代は心を病んでいる人が少なくない。"
+  },
+  {
+    "no": 1115,
+    "word": "負傷",
+    "meaning": "ထိခိုက်ဒဏ်ရာရခြင်း",
+    "meaningEn": "injury",
+    "exampleJp": "事故で負傷し、救急車で運ばれた。"
+  },
+  {
+    "no": 1116,
+    "word": "重体",
+    "meaning": "ရောဂါကျွမ်းခြင်း၊ စိုးရိမ်ရသောအခြေအနေ",
+    "meaningEn": "serious condition",
+    "exampleJp": "車にひかれた人が重体になっている。"
+  },
+  {
+    "no": 1117,
+    "word": "熱中症",
+    "meaning": "အပူရှပ်ခြင်း",
+    "meaningEn": "heat stroke",
+    "exampleJp": "この季節は熱中症に気をつけなければいけない。"
+  },
+  {
+    "no": 1118,
+    "word": "細菌",
+    "meaning": "ရောဂါပိုး",
+    "meaningEn": "bacteria",
+    "exampleJp": "傷口から細菌が入ったようだ。"
+  },
+  {
+    "no": 1119,
+    "word": "つまずく",
+    "meaning": "ခလုတ်တိုက်သည်",
+    "meaningEn": "trip/setback",
+    "exampleJp": "①つまずいて転んでしまい、足を骨折した。②それは人生で初めてつまずいた出来事だった。"
+  },
+  {
+    "no": 1120,
+    "word": "医療",
+    "meaning": "ဆေးကုသမှု",
+    "meaningEn": "healthcare, medical service",
+    "exampleJp": "日本の医療は、かなり進んでいる。"
+  },
+  {
+    "no": 1121,
+    "word": "高度",
+    "meaning": "အဆင့်မြင့်သော၊ အမြင့်",
+    "meaningEn": "high degree/advanced",
+    "exampleJp": "この病院なら、高度な医療が受けられる。"
+  },
+  {
+    "no": 1122,
+    "word": "実績",
+    "meaning": "တကယ့်အကျိုးဖြစ်ထွန်းမှု",
+    "meaningEn": "result, experience",
+    "exampleJp": "手術の実績で病院を選ぶ。"
+  },
+  {
+    "no": 1123,
+    "word": "負担",
+    "meaning": "ဝန်ထုပ်ဝန်ပိုး၊ အကုန်အကျခံခြင်း",
+    "meaningEn": "burden",
+    "exampleJp": "この病気は治療費の負担が大きい。"
+  },
+  {
+    "no": 1124,
+    "word": "適用",
+    "meaning": "အသုံးချခြင်း",
+    "meaningEn": "application",
+    "exampleJp": "この病気の治療には保険が適用される。"
+  },
+  {
+    "no": 1125,
+    "word": "手当て",
+    "meaning": "ဆေးကုသခြင်း",
+    "meaningEn": "treatment",
+    "exampleJp": "けがをしたので、すぐに手当てをした。"
+  },
+  {
+    "no": 1126,
+    "word": "尽くす",
+    "meaning": "ကျေပွန်သည်၊ အစွမ်းကုန်ကြိုးစားသည်",
+    "meaningEn": "do everything",
+    "exampleJp": "医者は母の治療に全力を尽くしてくれた。"
+  },
+  {
+    "no": 1127,
+    "word": "薬品",
+    "meaning": "ဆေးဝါး",
+    "meaningEn": "medicine",
+    "exampleJp": "薬品の扱いには十分に注意する。"
+  },
+  {
+    "no": 1128,
+    "word": "作用",
+    "meaning": "လုပ်ဆောင်ချက်၊ သက်ရောက်မှု",
+    "meaningEn": "effect",
+    "exampleJp": "説明書を読んで、薬の作用を知る。"
+  },
+  {
+    "no": 1129,
+    "word": "目安",
+    "meaning": "ခန့်မှန်းခြေ၊ အကြမ်းဖျင်းလျာထားချက်",
+    "meaningEn": "an aim, standard",
+    "exampleJp": "大人は1回3粒を目安に飲んでください。"
+  },
+  {
+    "no": 1130,
+    "word": "副作用",
+    "meaning": "ဘေးထွက်ဆိုးကျိုး",
+    "meaningEn": "side effect",
+    "exampleJp": "薬の副作用で気分が悪くなることがある。"
+  },
+  {
+    "no": 1131,
+    "word": "余計に",
+    "meaning": "အပိုထပ်လျှံစွာ၊ မလိုအပ်ဘဲ ပို၍",
+    "meaningEn": "unnecessarily/in excess",
+    "exampleJp": "①薬を飲んだら、余計に気分が悪くなった。②人より余計にリハビリをした。"
+  },
+  {
+    "no": 1132,
+    "word": "余計な",
+    "meaning": "အပိုအလျှံဖြစ်သော၊ မလိုအပ်သော",
+    "meaningEn": "excessive",
+    "exampleJp": "家族に余計な心配をかけたくない。"
+  },
+  {
+    "no": 1133,
+    "word": "もむ",
+    "meaning": "နှိပ်နယ်သည်",
+    "meaningEn": "massage",
+    "exampleJp": "肩が凝ったので、友達にもんでもらった。"
+  },
+  {
+    "no": 1134,
+    "word": "告げる",
+    "meaning": "အသိပေးပြောကြားသည်၊ တိုင်ကြားသည်",
+    "meaningEn": "tell",
+    "exampleJp": "医師に病名を告げられ、ショックだった。"
+  },
+  {
+    "no": 1135,
+    "word": "覚悟",
+    "meaning": "စိတ်ကိုကြိုတင်ပြင်ဆင်ခြင်း၊ စိတ်ဆုံးဖြတ်ခြင်း",
+    "meaningEn": "preparation",
+    "exampleJp": "医者と話し、最悪の場合を覚悟した。"
+  },
+  {
+    "no": 1136,
+    "word": "看病",
+    "meaning": "လူနာပြုစုခြင်း",
+    "meaningEn": "nursing",
+    "exampleJp": "かぜをひいて、彼女に看病してもらった。"
+  },
+  {
+    "no": 1137,
+    "word": "配慮",
+    "meaning": "စာနာထောက်ထားခြင်း",
+    "meaningEn": "consideration",
+    "exampleJp": "あの医師は患者への配慮が不足している。"
+  },
+  {
+    "no": 1138,
+    "word": "遺伝",
+    "meaning": "မျိုးရိုးလိုက်ခြင်း",
+    "meaningEn": "hereditary",
+    "exampleJp": "この病気は遺伝するらしい。"
+  },
+  {
+    "no": 1139,
+    "word": "克服する",
+    "meaning": "အခက်အခဲကို ကျော်လွှားနိုင်သည်",
+    "meaningEn": "overcome",
+    "exampleJp": "病気を克服して、仕事に戻った。"
+  },
+  {
+    "no": 1140,
+    "word": "リハビリ",
+    "meaning": "ရောဂါဒဏ်ရာကို ပြန်ကောင်းအောင် လေ့ကျင့်ခြင်း",
+    "meaningEn": "rehabilitation",
+    "exampleJp": "しばらくは、病院でリハビリを続ける。"
+  },
+  {
+    "no": 1141,
+    "word": "肌",
+    "meaning": "အသားအရေ",
+    "meaningEn": "skin",
+    "exampleJp": "冬は肌が乾燥しやすい。"
+  },
+  {
+    "no": 1142,
+    "word": "手入れ",
+    "meaning": "ပြုစုပျိုးထောင်ခြင်း",
+    "meaningEn": "care",
+    "exampleJp": "毎日、素肌の手入れに時間をかける。"
+  },
+  {
+    "no": 1143,
+    "word": "ケア",
+    "meaning": "ပြုစုစောင့်ရှောက်ခြင်း",
+    "meaningEn": "care",
+    "exampleJp": "お風呂の後の素肌のケアは欠かせない。"
+  },
+  {
+    "no": 1144,
+    "word": "維持",
+    "meaning": "ထိန်းသိမ်းရေး",
+    "meaningEn": "maintenance",
+    "exampleJp": "きれいな肌を維持したい。"
+  },
+  {
+    "no": 1145,
+    "word": "機能",
+    "meaning": "စွမ်းဆောင်မှု",
+    "meaningEn": "function",
+    "exampleJp": "ようやく肌の機能が回復した。"
+  },
+  {
+    "no": 1146,
+    "word": "かえって",
+    "meaning": "ပြောင်းပြန်အားဖြင့်",
+    "meaningEn": "rather",
+    "exampleJp": "マッサージをしたら、かえって顔にしわが増えた。"
+  },
+  {
+    "no": 1147,
+    "word": "刺激",
+    "meaning": "လှုံ့ဆော်ခြင်း",
+    "meaningEn": "stimulation",
+    "exampleJp": "①この化粧品は刺激が強くて、肌が赤くなる。②旅行は、いろいろな刺激を受けるので楽しい。"
+  },
+  {
+    "no": 1148,
+    "word": "かさかさ",
+    "meaning": "ခြောက်သွေ့ကြမ်းတမ်းသော",
+    "meaningEn": "dry, flaky/dry",
+    "exampleJp": "かかとが乾燥して、かさかさだ。"
+  },
+  {
+    "no": 1149,
+    "word": "低下する",
+    "meaning": "ကျဆင်းသည်",
+    "meaningEn": "weaken",
+    "exampleJp": "素肌の機能が低下している。"
+  },
+  {
+    "no": 1150,
+    "word": "くっきり",
+    "meaning": "ထင်ရှားပြတ်သားစွာ၊ ရှင်းလင်းစွာ",
+    "meaningEn": "clearly",
+    "exampleJp": "日焼けの跡がくっきりついてしまった。"
+  },
+  {
+    "no": 1151,
+    "word": "つや",
+    "meaning": "ချောမွတ်တောက်ပခြင်း",
+    "meaningEn": "glossiness",
+    "exampleJp": "皮膚のつやが、だんだんなくなってきた。"
+  },
+  {
+    "no": 1152,
+    "word": "脂肪",
+    "meaning": "အဆီဓာတ်",
+    "meaningEn": "fat",
+    "exampleJp": "運動を止めたら、脂肪がついてしまった。"
+  },
+  {
+    "no": 1153,
+    "word": "肥満",
+    "meaning": "အဝလွန်ခြင်း",
+    "meaningEn": "obesity",
+    "exampleJp": "肥満は健康によくない。"
+  },
+  {
+    "no": 1154,
+    "word": "減量",
+    "meaning": "ကိုယ်အလေးချိန်ချခြင်း",
+    "meaningEn": "weight loss",
+    "exampleJp": "ダイエットで減量に成功した。"
+  },
+  {
+    "no": 1155,
+    "word": "急激な",
+    "meaning": "ပြင်းထန်သော၊ ရုတ်တရက်ဖြစ်သော",
+    "meaningEn": "drastic",
+    "exampleJp": "急激なダイエットは、かえって後で太る。"
+  },
+  {
+    "no": 1156,
+    "word": "一向に",
+    "meaning": "လုံးဝ (မ……ဘူး)",
+    "meaningEn": "the least bit, at all",
+    "exampleJp": "半年もダイエットしているのに、一向にやせない。"
+  },
+  {
+    "no": 1157,
+    "word": "疑わしい",
+    "meaning": "သံသယဖြစ်သော၊ မရေမရာဖြစ်သော",
+    "meaningEn": "doubtful",
+    "exampleJp": "このダイエット食品の効果は疑わしい。"
+  },
+  {
+    "no": 1158,
+    "word": "姿勢",
+    "meaning": "ကိုယ်ဟန်အနေအထား၊ အမူအရာ",
+    "meaningEn": "posture/attitude",
+    "exampleJp": "①姿勢をよくすれば、太らない。②人間は、いくつになっても学ぶ姿勢が大切だ。"
+  },
+  {
+    "no": 1159,
+    "word": "医者にかかる",
+    "meaning": "ဆရာဝန်ကို ပြသည်",
+    "meaningEn": "visit (a doctor)",
+    "exampleJp": "去年から、美容外科の医者にかかっている。"
+  },
+  {
+    "no": 1160,
+    "word": "依存",
+    "meaning": "မှီခိုအားကိုးခြင်း",
+    "meaningEn": "dependent",
+    "exampleJp": "きれいになるために手術に依存する女性が多い。"
+  },
+  {
+    "no": 1161,
+    "word": "映す",
+    "meaning": "ထင်ဟပ်သည်",
+    "meaningEn": "show",
+    "exampleJp": "鏡に顔を映しながら、笑顔を作る。"
+  },
+  {
+    "no": 1162,
+    "word": "騒音",
+    "meaning": "ဆူညံသံ",
+    "meaningEn": "noise",
+    "exampleJp": "騒音を巡って、アパートでトラブルが起きている。"
+  },
+  {
+    "no": 1163,
+    "word": "続出する",
+    "meaning": "ဆက်တိုက်ပေါ်ပေါက်သည်၊ တစ်ခုပြီးတစ်ခုဖြစ်ပေါ်သည်",
+    "meaningEn": "appear one after another",
+    "exampleJp": "最近、近所でのトラブルが続出している。"
+  },
+  {
+    "no": 1164,
+    "word": "思わず",
+    "meaning": "အမှတ်မထင်",
+    "meaningEn": "couldn't help",
+    "exampleJp": "近くで大声が聞こえたので、思わず窓から外を見た。"
+  },
+  {
+    "no": 1165,
+    "word": "一方",
+    "meaning": "① တစ်ဖက်တည်းသို့ ဦးတည်ခြင်း (...ဖို့ပဲသိတယ်) ② တစ်ဖက်၊ တစ်ဖက်စွန်း",
+    "meaningEn": "keep on/one side",
+    "exampleJp": "①近所の人間関係は悪化する一方だ。\n②一方の話だけを聞いても、問題は解決しない。"
+  },
+  {
+    "no": 1166,
+    "word": "対立",
+    "meaning": "ထိပ်တိုက်တွေ့ခြင်း",
+    "meaningEn": "confrontation",
+    "exampleJp": "ごみ捨てが原因で近所同士が対立している。"
+  },
+  {
+    "no": 1167,
+    "word": "拒否する",
+    "meaning": "ငြင်းဆန်မှု၊ ပယ်ခြင်း",
+    "meaningEn": "deny",
+    "exampleJp": "彼らは話し合いを拒否した。"
+  },
+  {
+    "no": 1168,
+    "word": "訴える",
+    "meaning": "တရားစွဲသည်၊ တိုင်ပြောသည်",
+    "meaningEn": "sue/claim",
+    "exampleJp": "①騒音トラブルで相手を訴えた。\n②彼女は昨日から頭痛を訴えている。"
+  },
+  {
+    "no": 1169,
+    "word": "裁判",
+    "meaning": "တရားစီရင်ချက်",
+    "meaningEn": "trial, lawsuit",
+    "exampleJp": "できれば裁判など、したくない。"
+  },
+  {
+    "no": 1170,
+    "word": "関わる",
+    "meaning": "ပတ်သက်သည်၊ ဆက်စပ်သည်",
+    "meaningEn": "involve/affect",
+    "exampleJp": "①あの人には関わらない方がいい。\n②命に関わるような、けがではない。"
+  },
+  {
+    "no": 1171,
+    "word": "はねる",
+    "meaning": "စင်သည်၊ ပက်စင်သည်၊ ခုန်သည်",
+    "meaningEn": "splash",
+    "exampleJp": "車が通ったとき、泥がはねてスカートが汚れた。"
+  },
+  {
+    "no": 1172,
+    "word": "犯罪",
+    "meaning": "ပြစ်မှု",
+    "meaningEn": "crime",
+    "exampleJp": "最近、この辺りで犯罪が増えている。"
+  },
+  {
+    "no": 1173,
+    "word": "暴れる",
+    "meaning": "သောင်းကျန်းသည်၊ ရမ်းကားသည်",
+    "meaningEn": "be violent",
+    "exampleJp": "駅前で男が暴れている。"
+  },
+  {
+    "no": 1174,
+    "word": "乱暴",
+    "meaning": "အဓမ္မပြုလုပ်ခြင်း၊ ရိုင်းစိုင်းခြင်း၊ အကြမ်းဖက်ခြင်း",
+    "meaningEn": "violence/violently",
+    "exampleJp": "彼は怒って、ドアを乱暴に閉めた。（ナ形）"
+  },
+  {
+    "no": 1175,
+    "word": "暴力",
+    "meaning": "အနိုင်ကျင့်မှု၊ အကြမ်းဖက်မှု",
+    "meaningEn": "violence",
+    "exampleJp": "どんな理由があっても、暴力はいけない。"
+  },
+  {
+    "no": 1176,
+    "word": "おどかす",
+    "meaning": "ခြိမ်းခြောက်သည်",
+    "meaningEn": "threaten",
+    "exampleJp": "①このままでは合格しないと、親におどかされた。\n②暗い場所で友達をおどかした。"
+  },
+  {
+    "no": 1177,
+    "word": "侵入する",
+    "meaning": "ကျူးကျော်ဝင်ရောက်ခြင်း",
+    "meaningEn": "enter",
+    "exampleJp": "犯人は、この窓から侵入したようだ。"
+  },
+  {
+    "no": 1178,
+    "word": "のぞく",
+    "meaning": "ချောင်းကြည့်သည်",
+    "meaningEn": "look into",
+    "exampleJp": "怪しい男が家の中をのぞいている。"
+  },
+  {
+    "no": 1179,
+    "word": "見知らぬ",
+    "meaning": "မသိသော",
+    "meaningEn": "unknown",
+    "exampleJp": "見知らぬ人に突然声をかけられた。"
+  },
+  {
+    "no": 1180,
+    "word": "近寄る",
+    "meaning": "ချဉ်းကပ်သည်",
+    "meaningEn": "approach",
+    "exampleJp": "後ろから知らない男が近寄ってきた。"
+  },
+  {
+    "no": 1181,
+    "word": "縮まる",
+    "meaning": "ကျုံ့သည်",
+    "meaningEn": "contract, shrink",
+    "exampleJp": "あまりに怖い思いをして、命が縮まった。"
+  },
+  {
+    "no": 1182,
+    "word": "無理やり",
+    "meaning": "အတင်းအကျပ်",
+    "meaningEn": "forcibly",
+    "exampleJp": "暗い道で無理やりバッグを取られた。"
+  },
+  {
+    "no": 1183,
+    "word": "捜査",
+    "meaning": "ရှာဖွေစစ်ဆေးမှု",
+    "meaningEn": "investigation",
+    "exampleJp": "警察が事件を捜査している。"
+  },
+  {
+    "no": 1184,
+    "word": "確定",
+    "meaning": "အတည်ပြုခြင်း",
+    "meaningEn": "confirmation, decision",
+    "exampleJp": "いろいろな証拠から、その男が犯人だと確定した。"
+  },
+  {
+    "no": 1185,
+    "word": "明らかな",
+    "meaning": "ထင်ရှားသော",
+    "meaningEn": "obvious",
+    "exampleJp": "あの男が犯人であることは明らかだ。"
+  },
+  {
+    "no": 1186,
+    "word": "一致",
+    "meaning": "တစ်ထပ်တည်း၊ ကိုက်ညီခြင်း",
+    "meaningEn": "match",
+    "exampleJp": "犯人の特徴と証言者の話が一致した。"
+  },
+  {
+    "no": 1187,
+    "word": "自ら",
+    "meaning": "ကိုယ်တိုင်",
+    "meaningEn": "oneself",
+    "exampleJp": "犯人が自ら警察に現れた。"
+  },
+  {
+    "no": 1188,
+    "word": "居場所",
+    "meaning": "လိပ်စာ၊ ရှိရာနေရာ",
+    "meaningEn": "address, whereabouts",
+    "exampleJp": "犯人の居場所が、わかった。"
+  },
+  {
+    "no": 1189,
+    "word": "持ち主",
+    "meaning": "ပိုင်ရှင်",
+    "meaningEn": "owner",
+    "exampleJp": "警察が自転車の持ち主を調べている。"
+  },
+  {
+    "no": 1190,
+    "word": "あくまでも",
+    "meaning": "ဆုံးခန်းတိုင်အောင်",
+    "meaningEn": "to the end/just",
+    "exampleJp": "①事件が解決するまで、あくまで捜査を続ける。\n②この金額はあくまでも目安で、変更の可能性がある。"
+  },
+  {
+    "no": 1191,
+    "word": "実に",
+    "meaning": "အမှန်တကယ်၊ တကယ်ကို",
+    "meaningEn": "quite",
+    "exampleJp": "これは実に不思議な事件だ。"
+  },
+  {
+    "no": 1192,
+    "word": "困難",
+    "meaning": "အခက်အခဲ၊ ခက်ခဲသော",
+    "meaningEn": "difficulty/difficult",
+    "exampleJp": "彼は多くの困難を乗り越えて、頑張っている。（名）\n警察は困難な事件を一つひとつ解決する。（ナ形）"
+  },
+  {
+    "no": 1193,
+    "word": "改める",
+    "meaning": "ပြင်ဆင်သည်၊ ပြုလုပ်သည်",
+    "meaningEn": "change for the better",
+    "exampleJp": "彼は今は生活を改め、まじめに暮らしている。"
+  },
+  {
+    "no": 1194,
+    "word": "ようやく",
+    "meaning": "နောက်ဆုံးတော့",
+    "meaningEn": "finally",
+    "exampleJp": "20年前に起こった事件がようやく解決した。"
+  },
+  {
+    "no": 1195,
+    "word": "発生",
+    "meaning": "ဖြစ်ပွားခြင်း",
+    "meaningEn": "occurrence",
+    "exampleJp": "高速道路で大きな事故が発生した。"
+  },
+  {
+    "no": 1196,
+    "word": "相次ぐ",
+    "meaning": "ထပ်ခါထပ်ခါဖြစ်သည်၊ အဆက်မပြတ်ဖြစ်သည်",
+    "meaningEn": "follow in succession",
+    "exampleJp": "未だに飲酒運転が相次いでいる。"
+  },
+  {
+    "no": 1197,
+    "word": "飛び出す",
+    "meaning": "ခုန်ထွက်သည်",
+    "meaningEn": "leap out",
+    "exampleJp": "いきなり、自転車が道に飛び出してきた。"
+  },
+  {
+    "no": 1198,
+    "word": "一瞬",
+    "meaning": "လျှပ်တစ်ပြက်အတွင်း၊ လျှပ်တစ်ပြက်အချိန်",
+    "meaningEn": "in a flash/for a moment",
+    "exampleJp": "それは一瞬の出来事だった。（名）\n一瞬、その人が昔の彼女に見えた。（副）"
+  },
+  {
+    "no": 1199,
+    "word": "あり得ない",
+    "meaning": "မဖြစ်နိုင်ဘူး",
+    "meaningEn": "unthinkable",
+    "exampleJp": "こんなに狭い道路でスピードを出すなんて、あり得ない。"
+  },
+  {
+    "no": 1200,
+    "word": "荒っぽい",
+    "meaning": "ရမ်းကားသော၊ ပေါ့ဆသော၊ ကြမ်းတမ်းသော",
+    "meaningEn": "rough",
+    "exampleJp": "彼は運転が荒っぽいので、よく事故を起こす。"
+  },
+  {
+    "no": 1201,
+    "word": "少年",
+    "meaning": "လူငယ်",
+    "meaningEn": "boy",
+    "exampleJp": "16歳の少年が運転して、事故を起こした。"
+  },
+  {
+    "no": 1202,
+    "word": "取り締まり",
+    "meaning": "အရေးယူခြင်း",
+    "meaningEn": "crackdown",
+    "exampleJp": "この道路は警察の取り締まりが厳しくなっている。"
+  },
+  {
+    "no": 1203,
+    "word": "防止",
+    "meaning": "အတားအဆီး၊ ကာကွယ်ခြင်း",
+    "meaningEn": "prevention",
+    "exampleJp": "交通事故を防止するために、警察が取り締まっている。"
+  },
+  {
+    "no": 1204,
+    "word": "事情",
+    "meaning": "အကျိုးအကြောင်း၊ အခြေအနေ",
+    "meaningEn": "circumstance/situation",
+    "exampleJp": "①警察が運転手に事故の事情を聞いている。\n②山田教授は世界の経済事情に詳しい。"
+  },
+  {
+    "no": 1205,
+    "word": "有無",
+    "meaning": "ရှိမရှိ၊ သဘောတူမတူ",
+    "meaningEn": "with or without",
+    "exampleJp": "警察が事故の目撃者の有無を調べている。"
+  },
+  {
+    "no": 1206,
+    "word": "目撃",
+    "meaning": "သက်သေ၊ မျက်မြင်တွေ့ခြင်း",
+    "meaningEn": "witness",
+    "exampleJp": "事故を目撃した人を警察が探している。"
+  },
+  {
+    "no": 1207,
+    "word": "判断",
+    "meaning": "တွေးတောဆုံးဖြတ်ခြင်း",
+    "meaningEn": "judgement",
+    "exampleJp": "警察はトラックの運転手の不注意だと判断した。"
+  },
+  {
+    "no": 1208,
+    "word": "見逃す",
+    "meaning": "မျက်စိလျှမ်းသည်",
+    "meaningEn": "let slip/overlook, miss",
+    "exampleJp": "①一瞬の出来事だったので、犯人を見逃した。\n②彼は大きなビジネスチャンスを見逃した。"
+  },
+  {
+    "no": 1209,
+    "word": "行方",
+    "meaning": "သွားရာနေရာ၊ သွားလာရာလမ်းကြောင်း",
+    "meaningEn": "whereabouts",
+    "exampleJp": "警察がGPSで逃げた車の行方を追っている。"
+  },
+  {
+    "no": 1210,
+    "word": "未だに",
+    "meaning": "ယခုထက်ထိ",
+    "meaningEn": "still",
+    "exampleJp": "死亡事故を起こした犯人は未だに捕まっていない。"
+  },
+  {
+    "no": 1211,
+    "word": "不明",
+    "meaning": "မထင်ရှားသော၊ မသိသော",
+    "meaningEn": "unknown/unknown",
+    "exampleJp": "事故の原因は未だに不明だ。（ナ形）"
+  },
+  {
+    "no": 1212,
+    "word": "過失",
+    "meaning": "မှားယွင်းခြင်း၊ ပေါ့ဆခြင်း",
+    "meaningEn": "negligence",
+    "exampleJp": "彼は過失による事故で、逮捕された。"
+  },
+  {
+    "no": 1213,
+    "word": "誤る",
+    "meaning": "အမှားပြုလုပ်သည်",
+    "meaningEn": "make a mistake, fail",
+    "exampleJp": "母は運転を誤って、事故を起こした。"
+  },
+  {
+    "no": 1214,
+    "word": "もめる",
+    "meaning": "အငြင်းပွားသည်",
+    "meaningEn": "argue",
+    "exampleJp": "事故現場で運転手同士がもめている。"
+  },
+  {
+    "no": 1215,
+    "word": "予期",
+    "meaning": "ကြိုတင်မှန်းဆချက်",
+    "meaningEn": "prediction",
+    "exampleJp": "その事故は全く予期できなかった。"
+  },
+  {
+    "no": 1216,
+    "word": "流す",
+    "meaning": "သွန်သည်၊ မျှောသည်",
+    "meaningEn": "flow/flow",
+    "exampleJp": "①被害者の親は涙を流して犯人の逮捕を訴えた。\n②好きな音楽を流しながら、料理を作る。"
+  },
+  {
+    "no": 1217,
+    "word": "爆発する",
+    "meaning": "ပေါက်ကွဲသည်၊ ဖောက်ခွဲခြင်း",
+    "meaningEn": "explode",
+    "exampleJp": "大きな化学工場が爆発した。"
+  },
+  {
+    "no": 1218,
+    "word": "抜く",
+    "meaning": "နုတ်သည်၊ ချန်သည်၊ ကျော်သွားသည်",
+    "meaningEn": "leave off/take out",
+    "exampleJp": "①工事の手を抜いたことで大事故が起こった。\n②お風呂のお湯を抜く。"
+  },
+  {
+    "no": 1219,
+    "word": "火災",
+    "meaning": "မီးလောင်မှု",
+    "meaningEn": "fire",
+    "exampleJp": "工場で爆発があり、火災が発生した。"
+  },
+  {
+    "no": 1220,
+    "word": "消防車",
+    "meaning": "မီးသတ်ကား",
+    "meaningEn": "fire engine",
+    "exampleJp": "消防車が何台も工場に向かっている。"
+  },
+  {
+    "no": 1221,
+    "word": "少なくとも",
+    "meaning": "အနည်းဆုံး",
+    "meaningEn": "at least",
+    "exampleJp": "爆発で少なくとも5人が大けがをした。"
+  },
+  {
+    "no": 1222,
+    "word": "救助",
+    "meaning": "ကယ်ဆယ်ခြင်း၊ အသက်ကယ်ဆယ်ခြင်း",
+    "meaningEn": "rescue",
+    "exampleJp": "事故の被害者は、すぐに救助された。"
+  },
+  {
+    "no": 1223,
+    "word": "政策",
+    "meaning": "နိုင်ငံရေးဝါဒ",
+    "meaningEn": "policy",
+    "exampleJp": "選挙の前に、それぞれの政党の政策を調べる。"
+  },
+  {
+    "no": 1224,
+    "word": "治める",
+    "meaning": "အုပ်ချုပ်သည်",
+    "meaningEn": "govern",
+    "exampleJp": "政府は国を正しく治めなければいけない。"
+  },
+  {
+    "no": 1225,
+    "word": "政党",
+    "meaning": "နိုင်ငံရေးပါတီ",
+    "meaningEn": "political party",
+    "exampleJp": "この候補者は政党に属していない。"
+  },
+  {
+    "no": 1226,
+    "word": "掲げる",
+    "meaning": "မြှင့်တင်သည်၊ မြင်သာအောင်ကိုင်သည်၊ ထုတ်ဖော်တင်ပြသည်",
+    "meaningEn": "mention/hold up",
+    "exampleJp": "①この政党は福祉の充実を政策に掲げている。\n②バスガイドが旗を掲げて客を待っている。"
+  },
+  {
+    "no": 1227,
+    "word": "外交",
+    "meaning": "သံတမန်ရေးရာ၊ သံတမန်ဆက်ဆံရေး",
+    "meaningEn": "diplomacy",
+    "exampleJp": "政府は外交の問題を一つずつ解決している。"
+  },
+  {
+    "no": 1228,
+    "word": "コメント",
+    "meaning": "တုံ့ပြန်ပြောဆိုခြင်း",
+    "meaningEn": "comment",
+    "exampleJp": "首相がA国訪問についてコメントした。"
+  },
+  {
+    "no": 1229,
+    "word": "発言",
+    "meaning": "ပြောဆိုဆွေးနွေးခြင်း",
+    "meaningEn": "comment",
+    "exampleJp": "政治家の発言が世間で問題になっている。"
+  },
+  {
+    "no": 1230,
+    "word": "国会",
+    "meaning": "ပြည်သူ့လွှတ်တော်",
+    "meaningEn": "Diet",
+    "exampleJp": "国会の生放送を見る。"
+  },
+  {
+    "no": 1231,
+    "word": "議論",
+    "meaning": "ဆွေးနွေးမှု၊ အချေအတင်ပြောဆိုမှု",
+    "meaningEn": "debate",
+    "exampleJp": "国会で予算に関する議論が続いている。"
+  },
+  {
+    "no": 1232,
+    "word": "延びる",
+    "meaning": "ရှည်လာသည်၊ အချိန်ကြာသည်",
+    "meaningEn": "extend",
+    "exampleJp": "国会の日程が延びた。"
+  },
+  {
+    "no": 1233,
+    "word": "大臣",
+    "meaning": "ဝန်ကြီး",
+    "meaningEn": "minister",
+    "exampleJp": "お金の問題で大臣が交替した。"
+  },
+  {
+    "no": 1234,
+    "word": "議員",
+    "meaning": "ပါလီမန်အမတ်",
+    "meaningEn": "parliamentarian",
+    "exampleJp": "彼は国会議員になるのが夢らしい。"
+  },
+  {
+    "no": 1235,
+    "word": "選挙",
+    "meaning": "ရွေးကောက်ပွဲ",
+    "meaningEn": "election",
+    "exampleJp": "来月、全国的な選挙が行われる。"
+  },
+  {
+    "no": 1236,
+    "word": "演説",
+    "meaning": "ဟောပြောချက်",
+    "meaningEn": "speech",
+    "exampleJp": "選挙の候補者が駅前で演説する。"
+  },
+  {
+    "no": 1237,
+    "word": "支持",
+    "meaning": "ထောက်ပံ့မှု၊ ထောက်ခံမှု",
+    "meaningEn": "support",
+    "exampleJp": "どの政党を支持するかは国民の自由だ。"
+  },
+  {
+    "no": 1238,
+    "word": "各々",
+    "meaning": "အသီးသီး",
+    "meaningEn": "each one",
+    "exampleJp": "会場で各々、候補者の名前を書いて箱に入れる。"
+  },
+  {
+    "no": 1239,
+    "word": "ばく大な",
+    "meaning": "ကြီးမားသော၊ ပမာဏများပြားသော",
+    "meaningEn": "enormous",
+    "exampleJp": "選挙にはばく大な費用がかかる。"
+  },
+  {
+    "no": 1240,
+    "word": "不正",
+    "meaning": "မတရားမှု၊ မသမာမှု",
+    "meaningEn": "wrongdoing/wrong",
+    "exampleJp": "選挙活動で不正は許されない。（名）\n国会議員が不正な行為で逮捕された。（ナ形）"
+  },
+  {
+    "no": 1241,
+    "word": "思想",
+    "meaning": "အတွေးအခေါ်၊ တွေးခေါ်မှု",
+    "meaningEn": "thought",
+    "exampleJp": "日本には思想の自由がある。"
+  },
+  {
+    "no": 1242,
+    "word": "改正",
+    "meaning": "ပြန်လည်ပြင်ဆင်သည်၊ ကောင်းအောင်ပြန်လည်ပြင်ဆင်သည်",
+    "meaningEn": "revision",
+    "exampleJp": "犯罪に関する法律が改正された。"
+  },
+  {
+    "no": 1243,
+    "word": "実施",
+    "meaning": "လက်တွေ့လုပ်ဆောင်ခြင်း",
+    "meaningEn": "enforcement",
+    "exampleJp": "明日から新しい法律が実施される。"
+  },
+  {
+    "no": 1244,
+    "word": "要素",
+    "meaning": "အကြောင်းအချက်",
+    "meaningEn": "element",
+    "exampleJp": "政治家にとって、スピーチ力も不可欠な要素だ。"
+  },
+  {
+    "no": 1245,
+    "word": "成立",
+    "meaning": "ထမြောက်သည်",
+    "meaningEn": "formation",
+    "exampleJp": "今年度の予算が成立した。"
+  },
+  {
+    "no": 1246,
+    "word": "事実",
+    "meaning": "အဖြစ်မှန်၊ ဖြစ်ရပ်မှန်",
+    "meaningEn": "fact",
+    "exampleJp": "政府は国民に事実を伝えなければならない。"
+  },
+  {
+    "no": 1247,
+    "word": "隠す",
+    "meaning": "ဝှက်သည်၊ ဖုံးအုပ်ထားသည်၊ လျှို့ဝှက်ထားသည်",
+    "meaningEn": "hide",
+    "exampleJp": "あの政治家は何かを隠しているようだ。"
+  },
+  {
+    "no": 1248,
+    "word": "抱える",
+    "meaning": "အလုပ်တာဝန်ရှိသည်၊ ပွေ့ဖက်သည်၊ ပွေ့ပိုက်သည်",
+    "meaningEn": "have/carry",
+    "exampleJp": "①この国は大きな問題を抱えている。\n②おばあさんが大きな荷物を抱えている。"
+  },
+  {
+    "no": 1249,
+    "word": "支配する",
+    "meaning": "အုပ်ချုပ်ခြင်း၊ အုပ်စိုးခြင်း",
+    "meaningEn": "dominate, rule",
+    "exampleJp": "A大統領は、あの国を30年も支配していた。"
+  },
+  {
+    "no": 1250,
+    "word": "非難する",
+    "meaning": "ဝေဖန်ပြစ်တင်သည်၊ အပြစ်တင်သည်",
+    "meaningEn": "criticize",
+    "exampleJp": "若者の多くが大統領の経済政策を非難している。"
+  },
+  {
+    "no": 1251,
+    "word": "要求",
+    "meaning": "တောင်းဆိုချက်",
+    "meaningEn": "demand",
+    "exampleJp": "国民は大統領に辞任を要求した。"
+  },
+  {
+    "no": 1252,
+    "word": "デモ",
+    "meaning": "ဆန္ဒပြခြင်း",
+    "meaningEn": "demonstration",
+    "exampleJp": "先週の日曜日にデモが行われた。"
+  },
+  {
+    "no": 1253,
+    "word": "およそ",
+    "meaning": "ခန့်မှန်းခြေအားဖြင့်",
+    "meaningEn": "about",
+    "exampleJp": "およそ10万人がデモに参加した。"
+  },
+  {
+    "no": 1254,
+    "word": "関連",
+    "meaning": "အဆက်အစပ်",
+    "meaningEn": "related",
+    "exampleJp": "私は政治関連のニュースをよく見る。"
+  },
+  {
+    "no": 1255,
+    "word": "反映",
+    "meaning": "ရောင်ပြန်ဟပ်ခြင်း",
+    "meaningEn": "reflection",
+    "exampleJp": "国民の意見を反映した社会であってほしい。"
+  },
+  {
+    "no": 1256,
+    "word": "貢献する",
+    "meaning": "အထောက်အကူပြုခြင်း",
+    "meaningEn": "contribute",
+    "exampleJp": "ボランティアとして社会に貢献したい。"
+  },
+  {
+    "no": 1257,
+    "word": "寄付",
+    "meaning": "အလှူအတန်း",
+    "meaningEn": "donation",
+    "exampleJp": "恵まれない子ども達のために、毎年寄付している。"
+  },
+  {
+    "no": 1258,
+    "word": "平等",
+    "meaning": "တန်းတူညီမျှမှု၊ တန်းတူညီမျှသော",
+    "meaningEn": "equality, fair",
+    "exampleJp": "世界の人が平等な社会を望んでいる。（ナ形）"
+  },
+  {
+    "no": 1259,
+    "word": "復興",
+    "meaning": "နဂိုအတိုင်း ပြန်ထွန်းကားခြင်း၊ အသက်ပြန်သွင်းခြင်း၊ ပြန်လည်ထူထောင်ခြင်း",
+    "meaningEn": "reconstruction",
+    "exampleJp": "社会が災害からの復興をサポートする。"
+  },
+  {
+    "no": 1260,
+    "word": "義務",
+    "meaning": "တာဝန်ဝတ္တရား",
+    "meaningEn": "duty",
+    "exampleJp": "税金を払うのは国民の義務の一つだ。"
+  },
+  {
+    "no": 1261,
+    "word": "制度",
+    "meaning": "စနစ်",
+    "meaningEn": "system",
+    "exampleJp": "年金制度の見直しが求められている。"
+  },
+  {
+    "no": 1262,
+    "word": "景気",
+    "meaning": "စီးပွားရေးအခြေအနေ",
+    "meaningEn": "economy",
+    "exampleJp": "景気が徐々に回復している。"
+  },
+  {
+    "no": 1263,
+    "word": "インフレ",
+    "meaning": "ငွေကြေးဖောင်းပွမှု",
+    "meaningEn": "inflation",
+    "exampleJp": "私の国ではインフレが続いている。"
+  },
+  {
+    "no": 1264,
+    "word": "加速する",
+    "meaning": "အရှိန်မြန်ခြင်း၊ အရှိန်မြှင့်ခြင်း",
+    "meaningEn": "speed up",
+    "exampleJp": "新しい政策が景気回復を加速させることを願う。"
+  },
+  {
+    "no": 1265,
+    "word": "上回る",
+    "meaning": "ကျော်သည်၊ သာသွားသည်",
+    "meaningEn": "surpass, outdo",
+    "exampleJp": "国民の収入が昨年を上回った。"
+  },
+  {
+    "no": 1266,
+    "word": "予測",
+    "meaning": "ကြိုတင်မှန်းဆချက်",
+    "meaningEn": "forecast",
+    "exampleJp": "経済の専門家が将来の日本経済を予測する。"
+  },
+  {
+    "no": 1267,
+    "word": "見解",
+    "meaning": "ထင်မြင်ချက်",
+    "meaningEn": "view",
+    "exampleJp": "首相が日本経済の現状について見解を述べた。"
+  },
+  {
+    "no": 1268,
+    "word": "増す",
+    "meaning": "တိုးပွားလာသည်",
+    "meaningEn": "increase",
+    "exampleJp": "需要が増せば、物の値段は下がる。"
+  },
+  {
+    "no": 1269,
+    "word": "水準",
+    "meaning": "အဆင့်အတန်း",
+    "meaningEn": "standard",
+    "exampleJp": "国民の生活水準は徐々に下がっている。"
+  },
+  {
+    "no": 1270,
+    "word": "深刻な",
+    "meaning": "လေးနက်သော၊ ဆိုးရွားသော",
+    "meaningEn": "serious",
+    "exampleJp": "少子化は深刻な問題だ。"
+  },
+  {
+    "no": 1271,
+    "word": "呼びかける",
+    "meaning": "လှမ်းခေါ်သည်၊ တိုက်တွန်းနှိုးဆော်သည်",
+    "meaningEn": "call on",
+    "exampleJp": "政府は国民に節電を呼びかけた。"
+  },
+  {
+    "no": 1272,
+    "word": "世間",
+    "meaning": "လူ့လောက",
+    "meaningEn": "society, public, people",
+    "exampleJp": "ある事件が世間の注目を集めている。"
+  },
+  {
+    "no": 1273,
+    "word": "驚かす",
+    "meaning": "အံ့ဩစေသည်၊ အံ့အားသင့်စေသည်",
+    "meaningEn": "surprise",
+    "exampleJp": "青色LEDの発明は世間を驚かした。"
+  },
+  {
+    "no": 1274,
+    "word": "ニーズ",
+    "meaning": "လိုအပ်ချက်",
+    "meaningEn": "needs",
+    "exampleJp": "企業は若者のニーズに応えて、商品を作る。"
+  },
+  {
+    "no": 1275,
+    "word": "了承",
+    "meaning": "သဘောတူလက်ခံခြင်း",
+    "meaningEn": "understanding",
+    "exampleJp": "国は住民の了承を得ないまま、開発を進めた。"
+  },
+  {
+    "no": 1276,
+    "word": "個人情報",
+    "meaning": "ကိုယ်ပိုင်သတင်းအချက်အလက်များ",
+    "meaningEn": "private information",
+    "exampleJp": "個人情報は確実に守られるべきだ。"
+  },
+  {
+    "no": 1277,
+    "word": "プライバシー",
+    "meaning": "ကိုယ်ရေးကိုယ်တာကိစ္စ",
+    "meaningEn": "privacy",
+    "exampleJp": "これはプライバシーに関わることだ。"
+  },
+  {
+    "no": 1278,
+    "word": "定着する",
+    "meaning": "အခြေချနေထိုင်ခြင်း၊ အခြေတည်ခိုင်မာခြင်း",
+    "meaningEn": "settle, become common",
+    "exampleJp": "SNSは若者の間で、すっかり定着した。"
+  },
+  {
+    "no": 1279,
+    "word": "両立",
+    "meaning": "နှစ်ခုစလုံး ထမြောက်ခြင်း",
+    "meaningEn": "coexistence",
+    "exampleJp": "日本では、仕事と育児の両立は、なかなか難しい。"
+  },
+  {
+    "no": 1280,
+    "word": "システム",
+    "meaning": "အစီအစဉ်၊ စနစ်",
+    "meaningEn": "system",
+    "exampleJp": "日本の宅配便のシステムは世界から注目されている。"
+  },
+  {
+    "no": 1281,
+    "word": "煙",
+    "meaning": "မီးခိုး",
+    "meaningEn": "smoke",
+    "exampleJp": "たばこの煙は周りの人に迷惑だ。"
+  },
+  {
+    "no": 1282,
+    "word": "公",
+    "meaning": "အစိုးရပိုင်၊ အများပြည်သူပိုင်",
+    "meaningEn": "public",
+    "exampleJp": "大統領が公の場で世界平和について発言する。"
+  },
+  {
+    "no": 1283,
+    "word": "マスコミ",
+    "meaning": "စာနယ်ဇင်းလောက",
+    "meaningEn": "mass media",
+    "exampleJp": "マスコミが首相の会見に集まり、取材している。"
+  },
+  {
+    "no": 1284,
+    "word": "メディア",
+    "meaning": "မီဒီယာ၊ သတင်းလောက",
+    "meaningEn": "media",
+    "exampleJp": "メディアを通して世界の状況を知る。"
+  },
+  {
+    "no": 1285,
+    "word": "取材",
+    "meaning": "သတင်းရယူခြင်း",
+    "meaningEn": "information collecting",
+    "exampleJp": "テレビ局が消費者の傾向を取材する。"
+  },
+  {
+    "no": 1286,
+    "word": "報道",
+    "meaning": "သတင်းကြေညာခြင်း၊ သတင်းထုတ်ပြန်ခြင်း",
+    "meaningEn": "reporting, coverage",
+    "exampleJp": "マスコミがこの事件を、いっせいに報道した。"
+  },
+  {
+    "no": 1287,
+    "word": "中継",
+    "meaning": "ကြားခံတစ်ဆင့် ထုတ်လွှင့်ခြင်း၊ တိုက်ရိုက်ထုတ်လွှင့်မှု",
+    "meaningEn": "broadcast",
+    "exampleJp": "オリンピックが現地から世界に中継された。"
+  },
+  {
+    "no": 1288,
+    "word": "訂正",
+    "meaning": "အမှားပြင်ခြင်း",
+    "meaningEn": "correction",
+    "exampleJp": "ニュース番組でアナウンサーが間違いを訂正した。"
+  },
+  {
+    "no": 1289,
+    "word": "ただちに",
+    "meaning": "ချက်ချင်း",
+    "meaningEn": "immediately",
+    "exampleJp": "そのニュースはただちに世界中に広まった。"
+  },
+  {
+    "no": 1290,
+    "word": "コマーシャル",
+    "meaning": "ကြော်ငြာ",
+    "meaningEn": "commercial",
+    "exampleJp": "人気のある番組にはコマーシャルが多い。"
+  },
+  {
+    "no": 1291,
+    "word": "国旗",
+    "meaning": "နိုင်ငံတော်အလံ",
+    "meaningEn": "national flag",
+    "exampleJp": "弟は世界の国旗に、とても詳しい。"
+  },
+  {
+    "no": 1292,
+    "word": "様々な",
+    "meaning": "အမျိုးမျိုးသော",
+    "meaningEn": "various",
+    "exampleJp": "世界には様々な文化がある。"
+  },
+  {
+    "no": 1293,
+    "word": "国籍",
+    "meaning": "နိုင်ငံသား",
+    "meaningEn": "nationality",
+    "exampleJp": "様々な国籍の人が日本に留学している。"
+  },
+  {
+    "no": 1294,
+    "word": "先進国",
+    "meaning": "ဖွံ့ဖြိုးပြီးနိုင်ငံများ",
+    "meaningEn": "developed nation",
+    "exampleJp": "先進国のトップが集まって、会議を開く。"
+  },
+  {
+    "no": 1295,
+    "word": "呼称",
+    "meaning": "နာမည်",
+    "meaningEn": "name",
+    "exampleJp": "グルジアの呼称はジョージアに変わった。"
+  },
+  {
+    "no": 1296,
+    "word": "宗教",
+    "meaning": "ဘာသာရေး",
+    "meaningEn": "religion",
+    "exampleJp": "宗教を巡る問題が世界中で起きている。"
+  },
+  {
+    "no": 1297,
+    "word": "異文化",
+    "meaning": "မတူညီသော ယဉ်ကျေးမှု",
+    "meaningEn": "different culture",
+    "exampleJp": "異文化の中で習慣や文化を学ぶ。"
+  },
+  {
+    "no": 1298,
+    "word": "否定する",
+    "meaning": "ငြင်းဆန်မှု",
+    "meaningEn": "deny",
+    "exampleJp": "異文化は否定せず、積極的に学ぶべきだ。"
+  },
+  {
+    "no": 1299,
+    "word": "移民",
+    "meaning": "ပြောင်းရွှေ့နေထိုင်သူများ",
+    "meaningEn": "immigrant",
+    "exampleJp": "欧米諸国が移民を受け入れている。"
+  },
+  {
+    "no": 1300,
+    "word": "見方",
+    "meaning": "အမြင်၊ ရှုထောင့်",
+    "meaningEn": "view",
+    "exampleJp": "留学してから、ものの見方が変わった。"
+  },
+  {
+    "no": 1301,
+    "word": "権利",
+    "meaning": "ရပိုင်ခွင့်",
+    "meaningEn": "right",
+    "exampleJp": "どんな人にも生きる権利がある。"
+  },
+  {
+    "no": 1302,
+    "word": "支援",
+    "meaning": "ထောက်ပံ့ခြင်း၊ အားပေးခြင်း",
+    "meaningEn": "aid",
+    "exampleJp": "世界には支援が必要な国が多くある。"
+  },
+  {
+    "no": 1303,
+    "word": "飢える",
+    "meaning": "ငတ်ပြတ်သည်",
+    "meaningEn": "starve",
+    "exampleJp": "世界の飢えた子ども達を救いたい。"
+  },
+  {
+    "no": 1304,
+    "word": "占める",
+    "meaning": "ရယူသည်၊ နေရာယူသည်",
+    "meaningEn": "occupy, fill",
+    "exampleJp": "A国では、貧しい人達が全体の半分を占めている。"
+  },
+  {
+    "no": 1305,
+    "word": "かつて",
+    "meaning": "တစ်ချိန်တုန်းက၊ အရင်က",
+    "meaningEn": "earlier",
+    "exampleJp": "かつてここには高度な文明が存在した。"
+  },
+  {
+    "no": 1306,
+    "word": "主張",
+    "meaning": "ပြောဆိုမှု၊ အရေးဆိုမှု",
+    "meaningEn": "claim",
+    "exampleJp": "各国が、それぞれの立場を主張する。"
+  },
+  {
+    "no": 1307,
+    "word": "交渉",
+    "meaning": "ညှိနှိုင်းဆွေးနွေးမှု",
+    "meaningEn": "negotiation",
+    "exampleJp": "アメリカと中国が経済問題に関して交渉する。"
+  },
+  {
+    "no": 1308,
+    "word": "比較",
+    "meaning": "နှိုင်းယှဉ်ခြင်း",
+    "meaningEn": "comparison",
+    "exampleJp": "アジア各国の経済を比較して、意見を述べなさい。"
+  },
+  {
+    "no": 1309,
+    "word": "危機",
+    "meaning": "အန္တရာယ်၊ အရေးကြီးခြင်း၊ အကျပ်အတည်း",
+    "meaningEn": "crisis, emergency",
+    "exampleJp": "首相は世界経済に危機が迫っていると述べた。"
+  },
+  {
+    "no": 1310,
+    "word": "テロ",
+    "meaning": "အကြမ်းဖက်ခြင်း၊ အကြမ်းဖက်ဝါဒ",
+    "meaningEn": "terrorism",
+    "exampleJp": "世界中でテロが起きている。"
+  },
+  {
+    "no": 1311,
+    "word": "悲劇",
+    "meaning": "အလွမ်းဇာတ်၊ ကြေကွဲစရာ",
+    "meaningEn": "tragedy/tragedy",
+    "exampleJp": "①戦争は悲劇だ。\n②ギリシャ悲劇を見に行った。"
+  },
+  {
+    "no": 1312,
+    "word": "現に",
+    "meaning": "တကယ်ကို၊ လက်ရှိ၊ မျက်မြင်၊ အမှန်တကယ်",
+    "meaningEn": "indeed",
+    "exampleJp": "戦争はなくならない。現に、今も続いている。"
+  },
+  {
+    "no": 1313,
+    "word": "少子化",
+    "meaning": "ကလေးမွေးဖွားနှုန်း နည်းပါးလာခြင်း",
+    "meaningEn": "declining birthrate",
+    "exampleJp": "世界で少子化と高齢化が進んでいる。"
+  },
+  {
+    "no": 1314,
+    "word": "主に",
+    "meaning": "အဓိကအားဖြင့်",
+    "meaningEn": "mainly",
+    "exampleJp": "世界の人口は主にアフリカで増えている。"
+  },
+  {
+    "no": 1315,
+    "word": "環境",
+    "meaning": "ပတ်ဝန်းကျင်၊ အနေအထား",
+    "meaningEn": "environment",
+    "exampleJp": "地球の環境に強い関心を持っている。"
+  },
+  {
+    "no": 1316,
+    "word": "温暖化",
+    "meaning": "ကမ္ဘာကြီးပူနွေးခြင်း",
+    "meaningEn": "global warming",
+    "exampleJp": "温暖化を防ぐ方法を、みんなで考えよう。"
+  },
+  {
+    "no": 1317,
+    "word": "開発",
+    "meaning": "ဖွံ့ဖြိုးအောင်ဆောင်ရွက်ခြင်း၊ တီထွင်ထုတ်လုပ်ခြင်း",
+    "meaningEn": "development",
+    "exampleJp": "ここは30年前に海を埋めて開発された。"
+  },
+  {
+    "no": 1318,
+    "word": "調査",
+    "meaning": "စုံစမ်းစစ်ဆေးမှု",
+    "meaningEn": "research",
+    "exampleJp": "温暖化の影響を調査する。"
+  },
+  {
+    "no": 1319,
+    "word": "エネルギー",
+    "meaning": "အင်အား၊ စွမ်းအင်",
+    "meaningEn": "energy",
+    "exampleJp": "エネルギーは世界共通の問題だ。"
+  },
+  {
+    "no": 1320,
+    "word": "無限",
+    "meaning": "အဆုံးမရှိခြင်း၊ အဆုံးမရှိသော",
+    "meaningEn": "infinity/infinite",
+    "exampleJp": "天然資源は無限ではない。（ナ形）"
+  },
+  {
+    "no": 1321,
+    "word": "節電",
+    "meaning": "မီးချွေတာခြင်း",
+    "meaningEn": "saving electricity",
+    "exampleJp": "資源を大切にするために節電する。"
+  },
+  {
+    "no": 1322,
+    "word": "エコ",
+    "meaning": "ဂေဟစနစ်",
+    "meaningEn": "ecology",
+    "exampleJp": "うちのエコカーは電気をためておける。"
+  },
+  {
+    "no": 1323,
+    "word": "省エネ",
+    "meaning": "စွမ်းအင်ချွေတာခြင်း",
+    "meaningEn": "energy conservation",
+    "exampleJp": "省エネが地球の温暖化を防ぐ。"
+  },
+  {
+    "no": 1324,
+    "word": "汚染",
+    "meaning": "ညစ်ညမ်းနေခြင်း၊ ညစ်ပတ်နေခြင်း",
+    "meaningEn": "pollution",
+    "exampleJp": "A国では工場が増え、自然環境を汚染している。"
+  },
+  {
+    "no": 1325,
+    "word": "面積",
+    "meaning": "ဧရိယာအကျယ်အဝန်း",
+    "meaningEn": "area",
+    "exampleJp": "世界で森林の面積が減少している。"
+  },
+  {
+    "no": 1326,
+    "word": "守る",
+    "meaning": "လိုက်နာသည်၊ ကာကွယ်သည်",
+    "meaningEn": "protect/abide",
+    "exampleJp": "①みんなで大切な自然を守っていく。\n②法律は全ての国民が守らなければならない。"
+  }
+]
