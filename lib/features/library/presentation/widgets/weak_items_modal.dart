@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
+import 'package:practice_janpanese/core/extensions/build_context_x.dart';
 import 'package:practice_janpanese/core/router/app_routes.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/core/widgets/async_value_view.dart';
@@ -31,7 +32,7 @@ class WeakItemsModal extends ConsumerWidget {
   final List<int>? chapterNumbers;
   final String? chapterTitle;
 
-  /// Shows the weak items modal bottom sheet.
+  /// Shows the weak items modal bottom sheet on mobile, or centered dialog on tablet/desktop.
   static Future<void> show(
     BuildContext context, {
     required ContentKind kind,
@@ -39,8 +40,9 @@ class WeakItemsModal extends ConsumerWidget {
     required String sourceName,
     List<int>? chapterNumbers,
     String? chapterTitle,
-  }) =>
-      showModalBottomSheet<void>(
+  }) {
+    if (context.isMobile) {
+      return showModalBottomSheet<void>(
         context: context,
         isScrollControlled: true,
         backgroundColor: AppColors.surface,
@@ -57,6 +59,29 @@ class WeakItemsModal extends ConsumerWidget {
           chapterTitle: chapterTitle,
         ),
       );
+    }
+
+    return showDialog<void>(
+      context: context,
+      builder: (_) => Dialog(
+        backgroundColor: AppColors.surface,
+        surfaceTintColor: Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.xl),
+        ),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 640),
+          child: WeakItemsModal(
+            kind: kind,
+            sourceId: sourceId,
+            sourceName: sourceName,
+            chapterNumbers: chapterNumbers,
+            chapterTitle: chapterTitle,
+          ),
+        ),
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -90,9 +115,9 @@ class WeakItemsModal extends ConsumerWidget {
           children: [
             // Header
             Padding(
-              padding: const EdgeInsets.fromLTRB(
+              padding: EdgeInsets.fromLTRB(
                 AppSpacing.lg,
-                0,
+                context.isMobile ? 0 : AppSpacing.lg,
                 AppSpacing.lg,
                 AppSpacing.sm,
               ),
@@ -123,6 +148,13 @@ class WeakItemsModal extends ConsumerWidget {
                                   ),
                         ),
                       ),
+                      if (!context.isMobile)
+                        IconButton(
+                          icon: const Icon(Icons.close_rounded, size: 20),
+                          tooltip: 'ပိတ်မည်',
+                          onPressed: () => Navigator.of(context).pop(),
+                          visualDensity: VisualDensity.compact,
+                        ),
                     ],
                   ),
                   const SizedBox(height: AppSpacing.xs),

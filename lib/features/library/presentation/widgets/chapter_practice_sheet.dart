@@ -3,6 +3,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:go_router/go_router.dart';
 import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
+import 'package:practice_janpanese/core/extensions/build_context_x.dart';
 import 'package:practice_janpanese/core/router/app_routes.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
@@ -29,7 +30,7 @@ class ChapterPracticeSheet extends ConsumerStatefulWidget {
   final int totalItems;
   final bool initialOnlyWeak;
 
-  /// Shows the practice configuration bottom sheet.
+  /// Shows the practice configuration bottom sheet on mobile, or centered dialog on tablet/desktop.
   static Future<void> show(
     BuildContext context, {
     required ContentKind kind,
@@ -38,8 +39,9 @@ class ChapterPracticeSheet extends ConsumerStatefulWidget {
     required Set<int> selectedChapters,
     required int totalItems,
     bool initialOnlyWeak = false,
-  }) =>
-      showModalBottomSheet<void>(
+  }) {
+    if (context.isMobile) {
+      return showModalBottomSheet<void>(
         context: context,
         isScrollControlled: true,
         backgroundColor: AppColors.surface,
@@ -57,6 +59,32 @@ class ChapterPracticeSheet extends ConsumerStatefulWidget {
           initialOnlyWeak: initialOnlyWeak,
         ),
       );
+    }
+
+    return showDialog<void>(
+      context: context,
+      builder: (_) => Dialog(
+        backgroundColor: AppColors.surface,
+        surfaceTintColor: Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.xl),
+        ),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 480),
+          child: SingleChildScrollView(
+            child: ChapterPracticeSheet(
+              kind: kind,
+              sourceId: sourceId,
+              sourceName: sourceName,
+              selectedChapters: selectedChapters,
+              totalItems: totalItems,
+              initialOnlyWeak: initialOnlyWeak,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 
   @override
   ConsumerState<ChapterPracticeSheet> createState() =>
@@ -125,11 +153,13 @@ class _ChapterPracticeSheetState extends ConsumerState<ChapterPracticeSheet> {
             ? 'Chapter ${widget.selectedChapters.first}'
             : 'Chapters: ${widget.selectedChapters.toList()..sort()}');
 
+    final isDesktop = !context.isMobile;
+
     return SafeArea(
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(
+        padding: EdgeInsets.fromLTRB(
           AppSpacing.lg,
-          0,
+          isDesktop ? AppSpacing.lg : 0,
           AppSpacing.lg,
           AppSpacing.md,
         ),
@@ -137,23 +167,36 @@ class _ChapterPracticeSheetState extends ConsumerState<ChapterPracticeSheet> {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              'လေ့ကျင့်မှု ရွေးချယ်ရန်',
-              style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    fontWeight: FontWeight.w700,
-                  ),
-            ),
-            const SizedBox(height: AppSpacing.xs),
             Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Expanded(
-                  child: Text(
-                    '$chapterDescription · စုစုပေါင်း ${widget.totalItems} ခု',
-                    style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                          color: AppColors.textSoft,
-                        ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'လေ့ကျင့်မှု ရွေးချယ်ရန်',
+                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                              fontWeight: FontWeight.w700,
+                            ),
+                      ),
+                      const SizedBox(height: AppSpacing.xs),
+                      Text(
+                        '$chapterDescription · စုစုပေါင်း ${widget.totalItems} ခု',
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                              color: AppColors.textSoft,
+                            ),
+                      ),
+                    ],
                   ),
                 ),
+                if (isDesktop)
+                  IconButton(
+                    icon: const Icon(Icons.close_rounded, size: 20),
+                    tooltip: 'ပိတ်မည်',
+                    onPressed: () => Navigator.of(context).pop(),
+                    visualDensity: VisualDensity.compact,
+                  ),
               ],
             ),
             if (weakCount > 0 || widget.initialOnlyWeak) ...[

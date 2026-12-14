@@ -3,6 +3,7 @@ import 'package:go_router/go_router.dart';
 import 'package:practice_janpanese/core/constants/app_radius.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
 import 'package:practice_janpanese/core/constants/app_strings.dart';
+import 'package:practice_janpanese/core/extensions/build_context_x.dart';
 import 'package:practice_janpanese/core/router/app_routes.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
@@ -24,14 +25,15 @@ class StudyModeSheet extends StatefulWidget {
   final int sourceId;
   final UnitProgress unit;
 
-  /// Shows the study mode bottom sheet.
+  /// Shows the study mode bottom sheet on mobile, or a centered dialog on tablet/desktop.
   static Future<void> show(
     BuildContext context, {
     required ContentKind kind,
     required int sourceId,
     required UnitProgress unit,
-  }) =>
-      showModalBottomSheet<void>(
+  }) {
+    if (context.isMobile) {
+      return showModalBottomSheet<void>(
         context: context,
         isScrollControlled: true,
         backgroundColor: AppColors.surface,
@@ -46,6 +48,29 @@ class StudyModeSheet extends StatefulWidget {
           unit: unit,
         ),
       );
+    }
+
+    return showDialog<void>(
+      context: context,
+      builder: (_) => Dialog(
+        backgroundColor: AppColors.surface,
+        surfaceTintColor: Colors.transparent,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(AppRadius.xl),
+        ),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 460),
+          child: SingleChildScrollView(
+            child: StudyModeSheet(
+              kind: kind,
+              sourceId: sourceId,
+              unit: unit,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 
   @override
   State<StudyModeSheet> createState() => _StudyModeSheetState();
@@ -78,32 +103,54 @@ class _StudyModeSheetState extends State<StudyModeSheet> {
   }
 
   @override
-  Widget build(BuildContext context) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(
-            AppSpacing.lg,
-            0,
-            AppSpacing.lg,
-            AppSpacing.md,
-          ),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                widget.unit.name,
-                style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                      fontWeight: FontWeight.w700,
-                    ),
-              ),
-              const SizedBox(height: AppSpacing.xs),
-              Text(
-                AppStrings.itemsCount(widget.unit.total),
-                style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                      color: AppColors.textSoft,
-                    ),
-              ),
-              const SizedBox(height: AppSpacing.lg),
+  Widget build(BuildContext context) {
+    final isDesktop = !context.isMobile;
+    return SafeArea(
+      child: Padding(
+        padding: EdgeInsets.fromLTRB(
+          AppSpacing.lg,
+          isDesktop ? AppSpacing.lg : 0,
+          AppSpacing.lg,
+          AppSpacing.md,
+        ),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        widget.unit.name,
+                        style:
+                            Theme.of(context).textTheme.titleMedium?.copyWith(
+                                  fontWeight: FontWeight.w700,
+                                ),
+                      ),
+                      const SizedBox(height: AppSpacing.xs),
+                      Text(
+                        AppStrings.itemsCount(widget.unit.total),
+                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                              color: AppColors.textSoft,
+                            ),
+                      ),
+                    ],
+                  ),
+                ),
+                if (isDesktop)
+                  IconButton(
+                    icon: const Icon(Icons.close_rounded, size: 20),
+                    tooltip: 'ပိတ်မည်',
+                    onPressed: () => Navigator.of(context).pop(),
+                    visualDensity: VisualDensity.compact,
+                  ),
+              ],
+            ),
+            const SizedBox(height: AppSpacing.lg),
 
               // Limit Options
               Row(
@@ -181,4 +228,5 @@ class _StudyModeSheetState extends State<StudyModeSheet> {
           ),
         ),
       );
+  }
 }

@@ -265,6 +265,29 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
         scopeTotal == 0 ? 0.0 : (scopeMastered / scopeTotal).clamp(0.0, 1.0);
     final scopePercentage = (scopeRatio * 100).toInt();
 
+    final isWideDesktop = MediaQuery.sizeOf(context).width >= 900;
+    if (isWideDesktop) {
+      return _buildDesktopChapterView(
+        context,
+        allUnits: allUnits,
+        chapterGroups: chapterGroups,
+        displayedSections: displayedSections,
+        singleSelectedChapter: singleSelectedChapter,
+        companionSource: companionSource,
+        isCompound: isCompound,
+        activeKind: activeKind,
+        activeSourceId: activeSourceId,
+        sourceTitle: sourceTitle,
+        scopeTitle: scopeTitle,
+        scopeSubtitle: scopeSubtitle,
+        scopeTotal: scopeTotal,
+        scopeMastered: scopeMastered,
+        scopeRatio: scopeRatio,
+        scopePercentage: scopePercentage,
+        effectiveWeakCount: effectiveWeakCount,
+      );
+    }
+
     return CustomScrollView(
       slivers: [
         // Companion Mode Switcher (e.g. ပင်မ Kanji vs Kanji တွဲလုံးများ)
@@ -446,6 +469,227 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
           child: SizedBox(height: 80),
         ),
       ],
+    );
+  }
+
+  /// Desktop / Large view two-pane layout: left sidebar (mode, chapters, summary) + right 2-col sections grid.
+  Widget _buildDesktopChapterView(
+    BuildContext context, {
+    required List<UnitProgress> allUnits,
+    required List<ChapterGroup> chapterGroups,
+    required List<UnitProgress> displayedSections,
+    required ChapterGroup? singleSelectedChapter,
+    required Source? companionSource,
+    required bool isCompound,
+    required ContentKind activeKind,
+    required int activeSourceId,
+    required String sourceTitle,
+    required String scopeTitle,
+    required String scopeSubtitle,
+    required int scopeTotal,
+    required int scopeMastered,
+    required double scopeRatio,
+    required int scopePercentage,
+    required int effectiveWeakCount,
+  }) {
+    return Center(
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: 1240),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(
+            AppSpacing.xl,
+            AppSpacing.md,
+            AppSpacing.xl,
+            0,
+          ),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              // Left Sidebar: Mode Switcher + Chapter Chips + Summary Card
+              SizedBox(
+                width: 360,
+                child: SingleChildScrollView(
+                  padding: const EdgeInsets.only(bottom: 88),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      if (companionSource != null) ...[
+                        SegmentedButton<bool>(
+                          segments: [
+                            ButtonSegment<bool>(
+                              value: false,
+                              label: Text(
+                                sourceTitle.contains('Speed Master N3')
+                                    ? 'ပင်မ Kanji (၁၇၄)'
+                                    : 'ပင်မ Kanji',
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 12.5,
+                                ),
+                              ),
+                              icon: const Icon(Icons.translate_rounded,
+                                  size: 16),
+                            ),
+                            ButtonSegment<bool>(
+                              value: true,
+                              label: Text(
+                                sourceTitle.contains('Speed Master N3')
+                                    ? 'တွဲလုံးများ (၅၆၃)'
+                                    : 'Kanji တွဲလုံးများ',
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.w700,
+                                  fontSize: 12.5,
+                                ),
+                              ),
+                              icon: const Icon(Icons.menu_book_rounded,
+                                  size: 16),
+                            ),
+                          ],
+                          selected: {isCompound},
+                          onSelectionChanged: (set) {
+                            setState(() => _isCompoundMode = set.first);
+                          },
+                        ),
+                        const SizedBox(height: AppSpacing.md),
+                      ],
+                      AppCard(
+                        padding: const EdgeInsets.all(AppSpacing.md),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'Chapters (${chapterGroups.length} ခု)',
+                              style: Theme.of(context)
+                                  .textTheme
+                                  .titleSmall
+                                  ?.copyWith(
+                                    color: AppColors.textSoft,
+                                    fontWeight: FontWeight.w700,
+                                    fontSize: 12,
+                                  ),
+                            ),
+                            const SizedBox(height: AppSpacing.sm),
+                            Wrap(
+                              spacing: AppSpacing.xs,
+                              runSpacing: AppSpacing.xs,
+                              children: [
+                                _buildChapterFilterChip(
+                                  label: AppStrings.allChapters,
+                                  isSelected: _selectedChapterNumbers.isEmpty,
+                                  onTap: () {
+                                    setState(
+                                        () => _selectedChapterNumbers = {});
+                                  },
+                                ),
+                                ...chapterGroups.map((ch) {
+                                  final isSelected = _selectedChapterNumbers
+                                      .contains(ch.chapterNumber);
+                                  return _buildChapterFilterChip(
+                                    label: 'Ch. ${ch.chapterNumber}',
+                                    isSelected: isSelected,
+                                    onTap: () {
+                                      setState(() {
+                                        if (_selectedChapterNumbers.isEmpty) {
+                                          _selectedChapterNumbers = {
+                                            ch.chapterNumber,
+                                          };
+                                        } else if (_selectedChapterNumbers
+                                            .contains(ch.chapterNumber)) {
+                                          _selectedChapterNumbers
+                                              .remove(ch.chapterNumber);
+                                        } else {
+                                          _selectedChapterNumbers
+                                              .add(ch.chapterNumber);
+                                        }
+                                      });
+                                    },
+                                  );
+                                }),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                      const SizedBox(height: AppSpacing.md),
+                      _buildUnifiedSummaryCard(
+                        context,
+                        title: scopeTitle,
+                        subtitle: scopeSubtitle,
+                        total: scopeTotal,
+                        mastered: scopeMastered,
+                        ratio: scopeRatio,
+                        percentage: scopePercentage,
+                        weakCount: effectiveWeakCount,
+                        activeKind: activeKind,
+                        activeSourceId: activeSourceId,
+                        sourceTitle: sourceTitle,
+                        selectedChapters: _selectedChapterNumbers,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(width: AppSpacing.xl),
+
+              // Right Pane: Sections 2-Column Grid
+              Expanded(
+                child: CustomScrollView(
+                  slivers: [
+                    SliverToBoxAdapter(
+                      child: Padding(
+                        padding: const EdgeInsets.only(bottom: AppSpacing.sm),
+                        child: Text(
+                          _selectedChapterNumbers.length == 1
+                              ? '${singleSelectedChapter?.title} — Sections (${displayedSections.length} ခု)'
+                              : 'Sections (${displayedSections.length} ခု)',
+                          style:
+                              Theme.of(context).textTheme.titleSmall?.copyWith(
+                                    color: AppColors.textSoft,
+                                    fontWeight: FontWeight.w700,
+                                    fontSize: 13,
+                                  ),
+                        ),
+                      ),
+                    ),
+                    SliverGrid(
+                      gridDelegate:
+                          const SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: 2,
+                        mainAxisSpacing: AppSpacing.sm,
+                        crossAxisSpacing: AppSpacing.md,
+                        mainAxisExtent: 98,
+                      ),
+                      delegate: SliverChildBuilderDelegate(
+                        (context, index) {
+                          final section = displayedSections[index];
+                          final sectionTitle =
+                              _selectedChapterNumbers.length == 1
+                                  ? ChapterGroup.formatSectionName(section.name)
+                                  : section.name;
+                          return UnitTile(
+                            unit: section,
+                            displayName: sectionTitle,
+                            onTap: () => StudyModeSheet.show(
+                              context,
+                              kind: activeKind,
+                              sourceId: activeSourceId,
+                              unit: section,
+                            ),
+                          );
+                        },
+                        childCount: displayedSections.length,
+                      ),
+                    ),
+                    const SliverToBoxAdapter(
+                      child: SizedBox(height: 88),
+                    ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
     );
   }
 
@@ -729,6 +973,7 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
               : null,
         ),
         child: Center(
+          widthFactor: 1,
           child: Row(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -766,6 +1011,71 @@ class _UnitListScreenState extends ConsumerState<UnitListScreen> {
         ? 0.0
         : (masteredAcrossUnits / totalAcrossUnits).clamp(0.0, 1.0);
     final percentage = (ratio * 100).toInt();
+
+    final isWide = MediaQuery.sizeOf(context).width >= 700;
+    if (isWide) {
+      return Center(
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 1120),
+          child: CustomScrollView(
+            slivers: [
+              SliverPadding(
+                padding: const EdgeInsets.fromLTRB(
+                  AppSpacing.xl,
+                  AppSpacing.md,
+                  AppSpacing.xl,
+                  AppSpacing.md,
+                ),
+                sliver: SliverToBoxAdapter(
+                  child: _buildUnifiedSummaryCard(
+                    context,
+                    title: sourceTitle,
+                    subtitle:
+                        '${units.length} Units · စုစုပေါင်း $totalAcrossUnits ခု',
+                    total: totalAcrossUnits,
+                    mastered: masteredAcrossUnits,
+                    ratio: ratio,
+                    percentage: percentage,
+                    weakCount: 0,
+                    activeKind: activeKind,
+                    activeSourceId: activeSourceId,
+                    sourceTitle: sourceTitle,
+                    selectedChapters: const {},
+                  ),
+                ),
+              ),
+              SliverPadding(
+                padding: const EdgeInsets.symmetric(horizontal: AppSpacing.xl),
+                sliver: SliverGrid(
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: 2,
+                    mainAxisSpacing: AppSpacing.sm,
+                    crossAxisSpacing: AppSpacing.md,
+                    mainAxisExtent: 98,
+                  ),
+                  delegate: SliverChildBuilderDelegate(
+                    (context, index) {
+                      final unit = units[index];
+                      return UnitTile(
+                        unit: unit,
+                        onTap: () => StudyModeSheet.show(
+                          context,
+                          kind: activeKind,
+                          sourceId: activeSourceId,
+                          unit: unit,
+                        ),
+                      );
+                    },
+                    childCount: units.length,
+                  ),
+                ),
+              ),
+              const SliverToBoxAdapter(child: SizedBox(height: 88)),
+            ],
+          ),
+        ),
+      );
+    }
 
     return ListView.separated(
       padding: const EdgeInsets.symmetric(
