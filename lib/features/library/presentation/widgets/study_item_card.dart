@@ -5,6 +5,7 @@ import 'package:practice_janpanese/core/constants/app_sizes.dart';
 import 'package:practice_janpanese/core/constants/app_spacing.dart';
 import 'package:practice_janpanese/core/theme/app_colors.dart';
 import 'package:practice_janpanese/core/widgets/app_card.dart';
+import 'package:practice_janpanese/core/widgets/app_pill.dart';
 import 'package:practice_janpanese/features/library/domain/content_kind.dart';
 import 'package:practice_janpanese/features/library/domain/study_item.dart';
 import 'package:practice_janpanese/features/library/presentation/providers/library_providers.dart';
@@ -53,6 +54,15 @@ class StudyItemCard extends ConsumerWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  if (item.bookNumber != null &&
+                      (item.secondary == null || item.secondary!.isEmpty)) ...[
+                    AppPill(
+                      label: 'No. ${item.bookNumber}',
+                      color: AppColors.secondary.withValues(alpha: 0.12),
+                      textColor: AppColors.secondary,
+                    ),
+                    const SizedBox(height: AppSpacing.xs),
+                  ],
                   if (item.secondary != null && item.secondary!.isNotEmpty) ...[
                     if (item.secondary!.contains('音読み:') ||
                         item.secondary!.contains('訓読み:')) ...[
@@ -101,12 +111,27 @@ class StudyItemCard extends ConsumerWidget {
                           ),
                         ),
                     ] else
-                      Text(
-                        item.secondary!,
-                        style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                              color: AppColors.primary,
-                              fontWeight: FontWeight.w600,
+                      Wrap(
+                        spacing: AppSpacing.xs,
+                        runSpacing: 2,
+                        crossAxisAlignment: WrapCrossAlignment.center,
+                        children: [
+                          Text(
+                            item.secondary!,
+                            style:
+                                Theme.of(context).textTheme.bodySmall?.copyWith(
+                                      color: AppColors.primary,
+                                      fontWeight: FontWeight.w600,
+                                    ),
+                          ),
+                          if (item.bookNumber != null)
+                            AppPill(
+                              label: 'No. ${item.bookNumber}',
+                              color:
+                                  AppColors.secondary.withValues(alpha: 0.12),
+                              textColor: AppColors.secondary,
                             ),
+                        ],
                       ),
                     const SizedBox(height: AppSpacing.xs),
                   ],

@@ -807,13 +807,27 @@ class _QuickQuizStudyScreenState extends ConsumerState<QuickQuizStudyScreen> {
                         padding: const EdgeInsets.all(AppSpacing.xl),
                         child: Column(
                           children: [
-                            AppPill(
-                              label: question.questionTypeLabel ??
-                                  (question.isFillInTheBlank
-                                      ? '文法形式 · ကွက်လပ်ဖြည့်'
-                                      : widget.kind.label),
-                              color: AppColors.primarySoft,
-                              textColor: AppColors.primary,
+                            Wrap(
+                              spacing: AppSpacing.xs,
+                              runSpacing: AppSpacing.xs,
+                              alignment: WrapAlignment.center,
+                              children: [
+                                AppPill(
+                                  label: question.questionTypeLabel ??
+                                      (question.isFillInTheBlank
+                                          ? '文法形式 · ကွက်လပ်ဖြည့်'
+                                          : widget.kind.label),
+                                  color: AppColors.primarySoft,
+                                  textColor: AppColors.primary,
+                                ),
+                                if (question.item.bookNumber != null)
+                                  AppPill(
+                                    label: 'No. ${question.item.bookNumber}',
+                                    color: AppColors.secondary
+                                        .withValues(alpha: 0.12),
+                                    textColor: AppColors.secondary,
+                                  ),
+                              ],
                             ),
                             const SizedBox(height: AppSpacing.md),
                             if (question.promptText != null) ...[

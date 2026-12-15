@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'dart:ffi';
 import 'dart:io';
 
+import 'package:drift/drift.dart' hide isNotNull, isNull;
 import 'package:drift/native.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:practice_janpanese/core/database/app_database.dart';
@@ -73,6 +74,7 @@ void main() {
         final meaningEn = (wordMap['meaningEn'] as String).trim();
         final partOfSpeech = (wordMap['partOfSpeech'] as String).trim();
         final exampleJp = (wordMap['exampleJp'] as String).trim();
+        final exampleMy = (wordMap['exampleMy'] as String?)?.trim() ?? '';
 
         expect(word, isNotEmpty);
         expect(reading, isNotEmpty);
@@ -80,11 +82,21 @@ void main() {
         expect(meaningEn, isNotEmpty);
         expect(partOfSpeech, isNotEmpty);
         expect(exampleJp, isNotEmpty);
+        expect(
+          exampleMy,
+          isNotEmpty,
+          reason: 'Missing exampleMy for no=${wordMap['no']}',
+        );
 
         expect(word.contains('〈') || word.contains('〉'), isFalse);
         expect(word.contains('［') || word.contains('］'), isFalse);
         expect(kanjiRegex.hasMatch(reading), isFalse, reason: 'Kanji in reading for $word');
         expect(zawgyiRegex.hasMatch(meaning), isFalse, reason: 'Zawgyi char in $meaning');
+        expect(
+          zawgyiRegex.hasMatch(exampleMy),
+          isFalse,
+          reason: 'Zawgyi char in exampleMy for no=${wordMap['no']}: $exampleMy',
+        );
       }
     }
 
@@ -129,13 +141,119 @@ void main() {
     expect(sec1Items.first.secondary, 'いっか');
     expect(sec1Items.first.meaning, isNotEmpty);
     expect(sec1Items.first.exampleJp, isNotEmpty);
+    expect(sec1Items.first.exampleMy?.trim(), isNotEmpty);
+    expect(sec1Items.first.bookNumber, 1);
+
+    final sec2Items =
+        await repo.watchUnitItems(units[1].id, ContentKind.vocab).first;
+    expect(sec2Items.first.bookNumber, 27);
+    expect(sec2Items.first.exampleMy?.trim(), isNotEmpty);
 
     final ch1Items = await repo
         .watchMultiChapterItems(tangoSource.id, [1], ContentKind.vocab).first;
     expect(ch1Items.length, 131);
+    expect(ch1Items.first.bookNumber, 1);
+    expect(ch1Items.last.bookNumber, 131);
+
+    final ch10Items = await repo
+        .watchMultiChapterItems(tangoSource.id, [10], ContentKind.vocab).first;
+    final ippouCh10 = ch10Items.firstWhere((e) => e.primary == '一方');
+    expect(ippouCh10.bookNumber, 1165);
+    expect(ippouCh10.exampleMy?.trim(), isNotEmpty);
 
     final ch12Items = await repo
         .watchMultiChapterItems(tangoSource.id, [12], ContentKind.vocab).first;
     expect(ch12Items.length, 112);
+    expect(ch12Items.last.bookNumber, 1546);
+    final ippouCh12 = ch12Items.firstWhere((e) => e.primary == '一方');
+    expect(ippouCh12.bookNumber, 1538);
+    expect(ippouCh12.exampleMy?.trim(), isNotEmpty);
+
+    // Tango 2000 also exposes continuous book numbers while non-Tango books stay null.
+    final tango2000Source = await (db.select(db.sources)
+          ..where((s) => s.name.equals('Tango 2000')))
+        .getSingle();
+    final tango2000Units =
+        await repo.watchUnits(tango2000Source.id, ContentKind.vocab).first;
+    final tango2000Sec2 = await repo
+        .watchUnitItems(tango2000Units[1].id, ContentKind.vocab)
+        .first;
+    expect(tango2000Sec2.first.bookNumber, greaterThan(1));
+
+    final allVocabSources = await (db.select(db.sources)
+          ..where((s) => s.type.equalsValue(SourceType.vocabBook)))
+        .get();
+    final nonTangoSource =
+        allVocabSources.firstWhere((s) => !s.name.startsWith('Tango'));
+    final nonTangoUnits =
+        await repo.watchUnits(nonTangoSource.id, ContentKind.vocab).first;
+    final nonTangoItems =
+        await repo.watchUnitItems(nonTangoUnits.first.id, ContentKind.vocab).first;
+    expect(nonTangoItems.first.bookNumber, isNull);
+  });
+
+  test('backfills exampleMy and bookNumber in-place without losing user progress',
+      () async {
+    final db = AppDatabase.forTesting(NativeDatabase.memory());
+    addTearDown(db.close);
+
+    await seedDevData(db);
+
+    final tangoSource = await (db.select(db.sources)
+          ..where((s) => s.name.equals('Tango 2500')))
+        .getSingle();
+    final repo = LibraryRepository(db);
+    final units =
+        await repo.watchUnits(tangoSource.id, ContentKind.vocab).first;
+    final sec2Items =
+        await repo.watchUnitItems(units[1].id, ContentKind.vocab).first;
+    final targetItem = sec2Items.first;
+
+    // Record existing user study progress on a Section 2 item.
+    await db.into(db.progress).insert(
+          ProgressCompanion.insert(
+            itemType: ItemType.vocab,
+            itemId: targetItem.id,
+            streak: const Value(3),
+            correctCount: const Value(3),
+          ),
+        );
+
+    // Simulate an older DB where position was section-relative and exampleMy was null.
+    await (db.update(db.vocabSourceItems)
+          ..where((vsi) => vsi.sourceId.equals(tangoSource.id)))
+        .write(const VocabSourceItemsCompanion(position: Value(1)));
+
+    final tangoVsis = await (db.select(db.vocabSourceItems)
+          ..where((vsi) => vsi.sourceId.equals(tangoSource.id)))
+        .get();
+    final vocabIds = tangoVsis.map((e) => e.vocabId).toList();
+    await (db.update(db.vocabularies)..where((v) => v.id.isIn(vocabIds)))
+        .write(const VocabulariesCompanion(exampleMy: Value(null)));
+
+    final beforeUpgrade =
+        await repo.watchUnitItems(units[1].id, ContentKind.vocab).first;
+    final preItem =
+        beforeUpgrade.firstWhere((e) => e.id == targetItem.id);
+    expect(preItem.bookNumber, 1);
+    expect(preItem.exampleMy, isNull);
+
+    // Re-running seedDevData should backfill both fields in-place.
+    await seedDevData(db);
+
+    final afterUpgrade =
+        await repo.watchUnitItems(units[1].id, ContentKind.vocab).first;
+    final restoredItem =
+        afterUpgrade.firstWhere((e) => e.id == targetItem.id);
+    expect(restoredItem.bookNumber, 27);
+    expect(restoredItem.exampleMy?.trim(), isNotEmpty);
+    expect(restoredItem.streak, 3);
+
+    final ch10Items = await repo
+        .watchMultiChapterItems(tangoSource.id, [10], ContentKind.vocab).first;
+    final ch12Items = await repo
+        .watchMultiChapterItems(tangoSource.id, [12], ContentKind.vocab).first;
+    expect(ch10Items.firstWhere((e) => e.primary == '一方').bookNumber, 1165);
+    expect(ch12Items.firstWhere((e) => e.primary == '一方').bookNumber, 1538);
   });
 }

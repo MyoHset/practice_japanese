@@ -213,6 +213,7 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
             textColor = AppColors.text;
           }
 
+          final hasBookNumber = item?.bookNumber != null;
           return GestureDetector(
             onTap: () {
               Navigator.pop(context);
@@ -224,8 +225,8 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
               });
             },
             child: Container(
-              width: 40,
-              height: 40,
+              width: hasBookNumber ? 54 : 40,
+              height: hasBookNumber ? 48 : 40,
               alignment: Alignment.center,
               decoration: BoxDecoration(
                 color: bgColor,
@@ -235,13 +236,37 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
                 ),
                 borderRadius: BorderRadius.circular(8),
               ),
-              child: Text(
-                '${index + 1}',
-                style: TextStyle(
-                  color: textColor,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
+              child: hasBookNumber
+                  ? Column(
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          '${index + 1}',
+                          style: TextStyle(
+                            color: textColor,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 13,
+                          ),
+                        ),
+                        Text(
+                          'No.${item!.bookNumber}',
+                          style: TextStyle(
+                            color: isCurrent
+                                ? Colors.white.withValues(alpha: 0.9)
+                                : textColor.withValues(alpha: 0.8),
+                            fontSize: 9,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ],
+                    )
+                  : Text(
+                      '${index + 1}',
+                      style: TextStyle(
+                        color: textColor,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
             ),
           );
         }),
@@ -667,6 +692,76 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
     );
   }
 
+  /// Builds the shared top header row for both card faces without overflowing narrow screens.
+  Widget _buildCardHeader(
+    BuildContext context,
+    StudyItem item,
+    int index,
+    int total, {
+    required String badgeLabel,
+    required Color badgeColor,
+    required Color badgeTextColor,
+    bool showStatusPill = false,
+  }) {
+    return Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Expanded(
+          child: Wrap(
+            spacing: AppSpacing.xs,
+            runSpacing: AppSpacing.xs,
+            children: [
+              AppPill(
+                label: badgeLabel,
+                color: badgeColor,
+                textColor: badgeTextColor,
+              ),
+              if (item.isBookmarked)
+                const AppPill(
+                  label: '⭐ မေ့လွယ်',
+                  color: Color(0xFFFEF3C7),
+                  textColor: Color(0xFFB45309),
+                ),
+              if (showStatusPill && item.isMastered)
+                const AppPill(
+                  label: '✓ တတ်ပြီး',
+                  color: Color(0xFFD8F3DC),
+                  textColor: AppColors.secondary,
+                )
+              else if (showStatusPill && item.streak > 0)
+                AppPill(
+                  label: '🔥 Streak ${item.streak}',
+                  color: const Color(0xFFFDE2E4),
+                  textColor: AppColors.accent,
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(width: AppSpacing.xs),
+        Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            if (item.bookNumber != null) ...[
+              AppPill(
+                label: 'No. ${item.bookNumber}',
+                color: AppColors.secondary.withValues(alpha: 0.12),
+                textColor: AppColors.secondary,
+              ),
+              const SizedBox(width: AppSpacing.xs),
+            ],
+            Text(
+              '$index / $total',
+              style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                    color: AppColors.textSoft,
+                    fontWeight: FontWeight.w600,
+                  ),
+            ),
+          ],
+        ),
+      ],
+    );
+  }
+
   /// Front face of the card showing the Japanese word/kanji with optional reading hint.
   Widget _buildFrontCard(
     BuildContext context,
@@ -682,48 +777,15 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            // Top card header
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    AppPill(
-                      label: widget.kind.label,
-                      color: AppColors.levelSoft('N3'),
-                      textColor: AppColors.primary,
-                    ),
-                    if (item.isBookmarked) ...[
-                      const SizedBox(width: AppSpacing.xs),
-                      const AppPill(
-                        label: '⭐ မေ့လွယ်',
-                        color: Color(0xFFFEF3C7),
-                        textColor: Color(0xFFB45309),
-                      ),
-                    ],
-                  ],
-                ),
-                if (item.isMastered)
-                  const AppPill(
-                    label: '✓ တတ်ပြီး',
-                    color: Color(0xFFD8F3DC),
-                    textColor: AppColors.secondary,
-                  )
-                else if (item.streak > 0)
-                  AppPill(
-                    label: '🔥 Streak ${item.streak}',
-                    color: const Color(0xFFFDE2E4),
-                    textColor: AppColors.accent,
-                  ),
-                Text(
-                  '$index / $total',
-                  style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                        color: AppColors.textSoft,
-                        fontWeight: FontWeight.w600,
-                      ),
-                ),
-              ],
+            _buildCardHeader(
+              context,
+              item,
+              index,
+              total,
+              badgeLabel: widget.kind.label,
+              badgeColor: AppColors.levelSoft('N3'),
+              badgeTextColor: AppColors.primary,
+              showStatusPill: true,
             ),
 
             // Center Japanese Word & Reading Reveal
@@ -829,36 +891,14 @@ class _FlashcardStudyScreenState extends ConsumerState<FlashcardStudyScreen>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            // Top card header
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
-              children: [
-                Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    const AppPill(
-                      label: 'အဓိပ္ပာယ်',
-                      color: AppColors.primarySoft,
-                      textColor: AppColors.primary,
-                    ),
-                    if (item.isBookmarked) ...[
-                      const SizedBox(width: AppSpacing.xs),
-                      const AppPill(
-                        label: '⭐ မေ့လွယ်',
-                        color: Color(0xFFFEF3C7),
-                        textColor: Color(0xFFB45309),
-                      ),
-                    ],
-                  ],
-                ),
-                Text(
-                  '$index / $total',
-                  style: Theme.of(context).textTheme.labelSmall?.copyWith(
-                        color: AppColors.textSoft,
-                        fontWeight: FontWeight.w600,
-                      ),
-                ),
-              ],
+            _buildCardHeader(
+              context,
+              item,
+              index,
+              total,
+              badgeLabel: 'အဓိပ္ပာယ်',
+              badgeColor: AppColors.primarySoft,
+              badgeTextColor: AppColors.primary,
             ),
 
             // Word, Reading & Burmese Meaning

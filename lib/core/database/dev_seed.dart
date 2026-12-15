@@ -8,7 +8,7 @@ import 'package:practice_janpanese/core/database/app_database.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 const String _kDevSeedVersionKey = 'dev_seed_completed_version';
-const int _kCurrentDevSeedVersion = 113;
+const int _kCurrentDevSeedVersion = 114;
 
 /// Seeds the database with realistic development data per spec B1.
 /// Runs only when the database is empty or new exam datasets were added.
@@ -772,20 +772,109 @@ Future<void> seedDevData(AppDatabase db, {SharedPreferences? prefs}) async {
   }
 }
 
-/// Loads Tango 2000 vocabulary from [assets/data/tango_2000_n3.json]
-/// into [Sources], [Units], [Vocabularies], and [VocabSourceItems].
-Future<void> _seedTangoFromJson(AppDatabase db, DateTime now) async {
-  String? jsonStr;
+/// Loads a bundled JSON asset with a filesystem fallback for unit tests.
+Future<String?> _loadJsonAsset(String assetPath) async {
   try {
-    jsonStr = await rootBundle.loadString('assets/data/tango_2000_n3.json');
+    return await rootBundle.loadString(assetPath);
   } catch (_) {
     if (!kIsWeb) {
-      final file = File('assets/data/tango_2000_n3.json');
+      final file = File(assetPath);
       if (file.existsSync()) {
-        jsonStr = await file.readAsString();
+        return await file.readAsString();
       }
     }
   }
+  return null;
+}
+
+/// Returns the maximum [VocabSourceItems.position] for [sourceId].
+Future<int> _getMaxVocabPosition(AppDatabase db, int sourceId) async {
+  final maxPosExpr = db.vocabSourceItems.position.max();
+  final row = await (db.selectOnly(db.vocabSourceItems)
+        ..addColumns([maxPosExpr])
+        ..where(db.vocabSourceItems.sourceId.equals(sourceId)))
+      .getSingleOrNull();
+  return row?.read(maxPosExpr) ?? 0;
+}
+
+/// Backfills [VocabSourceItems.position] (book number) and optionally
+/// [Vocabularies.exampleMy] in-place so existing user progress is preserved.
+Future<void> _syncTangoBookDataFromJson(
+  AppDatabase db, {
+  required int sourceId,
+  required String assetPath,
+  required bool syncExampleMy,
+}) async {
+  final jsonStr = await _loadJsonAsset(assetPath);
+  if (jsonStr == null || jsonStr.isEmpty) return;
+
+  final data = jsonDecode(jsonStr) as Map<String, dynamic>;
+  final sections = data['sections'] as List<dynamic>;
+
+  final joinedRows = await (db.select(db.vocabSourceItems).join([
+    innerJoin(db.units, db.units.id.equalsExp(db.vocabSourceItems.unitId)),
+    innerJoin(
+      db.vocabularies,
+      db.vocabularies.id.equalsExp(db.vocabSourceItems.vocabId),
+    ),
+  ])..where(db.vocabSourceItems.sourceId.equals(sourceId)))
+      .get();
+
+  final existingByKey =
+      <String, ({int vsiId, int vocabId, int? position, String? exampleMy})>{};
+  for (final row in joinedRows) {
+    final vsi = row.readTable(db.vocabSourceItems);
+    final unit = row.readTable(db.units);
+    final vocab = row.readTable(db.vocabularies);
+    final key = '${unit.orderNo}\u0000${vocab.word}\u0000${vocab.reading}';
+    existingByKey[key] = (
+      vsiId: vsi.id,
+      vocabId: vocab.id,
+      position: vsi.position,
+      exampleMy: vocab.exampleMy,
+    );
+  }
+
+  await db.transaction(() async {
+    for (var sIdx = 0; sIdx < sections.length; sIdx++) {
+      final sec = sections[sIdx] as Map<String, dynamic>;
+      final words = sec['words'] as List<dynamic>;
+      final orderNo = sIdx + 1;
+
+      for (var wIdx = 0; wIdx < words.length; wIdx++) {
+        final w = words[wIdx] as Map<String, dynamic>;
+        final wordStr = w['word'] as String;
+        final readingStr = w['reading'] as String;
+        final bookNo = (w['no'] as int?) ?? (wIdx + 1);
+        final key = '$orderNo\u0000$wordStr\u0000$readingStr';
+        final existing = existingByKey[key];
+        if (existing == null) continue;
+
+        if (existing.position != bookNo) {
+          await (db.update(db.vocabSourceItems)
+                ..where((vsi) => vsi.id.equals(existing.vsiId)))
+              .write(VocabSourceItemsCompanion(position: Value(bookNo)));
+        }
+
+        if (syncExampleMy) {
+          final exampleMyStr = (w['exampleMy'] as String?)?.trim();
+          if (exampleMyStr != null &&
+              exampleMyStr.isNotEmpty &&
+              existing.exampleMy != exampleMyStr) {
+            await (db.update(db.vocabularies)
+                  ..where((v) => v.id.equals(existing.vocabId)))
+                .write(VocabulariesCompanion(exampleMy: Value(exampleMyStr)));
+          }
+        }
+      }
+    }
+  });
+}
+
+/// Loads Tango 2000 vocabulary from [assets/data/tango_2000_n3.json]
+/// into [Sources], [Units], [Vocabularies], and [VocabSourceItems].
+Future<void> _seedTangoFromJson(AppDatabase db, DateTime now) async {
+  final jsonStr = await _loadJsonAsset('assets/data/tango_2000_n3.json');
 
   if (jsonStr == null || jsonStr.isEmpty) return;
 
@@ -820,6 +909,7 @@ Future<void> _seedTangoFromJson(AppDatabase db, DateTime now) async {
       final wordStr = w['word'] as String;
       final readingStr = w['reading'] as String;
       final meaningStr = w['meaning'] as String;
+      final wordNo = (w['no'] as int?) ?? (wIdx + 1);
 
       final vocabId = await db.into(db.vocabularies).insert(
             VocabulariesCompanion.insert(
@@ -834,7 +924,7 @@ Future<void> _seedTangoFromJson(AppDatabase db, DateTime now) async {
               vocabId: vocabId,
               sourceId: tango2000Id,
               unitId: Value(unitId),
-              position: Value(wIdx + 1),
+              position: Value(wordNo),
               jlptLevel: const Value('N3'),
             ),
           );
@@ -893,17 +983,7 @@ Future<void> _updateTangoIfCorrupted(AppDatabase db) async {
 
   if (corruptedUnit == null && corruptedVocab == null) return;
 
-  String? jsonStr;
-  try {
-    jsonStr = await rootBundle.loadString('assets/data/tango_2000_n3.json');
-  } catch (_) {
-    if (!kIsWeb) {
-      final file = File('assets/data/tango_2000_n3.json');
-      if (file.existsSync()) {
-        jsonStr = await file.readAsString();
-      }
-    }
-  }
+  final jsonStr = await _loadJsonAsset('assets/data/tango_2000_n3.json');
   if (jsonStr == null || jsonStr.isEmpty) return;
 
   final data = jsonDecode(jsonStr) as Map<String, dynamic>;
@@ -955,17 +1035,7 @@ Future<void> _restoreTango2000VocabItems(AppDatabase db) async {
 
   if (itemsCount > 0) return; // Data is intact
 
-  String? jsonStr;
-  try {
-    jsonStr = await rootBundle.loadString('assets/data/tango_2000_n3.json');
-  } catch (_) {
-    if (!kIsWeb) {
-      final file = File('assets/data/tango_2000_n3.json');
-      if (file.existsSync()) {
-        jsonStr = await file.readAsString();
-      }
-    }
-  }
+  final jsonStr = await _loadJsonAsset('assets/data/tango_2000_n3.json');
   if (jsonStr == null || jsonStr.isEmpty) return;
 
   final data = jsonDecode(jsonStr) as Map<String, dynamic>;
@@ -990,6 +1060,7 @@ Future<void> _restoreTango2000VocabItems(AppDatabase db) async {
         final w = words[wIdx] as Map<String, dynamic>;
         final wordStr = w['word'] as String;
         final readingStr = w['reading'] as String;
+        final wordNo = (w['no'] as int?) ?? (wIdx + 1);
 
         final vocab = await (db.vocabularies.select()
               ..where(
@@ -1004,7 +1075,7 @@ Future<void> _restoreTango2000VocabItems(AppDatabase db) async {
                   vocabId: vocab.id,
                   sourceId: tangoSource.id,
                   unitId: Value(unit.id),
-                  position: Value(wIdx + 1),
+                  position: Value(wordNo),
                   jlptLevel: const Value('N3'),
                 ),
               );
@@ -1050,6 +1121,15 @@ Future<void> _ensureTangoBook(AppDatabase db, DateTime now) async {
       });
     } else {
       await _updateTangoIfCorrupted(db);
+      final maxPos = await _getMaxVocabPosition(db, existingTango.id);
+      if (maxPos < 1393) {
+        await _syncTangoBookDataFromJson(
+          db,
+          sourceId: existingTango.id,
+          assetPath: 'assets/data/tango_2000_n3.json',
+          syncExampleMy: false,
+        );
+      }
     }
   } catch (e, stack) {
     debugPrint('Error in _ensureTangoBook: $e\n$stack');
@@ -1070,17 +1150,7 @@ Future<void> _ensureTangoLevelN3(AppDatabase db) async {
 /// Loads Tango 2500 N2 vocabulary from [assets/data/tango_2500_n2.json]
 /// into [Sources], [Units], [Vocabularies], and [VocabSourceItems].
 Future<void> _seedTango2500N2FromJson(AppDatabase db, DateTime now) async {
-  String? jsonStr;
-  try {
-    jsonStr = await rootBundle.loadString('assets/data/tango_2500_n2.json');
-  } catch (_) {
-    if (!kIsWeb) {
-      final file = File('assets/data/tango_2500_n2.json');
-      if (file.existsSync()) {
-        jsonStr = await file.readAsString();
-      }
-    }
-  }
+  final jsonStr = await _loadJsonAsset('assets/data/tango_2500_n2.json');
 
   if (jsonStr == null || jsonStr.isEmpty) return;
 
@@ -1119,6 +1189,8 @@ Future<void> _seedTango2500N2FromJson(AppDatabase db, DateTime now) async {
       final meaningEnStr = w['meaningEn'] as String?;
       final posStr = w['partOfSpeech'] as String?;
       final exampleJpStr = w['exampleJp'] as String?;
+      final exampleMyStr = w['exampleMy'] as String?;
+      final wordNo = (w['no'] as int?) ?? (wIdx + 1);
 
       final vocabId = await db.into(db.vocabularies).insert(
             VocabulariesCompanion.insert(
@@ -1134,6 +1206,9 @@ Future<void> _seedTango2500N2FromJson(AppDatabase db, DateTime now) async {
               exampleJp: exampleJpStr != null && exampleJpStr.isNotEmpty
                   ? Value(exampleJpStr)
                   : const Value.absent(),
+              exampleMy: exampleMyStr != null && exampleMyStr.isNotEmpty
+                  ? Value(exampleMyStr)
+                  : const Value.absent(),
             ),
           );
 
@@ -1142,7 +1217,7 @@ Future<void> _seedTango2500N2FromJson(AppDatabase db, DateTime now) async {
               vocabId: vocabId,
               sourceId: tango2500Id,
               unitId: Value(unitId),
-              position: Value(wIdx + 1),
+              position: Value(wordNo),
               jlptLevel: Value(bookLevel),
             ),
           );
@@ -1185,6 +1260,33 @@ Future<void> _ensureTango2500N2Book(AppDatabase db, DateTime now) async {
             .go();
         await _seedTango2500N2FromJson(db, now);
       });
+    } else {
+      final maxPos = await _getMaxVocabPosition(db, existingTango.id);
+
+      final missingExampleMyRow = await (db.select(db.vocabSourceItems).join([
+        innerJoin(
+          db.vocabularies,
+          db.vocabularies.id.equalsExp(db.vocabSourceItems.vocabId),
+        ),
+      ])
+            ..where(
+              db.vocabSourceItems.sourceId.equals(existingTango.id) &
+                  db.vocabularies.exampleJp.isNotNull() &
+                  db.vocabularies.exampleJp.isNotValue('') &
+                  (db.vocabularies.exampleMy.isNull() |
+                      db.vocabularies.exampleMy.equals('')),
+            )
+            ..limit(1))
+          .getSingleOrNull();
+
+      if (maxPos < 1546 || missingExampleMyRow != null) {
+        await _syncTangoBookDataFromJson(
+          db,
+          sourceId: existingTango.id,
+          assetPath: 'assets/data/tango_2500_n2.json',
+          syncExampleMy: true,
+        );
+      }
     }
   } catch (e, stack) {
     debugPrint('Error in _ensureTango2500N2Book: $e\n$stack');

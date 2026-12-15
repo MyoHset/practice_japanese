@@ -9,8 +9,6 @@ class UnitProgress {
     required this.orderNo,
     required this.total,
     required this.mastered,
-    this.minBookNo,
-    this.maxBookNo,
   });
 
   final int id;
@@ -18,8 +16,6 @@ class UnitProgress {
   final int orderNo;
   final int total;
   final int mastered;
-  final int? minBookNo;
-  final int? maxBookNo;
 
   /// Ratio of mastered items to total items in [0.0, 1.0].
   /// Returns 0.0 when total is 0.
@@ -34,15 +30,12 @@ class UnitProgress {
           name == other.name &&
           orderNo == other.orderNo &&
           total == other.total &&
-          mastered == other.mastered &&
-          minBookNo == other.minBookNo &&
-          maxBookNo == other.maxBookNo;
+          mastered == other.mastered;
 
   @override
-  int get hashCode =>
-      Object.hash(id, name, orderNo, total, mastered, minBookNo, maxBookNo);
+  int get hashCode => Object.hash(id, name, orderNo, total, mastered);
 
   @override
   String toString() =>
-      'UnitProgress(id: $id, name: $name, orderNo: $orderNo, total: $total, mastered: $mastered, minBookNo: $minBookNo, maxBookNo: $maxBookNo)';
+      'UnitProgress(id: $id, name: $name, orderNo: $orderNo, total: $total, mastered: $mastered)';
 }

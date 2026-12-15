@@ -120,11 +120,13 @@ class LibraryRepository {
             NULL AS item_connection,
             v.example_jp AS item_example_jp,
             v.example_my AS item_example_my,
+            CASE WHEN s.name LIKE 'Tango%' THEN vsi.position ELSE NULL END AS item_book_number,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked
           FROM vocab_source_items vsi
           JOIN vocabularies v ON v.id = vsi.vocab_id
+          JOIN sources s ON s.id = vsi.source_id
           LEFT JOIN progress p ON p.item_id = v.id AND p.item_type = 1
           WHERE vsi.unit_id = :unitId $weakClause
           ORDER BY ${onlyWeak ? 'COALESCE(p.is_bookmarked, 0) DESC, COALESCE(p.wrong_count, 0) DESC, COALESCE(p.streak, 0) ASC, ' : ''}vsi.position ASC, v.id ASC
@@ -133,7 +135,12 @@ class LibraryRepository {
             .customSelect(
               query,
               variables: [Variable.withInt(unitId)],
-              readsFrom: {_db.vocabSourceItems, _db.vocabularies, _db.progress},
+              readsFrom: {
+                _db.vocabSourceItems,
+                _db.vocabularies,
+                _db.sources,
+                _db.progress,
+              },
             )
             .watch()
             .map((rows) => rows.map(_mapStudyItem).toList());
@@ -238,12 +245,14 @@ class LibraryRepository {
             NULL AS item_connection,
             v.example_jp AS item_example_jp,
             v.example_my AS item_example_my,
+            CASE WHEN s.name LIKE 'Tango%' THEN vsi.position ELSE NULL END AS item_book_number,
             COALESCE(p.streak, 0) AS item_streak,
             COALESCE(p.wrong_count, 0) AS item_wrong_count,
             COALESCE(p.is_bookmarked, 0) AS item_is_bookmarked
           FROM vocab_source_items vsi
           JOIN vocabularies v ON v.id = vsi.vocab_id
           JOIN units u ON u.id = vsi.unit_id
+          JOIN sources s ON s.id = u.source_id
           LEFT JOIN progress p ON p.item_id = v.id AND p.item_type = 1
           WHERE u.source_id = :sourceId $chapterClause $weakClause
           ORDER BY ${onlyWeak ? 'COALESCE(p.is_bookmarked, 0) DESC, COALESCE(p.wrong_count, 0) DESC, COALESCE(p.streak, 0) ASC, ' : ''}u.order_no ASC, vsi.position ASC, v.id ASC
@@ -258,6 +267,7 @@ class LibraryRepository {
                 _db.vocabSourceItems,
                 _db.vocabularies,
                 _db.units,
+                _db.sources,
                 _db.progress,
               },
             )
@@ -580,6 +590,9 @@ class LibraryRepository {
           : null,
       exampleJp: row.readNullable<String>('item_example_jp'),
       exampleMy: row.readNullable<String>('item_example_my'),
+      bookNumber: row.data.containsKey('item_book_number')
+          ? row.readNullable<int>('item_book_number')
+          : null,
       streak: row.read<int>('item_streak'),
       wrongCount: row.readNullable<int>('item_wrong_count') ?? 0,
       isBookmarked: isBookmarked,

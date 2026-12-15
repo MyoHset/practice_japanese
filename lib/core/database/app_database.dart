@@ -139,7 +139,6 @@ class VocabSourceItems extends Table {
       .nullable()
       .references(Units, #id, onDelete: KeyAction.setNull)();
   IntColumn get position => integer().withDefault(const Constant(0))();
-  IntColumn get bookNo => integer().nullable()();
   TextColumn get jlptLevel => text().nullable()();
 
   @override

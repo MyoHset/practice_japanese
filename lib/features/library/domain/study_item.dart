@@ -13,7 +13,7 @@ class StudyItem {
     this.mnemonic,
     this.exampleJp,
     this.exampleMy,
-    this.bookNo,
+    this.bookNumber,
     this.streak = 0,
     this.wrongCount = 0,
     this.isBookmarked = false,
@@ -43,8 +43,8 @@ class StudyItem {
   /// Myanmar translation of the example sentence if applicable.
   final String? exampleMy;
 
-  /// Original book word number (e.g. Tango 2500 No. 1..1546), if applicable.
-  final int? bookNo;
+  /// Original word number from the book (e.g. 1..1546 in Tango 2500), if applicable.
+  final int? bookNumber;
 
   /// Current SRS streak count.
   final int streak;
@@ -71,7 +71,7 @@ class StudyItem {
     String? mnemonic,
     String? exampleJp,
     String? exampleMy,
-    int? bookNo,
+    int? bookNumber,
     int? streak,
     int? wrongCount,
     bool? isBookmarked,
@@ -85,7 +85,7 @@ class StudyItem {
         mnemonic: mnemonic ?? this.mnemonic,
         exampleJp: exampleJp ?? this.exampleJp,
         exampleMy: exampleMy ?? this.exampleMy,
-        bookNo: bookNo ?? this.bookNo,
+        bookNumber: bookNumber ?? this.bookNumber,
         streak: streak ?? this.streak,
         wrongCount: wrongCount ?? this.wrongCount,
         isBookmarked: isBookmarked ?? this.isBookmarked,
@@ -104,7 +104,7 @@ class StudyItem {
           mnemonic == other.mnemonic &&
           exampleJp == other.exampleJp &&
           exampleMy == other.exampleMy &&
-          bookNo == other.bookNo &&
+          bookNumber == other.bookNumber &&
           streak == other.streak &&
           wrongCount == other.wrongCount &&
           isBookmarked == other.isBookmarked;
@@ -119,7 +119,7 @@ class StudyItem {
         mnemonic,
         exampleJp,
         exampleMy,
-        bookNo,
+        bookNumber,
         streak,
         wrongCount,
         isBookmarked,
@@ -127,5 +127,5 @@ class StudyItem {
 
   @override
   String toString() =>
-      'StudyItem(id: $id, primary: $primary, secondary: $secondary, bookNo: $bookNo, streak: $streak, wrongCount: $wrongCount, isBookmarked: $isBookmarked)';
+      'StudyItem(id: $id, primary: $primary, secondary: $secondary, bookNumber: $bookNumber, streak: $streak, wrongCount: $wrongCount, isBookmarked: $isBookmarked)';
 }
